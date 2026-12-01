@@ -5,6 +5,70 @@
   "icon": "🔍",
   "runs": [
     {
+      "runAt": "2026-12-01T10:10:00.345842+01:00",
+      "summary": "2 new candidates found (Chemring, LKQ), 6 status changes (Bayer: Roundup settlement final approval — litigation blocker cleared; Voya: no-confidence vote failed)",
+      "content": {
+        "newCandidates": [
+          {
+            "company": "Chemring",
+            "ticker": "CHG.L",
+            "priority": "high",
+            "score": "~5/7",
+            "note": "Palliser Capital (~3%) pitched at Sohn London Nov 18 2026: strategic review incl. sale/separation of Roke and a rethink of Energetics ownership; claims up to ~80% upside (£8.34–9.16/share). Management cautious. FY results Dec 8 2026."
+          },
+          {
+            "company": "LKQ Corp",
+            "ticker": "LKQ",
+            "priority": "medium",
+            "score": "~4/7",
+            "note": "Ananym pushing sale/separation of the European business. Q3 (Oct 29): net loss, 2026 guidance withdrawn, strategic review paused so new CEO Salvatore Abbate can assess. Next catalyst ~Feb 2027."
+          }
+        ],
+        "statusChanges": [
+          {
+            "company": "Bayer (BAYN.DE / BAYRY)",
+            "change": "Missouri judge granted final approval to the $7.25B Roundup class settlement Nov 20 2026 — litigation blocker cleared (appeal risk remains). Still no separation announced."
+          },
+          {
+            "company": "Voya Financial (VOYA)",
+            "change": "De-escalated to watch-only — TCIM's no-confidence referendum (Nov 24) failed ~7.8M for vs ~42.6M against."
+          },
+          {
+            "company": "Solventum (SOLV)",
+            "change": "HIS offers solicited at a reported $5.5–7B; Trian (Nov 23) publicly demands a tax-free spin unless a sale clears the range (~$115/share spin value claimed)."
+          },
+          {
+            "company": "Tripadvisor (TRIP)",
+            "change": "Escalated — CEO and CFO departing (Nov 5), Pale Fire Capital 7.4% 13D, board adopted a one-year poison pill Nov 30; sale kept in play."
+          },
+          {
+            "company": "H.B. Fuller (FUL)",
+            "change": "Ancora escalated Oct 27 to calling for a whole-company sale; Engine Capital (~2%) also active."
+          },
+          {
+            "company": "BP",
+            "change": "Castrol 65% sale to Stonepeak completed Oct 30 2026 (~$6B after-tax)."
+          }
+        ],
+        "pipelineAdds": [
+          "Microchip (MCHP): PMC Solutions data-centre unit carve-out IPO announced Nov 29 2026, ≥80% retained"
+        ],
+        "noChange": [
+          "BKR",
+          "Valmet",
+          "SPGI",
+          "COO",
+          "DT",
+          "DIS"
+        ],
+        "recommendations": [
+          "/market-analyst CHG.L (activist-claimed SOTP upside >30%, unverified)",
+          "/market-analyst SOLV (spin-vs-sale decision now live)",
+          "/market-analyst BAYRY (Roundup blocker cleared)"
+        ]
+      }
+    },
+    {
       "runAt": "2026-11-01T10:10:00.569914+01:00",
       "summary": "2 new candidates found (Cooper Companies, S&P Global), 4 status changes (Intertek: separation review → resolved via EQT take-private)",
       "content": {
@@ -44,47 +108,6 @@
         ],
         "noChange": "BAYN (Roundup ruling pending), VOYA (no-confidence vote Nov 24), SOLV (Q3 results Nov 5), TRIP (TheFork close pending), BP (India CCI pending)",
         "recommendation": "No pre-announcement → announced escalation this month, so no mandatory /market-analyst run. Optional: /market-analyst COO (new ~5/7 activist breakup name) and /market-analyst SPGI (Capital IQ separation review)."
-      }
-    },
-    {
-      "runAt": "2026-10-01T10:10:20.8092542+02:00",
-      "summary": "2 new candidates found (H.B. Fuller, Intertek), 4 status changes (Delivery Hero: pre-announcement → resolved via €13B Uber takeover)",
-      "content": {
-        "newCandidates": [
-          {
-            "company": "H.B. Fuller",
-            "ticker": "FUL",
-            "priority": "watch",
-            "score": "~4/7",
-            "note": "Ancora bid $1.1-1.2B for the Building Adhesive Solutions segment (Aug 12); board rejected Aug 24 citing undervaluation and 30+ shared plants; Ancora raised to $1.2-1.4B with a Fortress financing letter (Sep 29) and is demanding a formal strategic-alternatives review. Carve-out sale rather than spinoff; management resisting."
-          },
-          {
-            "company": "Intertek",
-            "ticker": "ITRK.L / IKTSY",
-            "priority": "watch",
-            "score": "~2/7",
-            "note": "Backfilled: board launched a strategic review Apr 14 2026 to separate Energy & Infrastructure via sale or demerger (sale-led, buyer interest 'encouraging'), targeting mid-2027; rejected three EQT take-private bids up to £58/share. Board-initiated, like Valmet."
-          }
-        ],
-        "statusChanges": [
-          {
-            "company": "Delivery Hero (DHER)",
-            "change": "RESOLVED VIA TAKEOVER — Uber signed a business combination agreement Jul 16 2026: €41.50/share cash, ~€13B equity, board-backed, Prosus irrevocable; 14 overlapping markets sold to SSW Partners for €1.4B; EU/Saudi review; close H2 2027. Östberg reversed his exit Sep 24 and stays through the sale. Missed by Aug/Sep runs. Now merger arb; removed from active watch."
-          },
-          {
-            "company": "Voya Financial (VOYA)",
-            "change": "TCIM (~4.65%) filed definitive proxy for a non-binding no-confidence vote on board/management; record date Sep 30, meeting Nov 24 2026."
-          },
-          {
-            "company": "Bayer AG (BAYN.DE / BAYRY)",
-            "change": "Sept 14 final-approval hearing on the $7.25B Roundup settlement held; 100+ objectors; no ruling yet, expected within weeks."
-          },
-          {
-            "company": "BP",
-            "change": "Castrol/Stonepeak: ACCC and Pakistan CCP approvals in; only India CCI pending; year-end close on track."
-          }
-        ],
-        "recommendation": "No pre-announcement → announced escalation this month, so no mandatory /market-analyst run. Optional: /market-analyst DHER to check the merger-arb spread against €41.50."
       }
     }
   ]
