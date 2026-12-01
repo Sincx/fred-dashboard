@@ -18,8 +18,9 @@ script still served 11-25 rows), because refresh-technicals hasn't run since ~11
 FX: EUR/USD 1.0861 (was 1.0975, a stronger dollar) | GBP/EUR 1.1984.
 Options: Black-Scholes using options_pricing.py functions on 12-01 underlyings (ORCL 63.4% trailing vol, PLTR 66.5%).
 NBIS is still a hand estimate at 80% vol, kept for continuity. Its own trailing vol is 129%, which would put the mark much higher (see below).
-Row-level data quality: check_data_quality.py was started in the background and had printed nothing by write time (normal
-for this step). No figure below depends on it.
+Row-level data quality (check_data_quality.py, finished after write time): 1 auto-recovered, 113 still failing, 112 at
+3+ days (NEEDS MANUAL REVIEW). The only holdings affected are the known gaps: ACN/ZOE fundamentals (no sa_prefix), QXO-PB
+fundamentals (no source) and the NBIS option mark (missing strike/expiry). None changes a price or TA figure here.
 
 PORTFOLIO SNAPSHOT
   Positions:        21 open (17 long equity, 1 short, 3 options)
