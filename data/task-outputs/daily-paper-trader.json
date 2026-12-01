@@ -5,25 +5,25 @@
   "icon": "📈",
   "runs": [
     {
+      "runAt": "2026-12-01T23:38:41.612480+01:00",
+      "summary": "WMG (B)",
+      "picks": {
+        "p1": {
+          "ticker": "WMG",
+          "strategy": "B — Momentum",
+          "entry": 32.43,
+          "stop": 27.57,
+          "t1": 40.54,
+          "t2": 48.65
+        }
+      },
+      "content": "Warner Music is 6.6% below its 52-week high and above its 50/200-day averages after FY26 adjusted OIBDA rose 23% on 14.9% subscription-streaming growth, at ~13.4x forward earnings; UNH was trimmed to make room."
+    },
+    {
       "runAt": "2026-11-26T23:36:07.6320059+01:00",
       "summary": "No trade (US Thanksgiving holiday)",
       "picks": {},
       "content": "US markets closed for Thanksgiving, so no trade was entered; price-update-only run with no stop/T1/T2/signal triggers, AUTO and BATS repriced to LSE closes, Net P&L +$1,474 (+1.47%), €1,743 cap headroom."
-    },
-    {
-      "runAt": "2026-11-25T23:39:50.6149113+01:00",
-      "summary": "BATS (E)",
-      "picks": {
-        "p1": {
-          "ticker": "BATS.L",
-          "strategy": "E — Sector Rotation",
-          "entry": 4556.0,
-          "stop": 3872.6,
-          "t1": 5695.0,
-          "t2": 6834.0
-        }
-      },
-      "content": "Staples lead the quarter and BAT trades at ~11.8x forward earnings with a ~5.6% yield and a running £1.3bn buyback, 8% below its 52-week high (prices in GBX; ITX trimmed for capacity)."
     }
   ]
 }
