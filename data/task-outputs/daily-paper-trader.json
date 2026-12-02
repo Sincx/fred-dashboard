@@ -5,6 +5,21 @@
   "icon": "📈",
   "runs": [
     {
+      "runAt": "2026-12-03T00:21:44.857240+01:00",
+      "summary": "NESN (E)",
+      "picks": {
+        "p1": {
+          "ticker": "NESN",
+          "strategy": "E — Sector Rotation",
+          "entry": 87.56,
+          "stop": 74.43,
+          "t1": 109.45,
+          "t2": 131.34
+        }
+      },
+      "content": "Staples lead the quarter and Nestlé's turnaround is showing volume-led growth (Q3 OSG +4.0%, RIG +2.8%) at ~18x forward earnings with a ~3.6% yield, near its 52-week high; SAP was trimmed to make room."
+    },
+    {
       "runAt": "2026-12-01T23:38:41.612480+01:00",
       "summary": "WMG (B)",
       "picks": {
@@ -18,12 +33,6 @@
         }
       },
       "content": "Warner Music is 6.6% below its 52-week high and above its 50/200-day averages after FY26 adjusted OIBDA rose 23% on 14.9% subscription-streaming growth, at ~13.4x forward earnings; UNH was trimmed to make room."
-    },
-    {
-      "runAt": "2026-11-26T23:36:07.6320059+01:00",
-      "summary": "No trade (US Thanksgiving holiday)",
-      "picks": {},
-      "content": "US markets closed for Thanksgiving, so no trade was entered; price-update-only run with no stop/T1/T2/signal triggers, AUTO and BATS repriced to LSE closes, Net P&L +$1,474 (+1.47%), €1,743 cap headroom."
     }
   ]
 }
