@@ -5,12 +5,12 @@
     "icon": "ðŸ“Ž",
     "runs": [
         {
-            "runAt": "2026-12-01T23:19:20.2066199+01:00",
-            "summary": "No new clippings",
-            "content": "Clippings folder empty."
+            "runAt": "2026-12-03T00:12:48.698690+01:00",
+            "summary": "1 clipping processed",
+            "content": "- New privacy settings for Search services and Google Play (Google email, 2026-12-02) → technology → wiki/technology/source-google-search-play-privacy-settings-2026-12.md. Search/Play history split from Web & App Activity; new gen-AI model-training setting is on by default if Web & App Activity is on."
         },
         {
-            "runAt": "2026-11-26T23:19:53.1818159+01:00",
+            "runAt": "2026-12-01T23:19:20.2066199+01:00",
             "summary": "No new clippings",
             "content": "Clippings folder empty."
         }
