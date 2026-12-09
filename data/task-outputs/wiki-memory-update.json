@@ -5,14 +5,14 @@
     "icon": "ðŸ—‚ï¸",
     "runs": [
         {
+            "runAt": "2026-12-09T20:04:08.0741970+01:00",
+            "summary": "Memory index updated - 2 new pages, 1 new thread, 1 resolved",
+            "content": "- Last updated -> 2026-12-09\n- Finance row: NESN paper trade page (12-03, Strategy E, CHF; SAP trimmed)\n- Technology row: source-google-search-play-privacy-settings-2026-12 (overview sources 8->9)\n- Meta row: no wiki-thinker runs 12-03 to 12-09\n- Open Threads added: possible scheduler outage - no wiki writes after 12-03 00:24 (Chemring 12-08 results missed; ORCL put deadline 12-14)\n- Open Threads refreshed: briefing thread now 12-02 (EUR 22,032; CF/APA/BMY ideas); paper trading thread now 12-03 (NESN, EUR 1,402 headroom)\n- Resolved: 12-01 pipeline-stale thread (pipeline healthy again 12-02)"
+        },
+        {
             "runAt": "2026-12-03T00:12:31.5140672+01:00",
             "summary": "Memory index updated - 0 new pages, 2 new threads, 0 resolved",
             "content": "- Last updated -> 2026-12-03\n- Meta row: wiki-thinker at 114 runs (through 12-02)\n- Open Threads added: 12-02 company scanner (LKQ, TRIP auto-added; H.B. Fuller to pending review); 12-02 thinker connection (WMG trade vs 2018 Spotify ABN, check DSP price-rise share of streaming growth)\n- No new wiki pages since 12-01; 12-02 email-to-clipping (1 Google privacy email) not added, routine"
-        },
-        {
-            "runAt": "2026-12-01T23:54:30.314962+01:00",
-            "summary": "Memory index updated - 4 new pages (2 book pages, Running the Game ep 26, WMG paper trade), 2 new threads, 1 resolved",
-            "content": "- Last updated -> 2026-12-01\n- Books row: book-summarizer 12-01 added book-last-words (Carlin) and book-never-have-your-dog-stuffed (Alda); Black Company added to books-from-podcasts; summarizer wrote no log.md line\n- Podcasts row: Running the Game ep 26 (Sandboxing) added\n- Finance row: WMG paper trade page (Strategy B, UNH trimmed); spinoff-monitor 12-01 (Chemring, LKQ new; Bayer settlement approved; MCHP PMC carve-out)\n- Meta row: wiki-thinker at 113 runs; no scheduled tasks ran 11-27 to 11-30\n- Open Threads refreshed: 11-26 briefing replaced by 12-01 (~EUR 21,941; ADBE and SAP new Exits, IQV back to Watch, HPQ/EVO pending ideas); paper trading now 12-01 WMG entry; outage thread notes spinoff-monitor and book-summarizer ran\n- Open Threads added: stale pipeline (refresh-technicals 112h, no runs since 11-27); PMC Solutions EDGAR watch + Chemring Roke check at 12-08 results\n- Open Threads resolved: Books 10-29 frozen-history idea (Alda and Carlin reads logged)"
         }
     ]
 }
