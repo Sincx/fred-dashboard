@@ -5,14 +5,14 @@
     "icon": "📊",
     "runs": [
         {
+            "runAt": "2026-12-09T20:10:34.5395149+01:00",
+            "summary": "Data through Dec 8 close (all 7 ETFs). YTD: IWD +23.6%, IWN +13.9%, IWF -7.9%. Growth/value spread: -3153 bps (value leads), 333 bps wider than Nov 23; 2nd-highest of 2026.",
+            "content": "YTD 2026 (through Dec 8 settled close; run Wed 12-09 intraday, live bar excluded): IWD +23.6%, IWN +13.9%, IVE +13.5%, IWM +10.6%, SPY +7.0%, QQQ +6.1%, IWF -7.9%. Growth vs value spread: -3153 bps (value leads), widened 333 bps from -2820 bps on Nov 23 (path: -3132 Nov 27, -3038 Dec 4); 115 bps below the Nov 20 high of -3268. The Nov 23 growth snapback faded: since then QQQ -0.2pp, IWF -1.0pp, IWD and IVE +2.3pp each; small caps rallied in Thanksgiving week then gave it back (IWN net +0.2pp). IWD lead over IWN 9.7pp, widest in series; IVE 0.4pp behind IWN. Q4 partials: QQQ -12.2%, IWF -13.3% vs IWD +3.8%. QQQ/IWF gap 1327 -> 1406 bps. Mon 11-30 and 12-07 runs were missed."
+        },
+        {
             "runAt": "2026-11-24T16:04:31.875772+01:00",
             "summary": "Data through Nov 23 close (all 7 ETFs). YTD: IWD +21.3%, IWN +13.6%. Growth/value spread: -2820 bps (value leads), 96 bps tighter than Nov 13 after a -3268 bps 2026 high on Nov 20.",
             "content": "YTD 2026 (through Nov 23 settled close): IWD +21.3%, IWN +13.6%, IVE +11.2%, IWM +8.7%, SPY +6.8%, QQQ +6.3%, IWF -6.9%. Data through: 2026-11-23 settled close (run was Tue intraday; live 11-24 bar excluded, all 7 tickers OK). YTD leaders: IWD +21.3%, IWN +13.6%. Growth vs value spread: -2820 bps (value leads), compressed 96 bps net from -2916 bps on 11-13, via a new 2026 high of -3268 bps on Fri 11-20 (6th straight weekly widening) and a 448 bps one-day reversal on 11-23. Market-wide rout to 11-20 (SPY -8.6% wk, IWF -11.5%, QQQ -10.5%, VIX 35.9), then IWF +8.0%/QQQ +7.0% Monday; moves corroborated by index data. IWD largest net YTD drop (-5.3pp); IWF -6.9% (series low -13.8% on 11-20). QQQ/IWF gap 1370 -> 1327 bps."
-        },
-        {
-            "runAt": "2026-11-16T09:06:14.8528192+01:00",
-            "summary": "Data through Nov 13 (all 7 ETFs). YTD leaders: IWD +26.5%, IWN +18.6%. Growth/value spread: -2916 bps (value leads), +15 bps from -2901 bps - essentially flat, 5th straight week of widening and 4th straight 2026 high.",
-            "content": "YTD 2026 (through Nov 13, compounded Q1 x Q2 x Q3 x Q4-partial from yfinance via etf_returns.py): IWD +26.5%, IWN +18.6%, IVE +15.5%, IWM +13.5%, SPY +11.5%, QQQ +11.1%, IWF -2.6%. Growth vs value spread: IWD +26.5% vs IWF -2.6% -> value leads by 2916 bps, up 15 bps from 2901 bps -- flat week, but still a new 2026 high; ~1570 bps of widening over five weeks (+653, +238, +228, +439, +15). Notable: broad rebound, all 7 ETFs up, recovering about half of the Nov 6 selloff -- QQQ largest mover (Q4 partial -11.3% -> -8.1%, YTD +3.9pp), IWF +2.7pp but still negative YTD. Value matched growth's bounce (IWD +2.8pp, IVE +3.1pp, both series highs), so the growth rally did not compress the spread. Small caps lagged (IWM +1.6pp, IWN +1.1pp). IWD lead over IWN widened to 7.9pp. QQQ still 6th, 0.4pp behind SPY. QQQ-IWF gap widened to 1370 bps from 1247."
         }
     ]
 }
