@@ -5,6 +5,21 @@
   "icon": "📈",
   "runs": [
     {
+      "runAt": "2026-12-09T20:11:23.594517+01:00",
+      "summary": "GILD (B)",
+      "picks": {
+        "p1": {
+          "ticker": "GILD",
+          "strategy": "B — Momentum",
+          "entry": 171.72,
+          "stop": 145.96,
+          "t1": 214.65,
+          "t2": 257.58
+        }
+      },
+      "content": "Gilead is 4.4% below its 52-week high and above its 50/200-day averages after raising FY26 product-sales guidance to $30.7–31.0B, at ~16.9x forward earnings; DECK was trimmed to make room."
+    },
+    {
       "runAt": "2026-12-03T00:21:44.857240+01:00",
       "summary": "NESN (E)",
       "picks": {
@@ -18,21 +33,6 @@
         }
       },
       "content": "Staples lead the quarter and Nestlé's turnaround is showing volume-led growth (Q3 OSG +4.0%, RIG +2.8%) at ~18x forward earnings with a ~3.6% yield, near its 52-week high; SAP was trimmed to make room."
-    },
-    {
-      "runAt": "2026-12-01T23:38:41.612480+01:00",
-      "summary": "WMG (B)",
-      "picks": {
-        "p1": {
-          "ticker": "WMG",
-          "strategy": "B — Momentum",
-          "entry": 32.43,
-          "stop": 27.57,
-          "t1": 40.54,
-          "t2": 48.65
-        }
-      },
-      "content": "Warner Music is 6.6% below its 52-week high and above its 50/200-day averages after FY26 adjusted OIBDA rose 23% on 14.9% subscription-streaming growth, at ~13.4x forward earnings; UNH was trimmed to make room."
     }
   ]
 }
