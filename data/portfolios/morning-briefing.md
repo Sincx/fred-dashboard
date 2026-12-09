@@ -21,8 +21,8 @@ at run time, so today's US prints are intraday and quoted separately where they 
 TA from the pipeline's own indicators.py on those bars.
 FX: EUR/USD 1.0818 (was 1.0841) | GBP/EUR 1.1990 (was 1.2001).
 Options: Black-Scholes with options_pricing.py functions on 12-08 underlyings and trailing vol. NBIS is still a hand mark at 80% vol.
-Row-level data quality: check_data_quality.py was started this run but was still retrying rows at write time. It's slow,
-see the 10-06 note. Known holding gaps are unchanged: ACN-EU/ZOE/EDEN/FLUT/QXO-PB have no MF rank, and the NBIS option row
+Row-level data quality: check_data_quality.py printed nothing and was killed at the 15-minute timeout. This is the same hang
+seen on 09-29, so the row-level results are unknown. Known holding gaps are unchanged: ACN-EU/ZOE/EDEN/FLUT/QXO-PB have no MF rank, and the NBIS option row
 lacks strike/expiry/type.
 
 PORTFOLIO SNAPSHOT
