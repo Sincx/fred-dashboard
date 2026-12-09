@@ -1,18 +1,18 @@
 ﻿{
-    "taskId": "recipe-recommender",
-    "label": "Recipe Recommender",
-    "schedule": "Fri 9:04 AM",
-    "icon": "🍽",
-    "runs": [
-        {
-            "runAt": "2026-11-24T16:02:32.200591+01:00",
-            "summary": "3 new recipes: Skillet Meatballs with Provolone, Roast Chicken with Octo Vinaigrette, Feijoada",
-            "content": "1. Skillet Meatballs in Tomato Sauce with Provolone and Garlic Bread, inspired by Lucinda Scala Quinn. A 45-minute one-pan weeknight supper under a bubbling cheese lid.\n2. Roast Chicken with Octo Vinaigrette and Charred Brussels Sprouts, inspired by David Chang. The technique dish: a spatchcocked, dry-brined bird with a sharp garlic, ginger, chilli and soy dressing.\n3. Feijoada (Brazilian Black Bean and Pork Stew) with Orange and Farofa, inspired by Anthony Bourdain. The wild card: a slow, smoky Saturday-lunch project with black beans, ribs and sausage."
-        },
-        {
-            "runAt": "2026-11-13T09:07:34.0000000+01:00",
-            "summary": "3 new recipes: Mapo Tofu, French Onion Soup Gratinée, Baked Vacherin Mont d'Or",
-            "content": "1. Mapo Tofu with Pork and Sichuan Peppercorn, inspired by David Chang. A 30-minute numbing-hot weeknight bowl of soft tofu and crisp pork in chilli bean sauce over rice.\n2. Soupe à l'Oignon Gratinée (Les Halles French Onion Soup), inspired by Anthony Bourdain. The technique dish: a kilo of onions caramelised to mahogany, dark stock, and a blistered Gruyère lid.\n3. Baked Vacherin Mont d'Or with New Potatoes, Cornichons and Ham, inspired by Nigel Slater. The wild card: a seasonal winter cheese baked molten in its box with garlic, thyme and white wine."
-        }
-    ]
+    "taskId":  "recipe-recommender",
+    "label":  "Recipe Recommender",
+    "schedule":  "Fri 9:04 AM",
+    "icon":  "🍽",
+    "runs":  [
+                 {
+                     "runAt":  "2026-12-09T20:12:19.9385703+01:00",
+                     "summary":  "3 new recipes: Gochujang-Glazed Salmon, Coq au Vin, Marmalade and Mustard Glazed Ham",
+                     "content":  "1. Gochujang-Glazed Salmon with Sesame Spinach and Rice, inspired by David Chang. A 25-minute weeknight dinner: salmon seared then grilled under a sweet-hot gochujang glaze, with spinach namul.\n2. Coq au Vin (Les Halles Style), inspired by Anthony Bourdain. The technique dish: properly browned chicken braised in red wine with lardons, shallots and mushrooms, and the sauce reduced to a gloss.\n3. Marmalade and Mustard Glazed Ham with Spiced Red Cabbage, inspired by Nigel Slater. The wild card: an early Christmas ham, simmered in cider then lacquered, with leftovers for days."
+                 },
+                 {
+                     "runAt":  "2026-11-24T16:02:32.200591+01:00",
+                     "summary":  "3 new recipes: Skillet Meatballs with Provolone, Roast Chicken with Octo Vinaigrette, Feijoada",
+                     "content":  "1. Skillet Meatballs in Tomato Sauce with Provolone and Garlic Bread, inspired by Lucinda Scala Quinn. A 45-minute one-pan weeknight supper under a bubbling cheese lid.\n2. Roast Chicken with Octo Vinaigrette and Charred Brussels Sprouts, inspired by David Chang. The technique dish: a spatchcocked, dry-brined bird with a sharp garlic, ginger, chilli and soy dressing.\n3. Feijoada (Brazilian Black Bean and Pork Stew) with Orange and Farofa, inspired by Anthony Bourdain. The wild card: a slow, smoky Saturday-lunch project with black beans, ribs and sausage."
+                 }
+             ]
 }
