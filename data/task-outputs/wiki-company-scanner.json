@@ -5,14 +5,14 @@
   "icon": "🔎",
   "runs": [
     {
+      "runAt": "2026-12-09T20:26:45.784695+01:00",
+      "summary": "6 auto-added, 1 pending review",
+      "content": "Scanned 29 wiki pages changed since 2026-12-02, mostly the new Burry clippings (Portpourri 11-25, year-end CU universe ranking, Big Safe Stocks, Build-A-Bear, NVIDIA) plus the NESN and GILD paper trades. Auto-added Chewy (CHWY), Crocs (CROX), GitLab (GTLB), HubSpot (HUBS), Waste Connections (WCN) and Zoom (ZM) from Burry's ranked universe, all SEC matches; Sallie Mae (SLM) went to pending review on a name-format miss. The other 27 (incl. MELI, JD, BYD, BIRK, BBW, SFM, MOH, VEEV, FOUR, MSCI, QXO, GILD, Nestlé) were already tracked."
+    },
+    {
       "runAt": "2026-12-02T09:13:54.5138864+01:00",
       "summary": "2 auto-added, 1 pending review",
       "content": "Scanned 19 wiki pages changed since 2026-11-25: the 12-01 spinoff-monitor update, the BATS and WMG paper trades, the portfolio briefing, podcast/book pages and cross-domain themes. Auto-added LKQ (Ananym's Europe-separation campaign) and Tripadvisor (TRIP, Pale Fire stake and CEO/CFO exits), both exact SEC matches; H.B. Fuller (NYSE FUL, Ancora sale push) went to pending review on a name-format miss. The other 10 (incl. Chemring, Microchip, Bayer, Solventum, Voya, BATS, WMG, HPQ, Evolution, Fidelity European Trust) were already tracked."
-    },
-    {
-      "runAt": "2026-11-25T09:12:03.368361+01:00",
-      "summary": "5 auto-added, 0 pending review",
-      "content": "Scanned 55 wiki pages changed since 2026-11-24, mainly the late 11-24 Morningstar and Burry batch and the TJX paper trade (long living pages checked by their new dated entries). Auto-added CNH Industrial (CNH), Energy Transfer (ET), AptarGroup (ATR), Thor Industries (THO) and Dick's Sporting Goods (DKS), all exact SEC matches. The other 38 were already tracked; the resolver missed 9 of those on name format (CLX, APH, OKE, DVN, AOS, TJX, FER, HRL, AGCO), but Turso already has them, so nothing went to pending review."
     }
   ]
 }
