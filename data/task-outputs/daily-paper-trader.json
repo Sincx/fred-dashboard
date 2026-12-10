@@ -5,6 +5,21 @@
   "icon": "📈",
   "runs": [
     {
+      "runAt": "2026-12-10T08:54:02.280931+01:00",
+      "summary": "NTAP (D)",
+      "picks": {
+        "p1": {
+          "ticker": "NTAP",
+          "strategy": "D — Earnings Catalyst",
+          "entry": 180.82,
+          "stop": 153.7,
+          "t1": 226.03,
+          "t2": 271.23
+        }
+      },
+      "content": "NetApp beat FQ2 (revenue +35% YoY to $2.30B) and raised FY27 revenue guidance ~12%, yet trades 24% below its 52-week high at ~16x FY27 EPS; FTV (−1.43%) trimmed to make room."
+    },
+    {
       "runAt": "2026-12-09T20:11:23.594517+01:00",
       "summary": "GILD (B)",
       "picks": {
@@ -18,21 +33,6 @@
         }
       },
       "content": "Gilead is 4.4% below its 52-week high and above its 50/200-day averages after raising FY26 product-sales guidance to $30.7–31.0B, at ~16.9x forward earnings; DECK was trimmed to make room."
-    },
-    {
-      "runAt": "2026-12-03T00:21:44.857240+01:00",
-      "summary": "NESN (E)",
-      "picks": {
-        "p1": {
-          "ticker": "NESN",
-          "strategy": "E — Sector Rotation",
-          "entry": 87.56,
-          "stop": 74.43,
-          "t1": 109.45,
-          "t2": 131.34
-        }
-      },
-      "content": "Staples lead the quarter and Nestlé's turnaround is showing volume-led growth (Q3 OSG +4.0%, RIG +2.8%) at ~18x forward earnings with a ~3.6% yield, near its 52-week high; SAP was trimmed to make room."
     }
   ]
 }
