@@ -5,6 +5,21 @@
   "icon": "📈",
   "runs": [
     {
+      "runAt": "2026-12-11T23:38:50.086307+01:00",
+      "summary": "ULVR (E)",
+      "picks": {
+        "p1": {
+          "ticker": "ULVR",
+          "strategy": "E — Sector Rotation",
+          "entry": 5098.0,
+          "stop": 4333.3,
+          "t1": 6372.5,
+          "t2": 7647.0
+        }
+      },
+      "content": "Unilever (pence) raised its FY26 outlook on volume-led Q3 growth (USG 5.2%) and trades 6.8% below its 52-week high at ~17.4x forward as staples lead a risk-off week; JPM (−2.57%, 189 days) trimmed to make room."
+    },
+    {
       "runAt": "2026-12-10T08:54:02.280931+01:00",
       "summary": "NTAP (D)",
       "picks": {
@@ -18,21 +33,6 @@
         }
       },
       "content": "NetApp beat FQ2 (revenue +35% YoY to $2.30B) and raised FY27 revenue guidance ~12%, yet trades 24% below its 52-week high at ~16x FY27 EPS; FTV (−1.43%) trimmed to make room."
-    },
-    {
-      "runAt": "2026-12-09T20:11:23.594517+01:00",
-      "summary": "GILD (B)",
-      "picks": {
-        "p1": {
-          "ticker": "GILD",
-          "strategy": "B — Momentum",
-          "entry": 171.72,
-          "stop": 145.96,
-          "t1": 214.65,
-          "t2": 257.58
-        }
-      },
-      "content": "Gilead is 4.4% below its 52-week high and above its 50/200-day averages after raising FY26 product-sales guidance to $30.7–31.0B, at ~16.9x forward earnings; DECK was trimmed to make room."
     }
   ]
 }
