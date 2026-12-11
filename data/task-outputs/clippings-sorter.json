@@ -5,14 +5,14 @@
     "icon": "ðŸ“Ž",
     "runs": [
         {
+            "runAt": "2026-12-11T23:18:53+01:00",
+            "summary": "No new clippings",
+            "content": "Clippings folder empty."
+        },
+        {
             "runAt": "2026-12-10T23:28:47.390462+01:00",
             "summary": "17 clippings processed",
             "content": "17 clippings processed, 2 duplicates deleted (NVIDIA posts already ingested 11-24). Clippings folder now empty.\n\n- Burry Portpourri Nov 25 → finance → wiki/finance/investor-letters/source-burry-portpourri-2026-11-25.md\n- Burry \"Big, Safe Stocks? The Generals\" (Nov 30) → finance → wiki/finance/investor-letters/source-burry-big-safe-stocks-generals-2026-11-30.md (new shorts: COST, AAPL, APO, CTAS, JPM, GE, KO, ARES, MS, WCN)\n- Burry CU Universe ranking Dec 3 → finance → wiki/finance/investor-letters/source-burry-cu-universe-ranking-2026-12-03.md\n- Burry Build-A-Bear Part III (Dec 4) → finance → wiki/finance/investor-letters/source-burry-build-a-bear-part3-2026-12-04.md\n- Burry 2026 Year-End CU Universe review (Dec 7) → finance → wiki/finance/investor-letters/source-burry-year-end-cu-universe-2026-12-07.md (only JD below IV15)\n- Morningstar 33 Undervalued Stocks for 2027 → finance → wiki/finance/morningstar/source-morningstar-33-undervalued-stocks-2027-2026-12-09.md\n- Morningstar 5 Undervalued Dividend Raisers (Dec) → finance → wiki/finance/morningstar/source-morningstar-dividend-raises-2026-12-07.md\n- Morningstar Top High-Dividend ETFs for 2027 → finance → wiki/finance/morningstar/source-morningstar-high-dividend-etfs-2027-2026-12-08.md\n- Magic formula investing (Wikipedia) → finance → wiki/finance/concepts/source-magic-formula-investing-wikipedia.md\n- Tyler Cowen, How do you ask good questions? → learning → wiki/learning/source-cowen-how-to-ask-good-questions.md\n- Mark Manson, The Most Important Question of Your Life → learning → wiki/learning/source-manson-most-important-question.md\n- Amy Deng, I Solved My Mystery Fatigue with AI → health → wiki/health/source-deng-mystery-fatigue-ai-2026.md\n- 5 Slack/Google emails (Fred Bot workspace set-up; Business+ trial ends 2027-01-07) → technology → wiki/technology/source-fred-bot-slack-workspace-setup-2026-12.md\n\nWatchlist: 18 Morningstar names added (MKC, FANG, MTB, DTE, HPE + 13 from the 2027 list), 10 Burry shorts added, ~25 Burry rows updated.\nPipeline config: 17 tickers added to Morningstar-US (rows 196-212), 5 to Burry (APO, CTAS, GE, ARES, WCN); Burry now rows 213-249. Sheet rows not yet verified."
-        },
-        {
-            "runAt": "2026-12-09T20:02:35.640756+01:00",
-            "summary": "No new clippings",
-            "content": "Clippings folder empty."
         }
     ]
 }
