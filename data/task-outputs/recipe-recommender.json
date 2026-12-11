@@ -5,14 +5,14 @@
     "icon":  "🍽",
     "runs":  [
                  {
+                     "runAt":  "2026-12-11T13:21:22.0224165+01:00",
+                     "summary":  "3 new recipes: Cumin Lamb Stir-Fry, Cataplana, Clementine and Almond Cake",
+                     "content":  "1. Cumin Lamb Stir-Fry with Wide Noodles, inspired by David Chang. A 30-minute weeknight wok dish: lamb seared hard with cumin, chilli and Sichuan pepper, tossed with noodles and black vinegar.\n2. Cataplana (Portuguese Clam, Pork and Chorizo Stew), inspired by Anthony Bourdain. Marinated pork and chorizo simmered with peppers and tomato, finished with clams steamed open in the pot.\n3. Clementine and Almond Cake with Spiced Clementine Syrup, inspired by Nigel Slater. The wild card: a whole-boiled-fruit, gluten-free cake that keeps all week into Christmas."
+                 },
+                 {
                      "runAt":  "2026-12-09T20:12:19.9385703+01:00",
                      "summary":  "3 new recipes: Gochujang-Glazed Salmon, Coq au Vin, Marmalade and Mustard Glazed Ham",
                      "content":  "1. Gochujang-Glazed Salmon with Sesame Spinach and Rice, inspired by David Chang. A 25-minute weeknight dinner: salmon seared then grilled under a sweet-hot gochujang glaze, with spinach namul.\n2. Coq au Vin (Les Halles Style), inspired by Anthony Bourdain. The technique dish: properly browned chicken braised in red wine with lardons, shallots and mushrooms, and the sauce reduced to a gloss.\n3. Marmalade and Mustard Glazed Ham with Spiced Red Cabbage, inspired by Nigel Slater. The wild card: an early Christmas ham, simmered in cider then lacquered, with leftovers for days."
-                 },
-                 {
-                     "runAt":  "2026-11-24T16:02:32.200591+01:00",
-                     "summary":  "3 new recipes: Skillet Meatballs with Provolone, Roast Chicken with Octo Vinaigrette, Feijoada",
-                     "content":  "1. Skillet Meatballs in Tomato Sauce with Provolone and Garlic Bread, inspired by Lucinda Scala Quinn. A 45-minute one-pan weeknight supper under a bubbling cheese lid.\n2. Roast Chicken with Octo Vinaigrette and Charred Brussels Sprouts, inspired by David Chang. The technique dish: a spatchcocked, dry-brined bird with a sharp garlic, ginger, chilli and soy dressing.\n3. Feijoada (Brazilian Black Bean and Pork Stew) with Orange and Farofa, inspired by Anthony Bourdain. The wild card: a slow, smoky Saturday-lunch project with black beans, ribs and sausage."
                  }
              ]
 }
