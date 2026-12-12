@@ -5,14 +5,14 @@
     "icon": "ðŸ—‚ï¸",
     "runs": [
         {
+            "runAt": "2026-12-12T23:53:57.8223428+01:00",
+            "summary": "Memory index updated - 3 new pages, 2 new threads, 0 resolved",
+            "content": "- Last updated -> 2026-12-12\n- Podcasts row: 3 podcast-summarizer pages (What Now? x Johnny Harris pt 1, Table Top Babble 171, Kill List Berlin), all from descriptions only\n- Crypto row: 12-12 portfolio refresh (5 prices, $TEST unavailable, BTC -5.56%)\n- Meta row: wiki-thinker count to 118 runs through 12-12\n- Open Threads added: ULVR trim-then-re-entry cost 3.7% (tabulate for cooldown proposal); NEOM record to discount Saudi AI pledges\n- Nothing resolved"
+        },
+        {
             "runAt": "2026-12-11T23:53:38.2294730+01:00",
             "summary": "Memory index updated - 1 new page, 1 new thread, 1 thread refreshed",
             "content": "- Last updated -> 2026-12-11\n- Finance row: paper-trading/trades/2026-12-11-ULVR trade page\n- Open Threads added: GAW fan-recruitment check in January half-year results (12-11 thinker, from Burry BBW Part III)\n- Open Threads refreshed: paper trading now 12-11 (ULVR entry, JPM Step 3F trim, NTAP on WATCH -9.23%, Strategy A skipped again, EUR 1,272 headroom, net +$582)\n- Nothing resolved; recipe-recommender run (second set for week of 12-14) needed no index change"
-        },
-        {
-            "runAt": "2026-12-10T23:54:20.7339438+01:00",
-            "summary": "Memory index updated - 10 new pages, 4 new threads, 1 resolved",
-            "content": "- Last updated -> 2026-12-10\n- Finance row: 5 Burry source pages (Portpourri 11-25, Big Safe Stocks, CU ranking 12-03, BBW Part III, year-end CU universe), 3 Morningstar pages, magic-formula Wikipedia concept page; GILD (12-09) and NTAP (12-10) paper trade pages; 22 tickers added to pipeline config\n- Learning row: Cowen good-questions and Manson most-important-question source pages\n- Health row: source-deng-mystery-fatigue-ai-2026 (now 3 source pages + my-protocol)\n- Technology row: source-fred-bot-slack-workspace-setup-2026-12\n- Podcasts row: Designer Notes Rob Pardo parts 1-2 page; 12-09/12-10 recommender picks\n- Open Threads refreshed: briefing now 12-10 23:40 (EUR ~23,152; ADBE/LULU/BIRK exits; ORCL put decision before 12-14; Burry dropped ORCL put); paper trading now 12-10 (GILD, NTAP; DECK/FTV trims; capacity-trim ~-5% stop finding; numeric-stops proposal)\n- Open Threads added: NESN GLP-1 risk + Wood/Optispan grading (12-09 thinker); config.py rows 196-249 uncommitted/unverified + 12-09 scanner adds (SLM pending, WCN encoding); Slack Business+ trial ends 2027-01-07\n- Resolved: 12-09 possible scheduler outage thread (tasks resumed 12-09)"
         }
     ]
 }
