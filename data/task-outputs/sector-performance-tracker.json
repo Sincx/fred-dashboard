@@ -5,14 +5,14 @@
     "icon": "🏭",
     "runs": [
         {
+            "runAt": "2026-12-14T09:11:56.162119+01:00",
+            "summary": "Data through Dec 11 (Q4 51-day partial). Top 3: CIBR +48.9%, XLE +34.2%, XBI +28.3%. SPY P/E: 21.64x",
+            "content": "Top 5 YTD 2026: CIBR +48.9% (P/E 34.74x, Elevated), XLE +34.2% (12.78x, Cheap), XBI +28.3% (21.32x*, Fair, profitable holdings only), SMH +18.6% (21.36x, Fair), XLV +17.4% (31.47x, Elevated).\n\nBottom 5 YTD 2026: XME -18.4% (14.07x, Cheap), GLD -14.0% (P/E N/A), ICLN -12.1% (17.50x, Fair), GDX -8.0% (12.51x, Cheap), XLC -4.9% (15.87x, Fair).\n\nNotable shifts: broad three-session pullback since Dec 8 (SPY -2.7%; Q4 -7.5%, YTD +4.2%); 21 of 25 sectors fell, led by XLE -6.1%, KIE -5.8%, CIBR -5.7%, KRE -4.7%, XLU -4.4%; JETS +6.8% the standout gainer. Two band crossings: CIBR Expensive -> Elevated, XLK Elevated -> Fair; no sector is Expensive. Momentum: CIBR Accelerating -> Consolidating, XLV Accelerating -> Continuing, KIE Consolidating -> Fading, JETS Reversing -> Fading, KRE Fading -> Reversing. XLP (Q4 +10.8%) still the only Breakout. 12 of 25 sectors beat SPY YTD; 7 negative YTD (XLU flat). On-time pre-open run; all 26 tickers fetched."
+        },
+        {
             "runAt": "2026-12-09T20:13:01.172476+01:00",
             "summary": "Data through Dec 8 (Q4 48-day partial). Top 3: CIBR +57.9%, XLE +42.9%, XBI +29.4%. SPY P/E: 22.32x",
             "content": "Top 5 YTD 2026: CIBR +57.9% (P/E 36.41x, Expensive), XLE +42.9% (13.65x, Cheap), XBI +29.4% (21.42x*, Fair, profitable holdings only), XLV +21.1% (32.37x, Elevated), XLP +20.7% (24.59x, Fair).\n\nBottom 5 YTD 2026: XME -15.2% (14.64x, Cheap), GLD -13.0% (P/E N/A), ICLN -10.1% (17.55x, Fair), GDX -5.0% (12.85x, Cheap), XLC -4.2% (15.89x, Fair).\n\nNotable shifts: SPY flat over the 11 sessions since Nov 23 (+0.3%; Q4 -5.0%, YTD +7.1%) but wide dispersion: CIBR +18.7%, GDX +12.0%, XLC +7.8%, XBI +7.1% vs SMH -8.1%, KRE -5.6%, JETS -4.1%. Four band crossings: XRT Fair -> Cheap, XLC Cheap -> Fair, XLP Elevated -> Fair, CIBR Elevated -> Expensive. SMH (21.10x, Q4 -30.6%) now below SPY's P/E. Momentum: CIBR Consolidating -> Accelerating, XLV Continuing -> Accelerating, XBI Fading -> Consolidating, ITA Reversing -> Fading, JETS Fading -> Reversing. XLP (Q4 +14.1%) still the only Breakout. 13 of 25 sectors beat SPY YTD; 7 negative YTD. Run was 2 days late and mid-session, so returns were cut off at the Dec 8 close; there was no Dec 1 run. All 26 tickers fetched."
-        },
-        {
-            "runAt": "2026-11-24T16:07:51.672473+01:00",
-            "summary": "Data through Nov 23 (Q4 38-day partial). Top 3: XLE +36.6%, CIBR +33.2%, SMH +27.8%. SPY P/E: 22.34x",
-            "content": "Top 5 YTD 2026: XLE +36.6% (P/E 12.99x, Cheap), CIBR +33.2% (31.70x, Elevated), SMH +27.8% (23.68x, Fair), XBI +20.8% (20.48x*, Fair, profitable holdings only), XLP +18.6% (25.01x, Elevated).\n\nBottom 5 YTD 2026: XME -17.7% (14.03x, Cheap), GLD -16.0% (P/E N/A), GDX -15.1% (11.53x, Cheap), ICLN -13.2% (17.27x, Fair), XLC -11.2% (14.78x, Cheap).\n\nNotable shifts: sharp sell-off, then a violent rebound. SPY fell 8.6% in the week to Nov 20 and rose 4.7% on Nov 23 (Q4 -5.3%, YTD +6.7%). SMH fell 17.8% in that week, then rose 15.0% on Nov 23; XLE missed the rebound (-1.1%). No sector rose over the six sessions since Nov 13; CIBR (-0.2%) held up best. Three band crossings, all downward: XME and XLC Fair -> Cheap, SMH Elevated -> Fair; no sector is Expensive. Momentum: XRT, XLF, XLY Breakout -> Fading; KIE Breakout -> Consolidating; XLV Accelerating -> Continuing; ITA Fading -> Reversing. XLP (Q4 +12.1%) is the only Breakout left. 13 of 25 sectors beat SPY YTD; 7 are negative YTD (was 5). The run was a day late and mid-session, so returns were cut off at the Nov 23 close. JETS failed in the batch download and was retried successfully. SPY, SMH and JETS closes match a second source."
         }
     ]
 }
