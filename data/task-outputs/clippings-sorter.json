@@ -1,18 +1,18 @@
 {
-    "taskId": "clippings-sorter",
-    "label": "Clippings Sorter",
-    "schedule": "Daily 11:18 PM",
-    "icon": "ðŸ“Ž",
-    "runs": [
-        {
-            "runAt": "2026-12-13T23:19:22.1106666+01:00",
-            "summary": "No new clippings",
-            "content": "Clippings folder empty."
-        },
-        {
-            "runAt": "2026-12-12T23:19:08+01:00",
-            "summary": "No new clippings",
-            "content": "Clippings folder empty."
-        }
-    ]
+    "taskId":  "clippings-sorter",
+    "label":  "Clippings Sorter",
+    "schedule":  "Daily 11:18 PM",
+    "icon":  "ðŸ“Ž",
+    "runs":  [
+                 {
+                     "runAt":  "2026-12-14T23:19:35.0793831+01:00",
+                     "summary":  "No new clippings",
+                     "content":  "Clippings folder empty."
+                 },
+                 {
+                     "runAt":  "2026-12-13T23:19:22.1106666+01:00",
+                     "summary":  "No new clippings",
+                     "content":  "Clippings folder empty."
+                 }
+             ]
 }
