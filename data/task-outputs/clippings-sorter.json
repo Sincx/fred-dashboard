@@ -1,16 +1,16 @@
-{
+﻿{
     "taskId":  "clippings-sorter",
     "label":  "Clippings Sorter",
     "schedule":  "Daily 11:18 PM",
     "icon":  "ðŸ“Ž",
     "runs":  [
                  {
-                     "runAt":  "2026-12-14T23:19:35.0793831+01:00",
+                     "runAt":  "2026-12-15T23:19:06.4332787+01:00",
                      "summary":  "No new clippings",
                      "content":  "Clippings folder empty."
                  },
                  {
-                     "runAt":  "2026-12-13T23:19:22.1106666+01:00",
+                     "runAt":  "2026-12-14T23:19:35.0793831+01:00",
                      "summary":  "No new clippings",
                      "content":  "Clippings folder empty."
                  }
