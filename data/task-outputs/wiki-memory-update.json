@@ -1,6 +1,11 @@
 {
   "runs": [
     {
+      "runAt": "2026-12-15T22:53:35.430Z",
+      "summary": "Memory index updated — 1 new page, 1 thread added, 0 resolved",
+      "content": "- Last updated set to 2026-12-15\n- Finance row: added paper-trading/trades/2026-12-15-OR\n- Meta row: wiki-thinker run count 119 → 121 (through 12-15)\n- Books row: book-recommender 12-15 December picks (The Doom Loop, Finding Value in Numbers, Sitcom, The End of Everything)\n- New thread: paper trading 12-15 (OR entry, RIGL Step 3F exit, 35 open, €901 headroom, GILD WATCH −10.07%) + wiki-thinker NTAP/HBM AI-exposure connection\n- No threads resolved"
+    },
+    {
       "runAt": "2026-12-14T22:54:11.396Z",
       "summary": "Memory index updated — 1 new page, 2 threads added, 1 superseded",
       "content": "- Last updated set to 2026-12-14\n- Finance row: added paper-trading/trades/2026-12-14-REGN\n- New thread: paper trading 12-14 (REGN entry, PII Step 3F exit, 35 open, €1,152 headroom) + wiki-thinker oil exposure / IAG hedge idea\n- New thread: 12-14 growth-value and sector tracker results (spread −2,896 bps; CIBR/XLK band moves, Expensive band empty)\n- Briefing thread now 12-14 (supersedes 12-13; same 12-11 closes, ≈€23,330); ORCL put decision before 12-18 kept\n- No threads resolved"
