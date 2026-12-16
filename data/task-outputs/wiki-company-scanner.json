@@ -1,18 +1,18 @@
 {
-  "taskId": "wiki-company-scanner",
-  "label": "Wiki Company Scanner",
-  "schedule": "Weekly Wednesday 9:05 AM",
-  "icon": "🔎",
-  "runs": [
-    {
-      "runAt": "2026-12-09T20:26:45.784695+01:00",
-      "summary": "6 auto-added, 1 pending review",
-      "content": "Scanned 29 wiki pages changed since 2026-12-02, mostly the new Burry clippings (Portpourri 11-25, year-end CU universe ranking, Big Safe Stocks, Build-A-Bear, NVIDIA) plus the NESN and GILD paper trades. Auto-added Chewy (CHWY), Crocs (CROX), GitLab (GTLB), HubSpot (HUBS), Waste Connections (WCN) and Zoom (ZM) from Burry's ranked universe, all SEC matches; Sallie Mae (SLM) went to pending review on a name-format miss. The other 27 (incl. MELI, JD, BYD, BIRK, BBW, SFM, MOH, VEEV, FOUR, MSCI, QXO, GILD, Nestlé) were already tracked."
-    },
-    {
-      "runAt": "2026-12-02T09:13:54.5138864+01:00",
-      "summary": "2 auto-added, 1 pending review",
-      "content": "Scanned 19 wiki pages changed since 2026-11-25: the 12-01 spinoff-monitor update, the BATS and WMG paper trades, the portfolio briefing, podcast/book pages and cross-domain themes. Auto-added LKQ (Ananym's Europe-separation campaign) and Tripadvisor (TRIP, Pale Fire stake and CEO/CFO exits), both exact SEC matches; H.B. Fuller (NYSE FUL, Ancora sale push) went to pending review on a name-format miss. The other 10 (incl. Chemring, Microchip, Bayer, Solventum, Voya, BATS, WMG, HPQ, Evolution, Fidelity European Trust) were already tracked."
-    }
-  ]
+    "taskId":  "wiki-company-scanner",
+    "label":  "Wiki Company Scanner",
+    "schedule":  "Weekly Wednesday 9:05 AM",
+    "icon":  "🔎",
+    "runs":  [
+                 {
+                     "runAt":  "2026-12-16T09:11:36.9561363+01:00",
+                     "summary":  "7 auto-added, 0 pending review",
+                     "content":  "Scanned 97 wiki pages changed since 2026-12-09. The names came from Morningstar\u0027s 12-07 dividend raisers and 12-09 2027 picks, the NTAP/ULVR/REGN/OR paper trades and Burry\u0027s Generals shorts; most other pages were D\u0026D, podcast, health and lint touches. Auto-added Bath \u0026 Body Works (BBWI), BioMarin (BMRN), Capri (CPRI), Entegris (ENTG), Prestige Consumer Healthcare (PBH), StandardAero (SARO) and AeroVironment (AVAV), all exact SEC matches. 20 others were already tracked, and AMAT, USB and EL (sent to pending by the resolver) are already active S\u0026P 500 rows in Turso, so the review page is unchanged."
+                 },
+                 {
+                     "runAt":  "2026-12-09T20:26:45.784695+01:00",
+                     "summary":  "6 auto-added, 1 pending review",
+                     "content":  "Scanned 29 wiki pages changed since 2026-12-02, mostly the new Burry clippings (Portpourri 11-25, year-end CU universe ranking, Big Safe Stocks, Build-A-Bear, NVIDIA) plus the NESN and GILD paper trades. Auto-added Chewy (CHWY), Crocs (CROX), GitLab (GTLB), HubSpot (HUBS), Waste Connections (WCN) and Zoom (ZM) from Burry\u0027s ranked universe, all SEC matches; Sallie Mae (SLM) went to pending review on a name-format miss. The other 27 (incl. MELI, JD, BYD, BIRK, BBW, SFM, MOH, VEEV, FOUR, MSCI, QXO, GILD, Nestlé) were already tracked."
+                 }
+             ]
 }
