@@ -5,6 +5,21 @@
   "icon": "📈",
   "runs": [
     {
+      "runAt": "2026-12-16T23:40:04.173567+01:00",
+      "summary": "IDXX (B)",
+      "picks": {
+        "p1": {
+          "ticker": "IDXX",
+          "strategy": "B — Momentum",
+          "entry": 699.07,
+          "stop": 594.21,
+          "t1": 873.84,
+          "t2": 1048.61
+        }
+      },
+      "content": "IDEXX is up 38% in three months on a third FY26 guidance raise and sits 3.5% below its 52-week high above rising averages, a Burry-aligned healthcare leader; ZTS (−4.59%) was trimmed to make room."
+    },
+    {
       "runAt": "2026-12-15T23:39:12.598015+01:00",
       "summary": "OR.PA (E)",
       "picks": {
@@ -18,21 +33,6 @@
         }
       },
       "content": "L'Oréal leads the leading sector (staples +9% QTD) and held within 1% of its record high through a two-day rate- and AI-led sell-off; RIGL's remaining 2/3 was trimmed (blended +2.60%) to keep the book at 35."
-    },
-    {
-      "runAt": "2026-12-14T23:38:36.715716+01:00",
-      "summary": "REGN (B)",
-      "picks": {
-        "p1": {
-          "ticker": "REGN",
-          "strategy": "B — Momentum",
-          "entry": 1034.47,
-          "stop": 879.3,
-          "t1": 1293.09,
-          "t2": 1551.71
-        }
-      },
-      "content": "Regeneron is up 33.5% in three months on its first full quarter of Sanofi profit share (Q3 revenue +36%) yet trades at ~14x forward with an EYLEA HD syringe FDA decision and a $1B Sanofi upfront due by year-end; PII (−6.26%) trimmed to make room."
     }
   ]
 }
