@@ -1,14 +1,14 @@
 {
   "runs": [
     {
+      "runAt": "2026-12-17T22:53:47.463Z",
+      "summary": "Memory index updated — 0 new pages, 1 thread added, 1 superseded",
+      "content": "- Last updated set to 2026-12-17\n- Meta row: wiki-thinker run count 122 → 123 (through 12-17)\n- Briefing thread now 12-17 (supersedes 12-16): ≈€21,042, ACN new Exit, IQV Hold, EDEN Watch, sell ORCL put at 12-18 open, MU pending idea; added wiki-thinker ADBE/BIRK/LULU vs Burry IV15 connection\n- New thread: paper trading 12-17 (no trade, 35 open, €804 headroom, net +$353, GILD −9.99% ahead of 12-23 PDUFA; ZTS review still open)\n- No new wiki pages; no threads resolved"
+    },
+    {
       "runAt": "2026-12-16T22:53:57.493Z",
       "summary": "Memory index updated — 1 new page, 2 threads added, 1 superseded",
       "content": "- Last updated set to 2026-12-16\n- Finance row: added paper-trading/trades/2026-12-16-IDXX\n- Meta row: wiki-thinker run count 121 → 122 (through 12-16)\n- New thread: paper trading 12-16 (IDXX entry, ZTS Step 3F trim departing from 12-03 Burry-long decision, 35 open, €651 headroom, GILD off WATCH) + wiki-thinker attribution connection and 5/25 idea\n- New thread: 12-16 wiki-company-scanner (7 auto-added; AMAT/USB/EL resolver pending-despite-active gap)\n- Briefing thread now 12-16 (supersedes 12-14): ≈€21,915, ORCL short Review after earnings, ORCL put sell before 12-18\n- No threads resolved"
-    },
-    {
-      "runAt": "2026-12-15T22:53:35.430Z",
-      "summary": "Memory index updated — 1 new page, 1 thread added, 0 resolved",
-      "content": "- Last updated set to 2026-12-15\n- Finance row: added paper-trading/trades/2026-12-15-OR\n- Meta row: wiki-thinker run count 119 → 121 (through 12-15)\n- Books row: book-recommender 12-15 December picks (The Doom Loop, Finding Value in Numbers, Sitcom, The End of Everything)\n- New thread: paper trading 12-15 (OR entry, RIGL Step 3F exit, 35 open, €901 headroom, GILD WATCH −10.07%) + wiki-thinker NTAP/HBM AI-exposure connection\n- No threads resolved"
     }
   ]
 }
