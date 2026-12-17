@@ -1,188 +1,187 @@
 ════════════════════════════════════════════════════════
-  PORTFOLIO MANAGEMENT BRIEFING — 2026-12-16
+  PORTFOLIO MANAGEMENT BRIEFING — 2026-12-17
 ════════════════════════════════════════════════════════
 Portfolio management exercise — not financial advice. Confirm independently before trading.
 
-Run context: Wednesday 12-16, 23:40 CET (the Wednesday 23:30 slot). The last briefing was the Tue 12-15 23:40 run.
+Run context: Thursday 12-17, 23:40 CET (the Thursday 23:30 slot). The last briefing was the Wed 12-16 23:40 run.
 Turso check: no new trades or cash_ledger entries for trading-portfolio since 10-01, so nothing new to narrate.
-Pipeline health: **OK, all tracked tasks healthy** — but the price refresh was partial again.
-**Prices: Turso has no 12-15 US bars** (only 58 rows for 12-15 and 9 for 12-16 across the whole universe; Yahoo served
-no 12-15 bars this morning). So this briefing uses **Polygon 12-15 closes** for the US holdings (IQV, ADBE, FLUT, LULU,
-SFM, BIRK, ERO, ORCL, plus PLTR and NBIS for the puts). QXO-PB stays on 12-14. UK/EU holdings are now on **Mon 12-14**
-closes (they were on 12-11 yesterday); ACN is on 12-15. Polygon's 12-16 bars aren't available until tomorrow.
-RSI/MACD/SMA50 readings are all still from Turso's 12-14 bars.
-FX: EUR/USD 1.0675 (was 1.0764) | GBP/EUR 1.1954 (was 1.1937). The weaker dollar trims the EUR value of USD holdings ~0.8%.
-**ORCL reported on Monday evening and beat** (fiscal Q2 revenue +38% to $22.1bn, EPS $2.04 vs $1.88 expected, cloud
-infrastructure +146%). The stock jumped **+9.9% to $108.32 on Tuesday 12-15**. That roughly halves the ORCL put, which
-expires this Friday 12-18. Tuesday was also a bad day for US stocks (S&P −1.3%); Wednesday's rally (S&P +1.2%, AI names
-up) isn't in these numbers yet.
-Options: hand Black-Scholes marks on the 12-15 closes. ORCL at 63% vol with 2 days left, PLTR at 65%, NBIS at 80% (Turso
-still has no strike or expiry for NBIS).
+Pipeline health: **OK, all tracked tasks healthy.**
+**Prices: better than the last two nights.** Turso now has **Wed 12-16 US closes** (629 rows) and **Tue 12-15 UK/EU closes**,
+with RSI/MACD/SMA50 recomputed on those bars. ACN (EU listing) is on 12-16. QXO-PB is on 12-15. The US 12-15 bars are still a hole in Turso
+(3 rows), and Thursday's 12-17 closes aren't in Turso or Polygon yet, so **ACN's results (out 12-17) and Thursday's ORCL move
+are not in these numbers.**
+FX: EUR/USD 1.0730 (was 1.0675) | GBP/EUR 1.1922 (was 1.1954). A stronger euro trims the EUR value of USD holdings ~0.5%.
+**ORCL kept rising: +3.8% to $112.42 on Wednesday 12-16** (after +9.9% on Tuesday's earnings beat). The ORCL put is now
+only $7.58 in the money with **one trading day left (expires Friday 12-18)**. NBIS also bounced +9.2% to $93.40, so the
+NBIS put is now $3.40 out of the money.
+Options: ORCL and PLTR marks are from options_pricing.py (ORCL 64.4% vol, PLTR 64.8%). NBIS is a hand Black-Scholes mark
+at 80% vol (Turso still has no strike or expiry for NBIS).
 
 PORTFOLIO SNAPSHOT
   Positions:        21 open (17 long equity, 1 short, 3 options)
-  Total Value:      ~€21,915 (estimated: long equity €16,460 + options ~€3,343 + ORCL short unrealized +€217 + cash €1,895)
-                    **−€1,175 vs Tuesday night's €23,090.** Options −€946 (ORCL put −€890 on the earnings jump, PLTR put
-                    −€23, NBIS put −€33). Long equity −€186 (US moves on Tuesday: LULU −3.3%, ADBE −3.3%, BIRK −3.5%,
-                    ERO −2.2%, FLUT +5.1%; UK/EU 12-11→12-14 moves roughly flat; weaker USD). ORCL short −€43.
+  Total Value:      ~€21,042 (estimated: long equity €16,338 + options ~€2,612 + ORCL short unrealized +€196 + cash €1,895)
+                    **−€873 vs Wednesday night's €21,915.** Options −€731 (NBIS put −€292 on the NBIS bounce, ORCL put −€385
+                    as ORCL rose another 3.8%, PLTR put −€54). Long equity −€122 (US 12-15→12-16: IQV +4.3%, ADBE +1.6%,
+                    LULU flat, ERO −3.3%, SFM −3.3%, BIRK −2.2%, FLUT −2.6%; UK/EU 12-14→12-15: WKL +0.4%, REL −1.6%,
+                    GSK −1.6%, ZOE −2.8%, ACN −4.3% before results; stronger euro). ORCL short −€21.
   Available Cap:    €1,895.31 cash
-  Best Performer:   IQV +56.2% (ACN +50.0%, SAP +34.6%, WKL +33.4%)
-  Worst Performer:  ERO −45.0% (SFM −39.9%, BIRK −25.6%, FLUT −23.4%, PRX −21.0%)
-  Largest Position: GSK (9.9% of long book; REL 9.5%, LULU 9.3%, WKL 8.6%, SAP 7.8%, ACN 7.7%)
-  FX:               EUR/USD 1.0675 | GBP/EUR 1.1954
+  Best Performer:   IQV +63.2% (ACN +43.6%, SAP +34.3%, WKL +33.9%)
+  Worst Performer:  ERO −42.8% (SFM −41.9%, FLUT −27.8%, PRX −21.4%, BIRK −21.2%)
+  Largest Position: GSK (9.8% of long book; REL 9.4%, LULU 9.3%, WKL 8.7%, SAP 7.9%, ACN 7.4%)
+  FX:               EUR/USD 1.0730 | GBP/EUR 1.1922
 
 POSITION SIGNALS
   ┌──────────┬────────────┬─────────┬───────┬──────────┬───────────────────┬─────┐
   │ Ticker   │ P&L%       │ RSI(14) │ vs50d │ Signal   │ Catalyst          │ MF# │
   ├──────────┼────────────┼─────────┼───────┼──────────┼───────────────────┼─────┤
-  │ IQV      │ +56.2%     │ 46.1    │ ↓     │ Watch    │ —                 │ 701 │
-  │ ACN      │ +50.0%     │ 44.5    │ ↓     │ Watch    │ earnings 12-17    │ —   │
-  │ SAP      │ +34.6%     │ 38.5    │ ↓     │ EXIT     │ trim 4 of 7       │ 425 │
-  │ WKL      │ +33.4%     │ 67.6    │ ↑     │ Hold     │ FR, RSI > 65      │ 146 │
-  │ REL      │ +26.3%     │ 65.2    │ ↑     │ Hold     │ FR, RSI at 65     │ 288 │
-  │ KLR      │ +18.9%     │ 45.9    │ ↓     │ Watch    │ < 2,900p          │ 57  │
-  │ ZOE      │ +18.4%     │ 51.3    │ ↑     │ Watch    │ MACD bearish      │ —   │
-  │ GSK      │ +0.4%      │ 52.5    │ ↑     │ Watch    │ MACD bearish      │ 47  │
-  │ EDEN     │ −9.1%      │ 38.4    │ ↓     │ EXIT     │ < €25.77 floor    │ —   │
-  │ QXO-PB   │ −9.7%      │ 45.5    │ ↓     │ Watch    │ 12-14 price       │ —   │
-  │ LULU     │ −19.8%     │ 37.7    │ ↓     │ EXIT     │ < $96 trigger     │ 35  │
-  │ ADBE     │ −20.7%     │ 33.5    │ ↓     │ EXIT     │ < $230.20 stop    │ 23  │
-  │ PRX      │ −21.0%     │ 51.2    │ ↓     │ Watch*   │ < €33.03 line     │ 596 │
-  │ FLUT     │ −23.4%     │ 37.5    │ ↓     │ Watch    │ 1 share           │ —   │
-  │ BIRK     │ −25.6%     │ 23.2    │ ↓     │ EXIT     │ −23% gap held     │ 268 │
-  │ SFM      │ −39.9%     │ 38.1    │ ↓     │ Watch*   │ < $60.85 stop     │ 132 │
-  │ ERO      │ −45.0%     │ 28.8    │ ↓     │ Watch*   │ < $31.50 stop     │ 71  │
-  │ ORCL (S) │ +29.9%     │ 39.1†   │ ↓     │ Review   │ beat, +9.9%       │ 619 │
+  │ IQV      │ +63.2%     │ 57.4    │ ↑     │ Hold     │ back above SMA50  │ 701 │
+  │ ACN      │ +43.6%     │ 39.6    │ ↓     │ EXIT     │ results 12-17     │ —   │
+  │ SAP      │ +34.3%     │ 38.0    │ ↓     │ EXIT     │ trim 4 of 7       │ 425 │
+  │ WKL      │ +33.9%     │ 68.4    │ ↑     │ Hold     │ FR, RSI > 65      │ 146 │
+  │ REL      │ +24.4%     │ 59.1    │ ↑     │ Hold     │ —                 │ 288 │
+  │ KLR      │ +17.2%     │ 42.4    │ ↓     │ Watch    │ < 2,900p          │ 57  │
+  │ ZOE      │ +15.1%     │ 46.3    │ ↑     │ Watch    │ MACD bearish      │ —   │
+  │ GSK      │ −1.2%      │ 47.3    │ ↑     │ Watch    │ MACD bearish      │ 47  │
+  │ EDEN     │ −7.7%      │ 43.4    │ ↓     │ Watch*   │ < €25.77 floor    │ —   │
+  │ QXO-PB   │ −13.2%     │ 41.8    │ ↓     │ Watch    │ 12-15 price       │ —   │
+  │ LULU     │ −19.8%     │ 34.5    │ ↓     │ EXIT     │ < $96 trigger     │ 35  │
+  │ ADBE     │ −19.4%     │ 33.4    │ ↓     │ EXIT     │ < $230.20 stop    │ 23  │
+  │ PRX      │ −21.4%     │ 50.1    │ ↓     │ Watch*   │ < €33.03 line     │ 596 │
+  │ FLUT     │ −27.8%     │ 39.3    │ ↓     │ Watch    │ 1 share           │ —   │
+  │ BIRK     │ −21.2%     │ 29.0    │ ↓     │ EXIT     │ RSI 29            │ 268 │
+  │ SFM      │ −41.9%     │ 33.2    │ ↓     │ Watch*   │ < $60.85 stop     │ 132 │
+  │ ERO      │ −42.8%     │ 32.5    │ ↓     │ Watch*   │ < $31.50 stop     │ 71  │
+  │ ORCL (S) │ +27.3%     │ 53.1    │ ↓     │ Watch    │ put expires 12-18 │ 619 │
   └──────────┴────────────┴─────────┴───────┴──────────┴───────────────────┴─────┘
   * Mechanical Watch, but a standing stop, floor or line is broken, so the sale is still recommended.
-  P&L% for US rows uses Polygon's 12-15 closes; RSI/MACD/SMA50 are Turso's 12-14 readings for every row.
-  † ORCL's RSI is from before the +9.9% jump; it will be materially higher on the next refresh. Price is still below
-    the $120.43 SMA50.
-  MF# is the full-universe rank from Turso, unchanged from Tuesday. EDEN, ZOE, ACN, FLUT and QXO-PB have no MF rank.
-  Changes vs Tuesday night: **QXO-PB, ZOE and GSK move from Hold to Watch** on their 12-14 bars (QXO-PB below its SMA50,
-  ZOE and GSK MACD bearish). **ORCL short moves from Hold to Review** after the earnings beat. No signal turned positive.
+  US rows on 12-16 closes, UK/EU on 12-15 (ACN 12-16), QXO-PB 12-15; RSI/MACD/SMA50 come from the same bars.
+  MF# is the full-universe rank from Turso, unchanged. EDEN, ZOE, ACN, FLUT and QXO-PB have no MF rank.
+  Changes vs Wednesday night: **ACN moves from Watch to Exit** (RSI 39.6, below the €217.13 SMA50, MACD bearish), but that
+  is on the 12-16 bar, before its results. **IQV moves from Watch to Hold** ($267.56, back above its $263.54 SMA50).
+  **EDEN moves from Exit to mechanical Watch** (RSI recovered to 43.4), but it's still below the €25.77 floor. **ORCL short
+  moves from Review to Watch** (RSI 53 after the bounce, still below its $119.12 SMA50).
 
 PORTFOLIO SHAPE
-  Concentration:   OK — no position ≥25% (largest GSK 9.9%)
-  Sector spread:   Tech/Software (SAP, ACN, ADBE) 21.2% | Healthcare (GSK, ZOE, IQV) 21.1% | Info services (REL, WKL) 18.1% |
-                   Consumer (LULU, SFM, BIRK) 15.4% | Industrials (QXO-PB, KLR) 8.0% | Fintech EDEN 6.6% | Internet/SOTP PRX 5.9% |
-                   Materials ERO 3.3% | iGaming FLUT 0.4%
-  Currency split:  EUR 43.5% | USD 35.0% | GBp 21.5% (long book)
+  Concentration:   OK — no position ≥25% (largest GSK 9.8%)
+  Sector spread:   Tech/Software (SAP, ACN, ADBE) 21.0% | Healthcare (GSK, ZOE, IQV) 21.1% | Info services (REL, WKL) 18.1% |
+                   Consumer (LULU, SFM, BIRK) 15.6% | Industrials (QXO-PB, KLR) 7.8% | Fintech EDEN 6.7% | Internet/SOTP PRX 5.9% |
+                   Materials ERO 3.4% | iGaming FLUT 0.4%
+  Currency split:  EUR 43.4% | USD 35.3% | GBp 21.2% (long book)
 
 TODAY'S TRADE IDEAS
   ── SELLS / TRIMS ──────────────────────────────────────
-  These are recommendations only, and nothing has been executed. Proceeds use 12-15 US / 12-14 UK-EU prices and tonight's FX
-  (commission $5 ≈ €4.68). There are no Trim signals, because no position is ≥20% weight.
+  These are recommendations only, and nothing has been executed. Proceeds use 12-16 US / 12-15 UK-EU prices and tonight's FX
+  (commission $5 ≈ €4.66). There are no Trim signals, because no position is ≥20% weight.
 
-  ORCL put: **Sell it at Thursday's open. It expires Friday 12-18 and is now close to its cost.** On the $108.32 close it is
-    $11.68 in the money, worth ~$11.7/sh (~€1,094, 1.11× the €982 cost). Closing nets ≈ +€85 after CGT (~€23) and
-    commission. Every $1 ORCL rises costs ~$100, and Wednesday's AI rally may already have pushed ORCL higher. Above $120
-    on Friday it expires worthless. Tuesday night's mark was ~€1,984; the earnings beat took ~€890 off it.
-  ORCL short (5 sh): **Review — lean cover, or at least set a stop at ~$117 (close + 1.5×ATR $5.76×1.5).** The earnings
-    catalyst has passed and was a beat. Unrealized +$231 (+€217, +29.9%); covering nets ≈ +€167 after CGT and commission.
-  LULU: **Full Exit**, sell all 18 (mechanical Exit; $90.46 is below the $96 trigger). Expected proceeds: ~$1,628
-    (~€1,525). Realized ≈ −€382. No CGT.
-  ADBE: **Full Exit** (mechanical Exit; the $230.20 stop has been broken since 12-01). Expected proceeds: ~$991 (~€928).
-    Realized ≈ −€247. No CGT.
-  BIRK: **Full Exit**, sell all 25 (RSI 23.2, still sliding after the −23% gap). Expected proceeds: ~$596 (~€559).
-    Realized ≈ −€197. No CGT.
-  ERO: **Full Exit**, $12.35 under the $31.50 stop. Expected proceeds: ~$575 (~€538). Realized ≈ −€445. No CGT.
-  SFM: **Full Exit on the $60.85 stop** ($48.20). Expected proceeds: ~$482 (~€452). Realized ≈ −€304. No CGT.
-  EDEN: **Full Exit** (mechanical Exit, below the €25.77 floor). Expected proceeds: ~€1,085. Realized ≈ −€113.
-  PRX: **Full Exit on the €33.03 line** (€32.54). Expected proceeds: ~€976. Realized ≈ −€264. No CGT.
-  SAP: **Trim 50%, sell 4 of 7** (mechanical Exit). Expected proceeds: ~€736. Gross gain €189, CGT €40, net ≈ +€145 after
-    commission. Keep 3 shares with a stop at ~€177.10 (close − 1.5×ATR €4.63).
-  The seven full exits total ~€6,063 gross (37% of the long book), for about −€1,952 realized. That loss carries forward
-  against CGT and more than covers the SAP trim's and ORCL gains.
-  FLUT: Watch, no action. One share is worth ~€66, so a $5 commission would be ~7%.
-  KLR: **Optional.** 2,874p is below the 2,900p sell-all-10 line, but all 10 shares are free-ridden and at ~€344 the
-    commission is 1.36%, above the 1% minimum-trade rule. Sell only if it breaks lower.
+  ORCL put: **Sell it at Friday's open. It expires Friday 12-18.** On the $112.42 close it is $7.58 in the money, marked
+    ~$7.61/sh (~€709, 72% of the €982 cost). Closing realizes ≈ −€278 after commission (a loss, so no CGT). Above $120 at
+    Friday's close it expires worthless. Thursday's ORCL close isn't in the data yet, so check the live price first.
+  ORCL short (5 sh): **Lean cover, or at least set a stop at ~$121.60 (close + 1.5×ATR $6.12).** The earnings catalyst has
+    passed and was a beat, and ORCL is up 13.8% in two sessions. Unrealized +$211 (+€196, +27.3%); covering nets ≈ +€151
+    after CGT (€40) and commission.
+  ACN: **New mechanical Exit, but wait for the post-results bar.** The signal is from the 12-16 close (€202.60), before
+    Thursday's results. If the 12-17 bar keeps it below the €217.13 SMA50 with RSI under 40, sell all 6. Expected proceeds:
+    ~€1,216. Gross gain €369, CGT €77, net ≈ +€287 after commission.
+  LULU: **Full Exit**, sell all 18 (mechanical Exit; $90.50 is below the $96 trigger). Expected proceeds: ~$1,629
+    (~€1,518). Realized ≈ −€379. No CGT.
+  ADBE: **Full Exit** (mechanical Exit; the $230.20 stop has been broken since 12-01). Expected proceeds: ~$1,006 (~€938).
+    Realized ≈ −€231. No CGT.
+  BIRK: **Full Exit**, sell all 25 (RSI 29.0, still below its SMA50 after the −23% gap). Expected proceeds: ~$632 (~€589).
+    Realized ≈ −€163. No CGT.
+  ERO: **Full Exit**, $11.60 under the $31.50 stop. Expected proceeds: ~$597 (~€556). Realized ≈ −€421. No CGT.
+  SFM: **Full Exit on the $60.85 stop** ($46.59). Expected proceeds: ~$466 (~€434). Realized ≈ −€317. No CGT.
+  EDEN: **Full Exit on the €25.77 floor** (€24.49; mechanical signal eased to Watch). Expected proceeds: ~€1,102.
+    Realized ≈ −€96.
+  PRX: **Full Exit on the €33.03 line** (€32.37). Expected proceeds: ~€971. Realized ≈ −€266. No CGT.
+  SAP: **Trim 50%, sell 4 of 7** (mechanical Exit). Expected proceeds: ~€734. Gross gain €188, CGT €39, net ≈ +€143 after
+    commission. Keep 3 shares with a stop at ~€176.70 (close − 1.5×ATR €4.58).
+  The seven full exits (LULU, ADBE, BIRK, ERO, SFM, EDEN, PRX) total ~€6,108 gross (37% of the long book), for about
+    −€1,873 realized. That loss carries forward against CGT and more than covers the gains on ACN, the SAP trim and ORCL.
+  FLUT: Watch, no action. One share is worth ~€62, so a $5 commission would be ~7.5%.
+  KLR: **Optional.** 2,834p is below the 2,900p sell-all-10 line, but all 10 shares are free-ridden and at ~€338 the
+    commission is 1.4%, above the 1% minimum-trade rule. Sell only if it breaks lower.
 
-  NBIS put: NBIS $85.57, $4.43 in the money on the $90 strike. Hand mark ~$20.73/sh (~€1,942, 4.05× the €479 cost) at
-    80% vol, 183 days left. Closing nets ≈ +€1,152 after CGT (~€306) and commission. Check the real bid; taking half off
-    is reasonable.
-  PLTR put: Hold, or treat it as a write-off. Mark ~$3.28/sh (~€307, 43% of the €715 cost), 93 days left. PLTR $177.96.
+  NBIS put: NBIS bounced to $93.40, now $3.40 out of the money on the $90 strike. Hand mark ~$17.71/sh (~€1,650, 3.4× the
+    €479 cost) at 80% vol, 182 days left. Closing nets ≈ +€921 after CGT (~€245) and commission. It's one contract, so it
+    is all or nothing. Check the real bid: the mark fell ~€292 on one NBIS up-day, and the gain is still large.
+  PLTR put: Hold, or treat it as a write-off. Mark ~$2.71/sh (~€253, 35% of the €715 cost), 92 days left. PLTR $182.96.
 
   ── ADDS TO EXISTING ───────────────────────────────────
-  No Add signals. No holding is above its SMA50 with RSI 35–50 and a bullish MACD (KLR and IQV have bullish MACD and RSI in
-  range but are below their SMA50; ACN reports 12-17).
+  No Add signals. No holding is above its SMA50 with RSI 35–50 and a bullish MACD. IQV is above its SMA50 with a bullish
+  MACD, but RSI is 57.4. KLR has RSI 42.4 and a bullish MACD but is below its SMA50.
 
   ── NEW POSITIONS ──────────────────────────────────────
-  IAG:  Enter at ~467.2p (starter; 12-14 price) — Turso 5/5, MF#16
-        Stop: 454.2p | Size: €750
-  STR:  Enter at ~€113.00 with a limit order (RSI 63.2, MACD bullish, above SMA50) — Turso 5/5, MF#38
-        Stop: €108.59 | Size: €1,000
-  MONY: Wait for a pullback to ~225p (235.6p now, RSI 70.4, extended) — Turso 4/5 today, MF#22
-        Stop: 212.6p | Size: €750
-  Cash of €1,895 covers IAG plus STR; the recommended exits would add ~€6,063. All three ideas already have live Pending
-  Trade Idea cards, so the recorder skipped them as duplicates.
+  IAG:  Enter at ~462.1p (starter) — Turso 5/5, MF#16
+        Stop: 450.6p | Size: €750
+  MU:   Enter at ~$801.79, 1 share ≈ €747 (starter) — Turso 5/5, MF#14, Burry long
+        Stop: $716.36 | Size: €750
+  MONY: Enter at ~232p (RSI has cooled from 70.4 to 64.9) — Turso 5/5, MF#22
+        Stop: 220.2p | Size: €750
+  Cash of €1,895 covers two of the three; the recommended exits would add ~€6,108. MU is a new Pending Trade Idea card
+  tonight. IAG and MONY already had live cards, so the recorder skipped them as duplicates.
 
 INVESTMENT OPPORTUNITIES
   5/5 · IAG (FTSE 350/STOXX 600, Industrials — International Airlines Group) — Magic Formula pass, P/E 7.2, EY 20.1%,
         ROIC 27.5% | MF#16
-  Entry: ~467.2p | Stop: 454.2p (1.5×ATR ~13p) | Size: €750 | RSI: 63.3 | MACD: Bullish
-  Conviction: MF#16; Magic Formula pass; corroborated by llm-research, briefing-recommendation; bullish MACD; RSI healthy at 63.
-  Portfolio fit: Industrials are 8.0% and GBp is 21.5%, so it adds a cheap cyclical away from USD and tech, with airline
-  risk (fuel, demand). RSI has cooled from 66 to 63, but stays a starter size until the screen has fresh bars.
+  Entry: ~462.1p | Stop: 450.6p (1.5×ATR 7.6p) | Size: €750 | RSI: 59.0 | MACD: Bullish
+  Conviction: MF#16; Magic Formula pass; corroborated by llm-research, briefing-recommendation; bullish MACD; RSI healthy at 59.
+  Portfolio fit: Industrials are 7.8% and GBp is 21.2%, so it adds a cheap cyclical away from USD and tech, with airline
+  risk (fuel, demand). Well above its 435p SMA50 and 452p 20-day average; RSI has cooled from 63 to 59.
 
-  5/5 · STR (Morningstar-EU, Industrials — Strabag SE) — Magic Formula pass, P/E 12.4, EY 12.7%, ROIC 23.5% | MF#38
-  Entry: ~€113.00 | Stop: €108.59 (1.5×ATR €2.94) | Size: €1,000 | RSI: 63.2 | MACD: Bullish
-  Conviction: MF#38; Magic Formula pass; corroborated by briefing-recommendation; bullish MACD; RSI healthy at 63.
-  Portfolio fit: EUR construction exposure that doesn't overlap the tech and consumer exits. Thin volume, so use a limit
-  order. With IAG, Industrials would rise to ~18%.
+  5/5 · MU (S&P 500, Technology — Micron Technology) — Magic Formula pass, P/E 11.9, EY 10.7%, ROIC 93.4% | MF#14
+  Entry: ~$801.79 | Stop: $716.36 (1.5×ATR $57.0) | Size: €750 (1 share) | RSI: 55.7 | MACD: Bullish
+  Conviction: MF#14; Magic Formula pass; corroborated by investor:burry; bullish MACD; RSI healthy at 56.
+  Portfolio fit: Tech is 21.0% now and would fall sharply if the ADBE and ACN exits go through. Note that the book holds
+  bearish AI-infra puts (NBIS, PLTR, ORCL), and a memory long pulls the other way. The stop is wide (~11%) because MU's
+  ATR is ~7% of price. Mike had a short MU position in September (closed 09-28).
 
-  4/5 · MONY (FTSE 350, Communication Services — MONY Group) — Magic Formula pass, P/E 13.0, EY 11.0%, ROIC 33.6% | MF#22
-  Entry: pullback to ~225p (235.6p now) | Stop: 212.6p (1.5×ATR 8.3p) | Size: €750 | RSI: 70.4 | MACD: Bullish
-  Conviction: MF#22; Magic Formula pass; corroborated by briefing-recommendation; bullish MACD; RSI extended at 70.
-  Portfolio fit: A new sector for the book (UK price comparison, high ROIC). It dropped to 4/5 only because RSI is above
-  70, so watch, don't buy at market.
+  5/5 · MONY (FTSE 350, Communication Services — MONY Group) — Magic Formula pass, P/E 13.0, EY 11.0%, ROIC 33.6% | MF#22
+  Entry: ~232p | Stop: 220.2p (1.5×ATR 7.9p) | Size: €750 | RSI: 64.9 | MACD: Bullish
+  Conviction: MF#22; Magic Formula pass; corroborated by briefing-recommendation; bullish MACD; RSI healthy at 65.
+  Portfolio fit: A new sector for the book (UK price comparison, high ROIC). It's back to 5/5 now that RSI is under 70;
+  starter size because RSI is right at 65.
 
-  Also considered: **BAMNB** (5/5, MF#36, RSI 60.7; would be a third Industrials pick), **GAMA** (5/5, MF#70, RSI 68.8),
-  **AUTO** (4/5, MF#32, RSI 60.1, no MF pass), **WSE**/**WISE** (MF#2/#1 but no pass), **SAGA** (4/5, MF#12). **AF** is
-  RSI 72.0, extended.
+  Also considered: **STR** (5/5, MF#38, RSI 61.1; still a live Pending Trade Idea card from earlier runs, dropped tonight
+  for MU), **BAMNB** (5/5, MF#36, RSI 65.6; a third Industrials pick), **GAMA** (5/5, MF#70, RSI 64.8), **AUTO**/**WISE**/
+  **GTT** (4/5, MF ranked but no pass). **AF** is RSI 71.3, extended.
 
 FREE RIDE OPPORTUNITIES
-  WKL: Sell 12 of 15 shares at €94.82 → ~€1,138 proceeds covers cost basis (€1,066)
-  Free position: 3 shares at zero effective cost | Current value: ~€284
-  Status: Execute recommended (lean) — RSI 67.6, above 65. Nets ~€1,074 after CGT (€59) and commission.
+  WKL: Sell 12 of 15 shares at €95.18 → ~€1,142 proceeds covers cost basis (€1,063)
+  Free position: 3 shares at zero effective cost | Current value: ~€286
+  Status: Execute recommended (lean) — RSI 68.4, above 65 and nearing 70. Nets ~€1,076 after CGT (€61) and commission.
 
-  REL: Sell 32 of 40 shares at 3,266p → ~€1,249 proceeds covers cost basis (€1,236)
-  Free position: 8 shares at zero effective cost | Current value: ~€312
-  Status: Monitor — RSI 65.2, right at the 65 line. Nets ~€1,190 after CGT (€55) and commission, so it covers cost before
-  tax only. Execute if RSI pushes on toward 70.
-
-  IQV: ✅ Already free-ridden (3 shares, ~€720).
-  KLR: ✅ Already free-ridden (10 shares, ~€344).
-  ACN no longer qualifies: at €211.60, covering €847 of cost takes 5 of 6 shares (4 shares fall €0.20 short), leaving 1.
-  SAP also needs 6 of 7. ZOE and GSK are under 25% P&L.
+  IQV: ✅ Already free-ridden (3 shares, ~€748).
+  KLR: ✅ Already free-ridden (10 shares, ~€338).
+  REL no longer qualifies: P&L dipped to +24.4% (below the 25% line), and covering cost would now take 33 of 40 shares.
+  ACN needs 5 of 6 and SAP 6 of 7, leaving 1 free share each. ZOE and GSK are under 25% P&L.
 
 PORTFOLIO RISKS TO WATCH
-  - The ORCL put (~€1,094) expires Friday 12-18 and is now barely above cost after the earnings beat. Two more ORCL up-days
-    could make it worthless. It is the most time-critical item in the book.
-  - Partial price refresh, second day running: Turso has no 12-15 US bars (58 rows universe-wide) and only 9 rows for
-    12-16. US prices here come from Polygon; all RSI/MACD/SMA50 readings are 12-14. The health check doesn't flag this.
-  - Eight standing sell signals (seven full exits worth ~€6,063, 37% of the long book, plus the SAP trim) remain
-    unexecuted. The realized loss on them grew from ~€1,821 to ~€1,952 since Tuesday.
-  - The bearish overlay (3 puts + ORCL short) is now ~€3,560, 16% of net value (20% on Tuesday). The ORCL legs are the
-    weakest part after the beat.
-  - ACN reports 12-17 with MACD bearish going in. No stop orders are in place on any position. The NBIS option row in
-    Turso still lacks strike/expiry/type, so its mark is a hand calculation.
-  - Row-level data quality: check_data_quality.py finished inside its 30-min budget. Only the tail of its output was
-    captured this run, so tonight's auto-recovered/still-failing totals aren't available. Among holdings, the same three
-    remain **NEEDS MANUAL REVIEW**: ACN and ZOE (EU fundamentals, "no sa_prefix") and QXO-PB (US fundamentals), each at 34
-    consecutive failures. The NBIS option_mark row is now at 116 (missing strike/expiry/type). Long-running failures
-    elsewhere: Nordic EU fundamentals and crypto rows (34), malformed UK tickers like "BP-" and "RR-" (43), MT (106),
-    SKYT (102).
+  - The ORCL put (~€709) expires Friday 12-18. ORCL is up 13.8% in two sessions and $7.58 from worthless. It's the most
+    time-critical item in the book.
+  - ACN reported 12-17 with a fresh mechanical Exit going in. The reaction isn't in tonight's data.
+  - The bearish overlay (3 puts + ORCL short) fell to ~€2,808, 13% of net value (16% on Wednesday, 20% on Tuesday). The
+    AI-infra bounce is eating it, and the NBIS put alone gave back €292 in one day.
+  - Nine standing sell signals (seven full exits worth ~€6,108, 37% of the long book, plus the SAP trim and now ACN) remain
+    unexecuted. No stop orders are in place on any position.
+  - Price data: Turso still has no US 12-15 bars (a one-day gap in the RSI/SMA history), and UK/EU are a day behind US.
+    The NBIS option row in Turso still lacks strike/expiry/type, so its mark is a hand calculation.
+  - Row-level data quality: 1,040 non-ok rows. check_data_quality.py hit its 30-min budget after only 20 retries (20
+    AUTO-RECOVERED, all UK technicals rows; 781 NOT RETRIED). Retries ran at ~1.5 min each, far slower than usual, which is
+    worth a look. Among holdings and candidates, not retried: **no 12-16 bar yet** for GSK, REL, KLR, EDEN, SAP, WKL, PRX,
+    ZOE, QXO-PB, IAG, MONY (matches the 12-15 prices used here). Also not retried: SAP, BIRK and ERO have no us-gaap
+    filings facts (foreign filers), and PRX has no diluted share count. **NEEDS MANUAL REVIEW** (unchanged): ACN and ZOE (EU
+    fundamentals, "no sa_prefix") and QXO-PB (US fundamentals), each at 34 failures; NBIS option_mark at 118 (missing
+    strike/expiry/type). Elsewhere: MT (107), SKYT (103), KVUE (47), malformed UK tickers like "RR-" and "SN-" (44).
 
 NEXT ACTIONS
-  1. ORCL put: sell at Thursday's open (≈ +€85 net at Tuesday's close); check where ORCL closed Wednesday first.
-  2. ORCL short: cover, or place a stop at ~$117.
-  3. LULU, ADBE, BIRK, EDEN: sell all (≈ −€939 realized together). SAP: trim 4 of 7 (≈ +€145 net), stop ~€177.10 on the rest.
-  4. ERO, PRX, SFM: execute the standing-rule exits (~€1,966 together, ≈ −€1,013).
-  5. NBIS put: check the real bid (≈ +€1,152 net at the 80% mark) and consider closing half.
-  6. WKL: lean take the free ride (sell 12 of 15). REL: execute if RSI moves on toward 70.
-  7. New ideas: IAG €750 starter at ~467p; STR €1,000 at ~€113 (limit); MONY on a pullback to ~225p. Approve or reject
-     the Pending Trade Idea cards.
-  8. ACN results 12-17: reassess after them.
-  9. Look at why refresh-technicals wrote no 12-15 US bars (Yahoo gap) and backfill 12-15/12-16.
+  1. ORCL put: sell at Friday's open (≈ −€278 realized at Wednesday's close). Check Thursday's ORCL close first.
+  2. ORCL short: cover (≈ +€151 net), or place a stop at ~$121.60.
+  3. ACN: check the 12-17 results and bar. If the Exit holds, sell all 6 (≈ +€287 net).
+  4. LULU, ADBE, BIRK, EDEN: sell all (≈ −€869 realized together). SAP: trim 4 of 7 (≈ +€143 net), stop ~€176.70 on the rest.
+  5. ERO, PRX, SFM: execute the standing-rule exits (~€1,961 together, ≈ −€1,004).
+  6. NBIS put: check the real bid (≈ +€921 net at the 80% mark) and consider closing the contract.
+  7. WKL: lean take the free ride (sell 12 of 15).
+  8. New ideas: IAG €750 at ~462p; MU 1 share at ~$802; MONY €750 at ~232p. Approve or reject the Pending Trade Idea
+     cards (STR's is still open too).
+  9. Backfill the US 12-15 bars in Turso.
 ════════════════════════════════════════════════════════
