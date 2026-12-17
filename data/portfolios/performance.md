@@ -3,7 +3,7 @@ title: Paper Trading — Performance Analytics
 domain: finance
 type: live
 tags: [paper-trading, performance, analytics, simulation]
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 
@@ -164,48 +164,50 @@ updated: 2026-12-16
 
 ---
 
-## Open Book Snapshot (unrealised, updated 2026-12-16)
+## Open Book Snapshot (unrealised, updated 2026-12-17)
 
-*For reference only; not included in realised P&L tracking. Prices are 2026-12-16 closes for all holdings (IDXX at its 12-16 entry close), via the `yfinance` Python library.*
+*For reference only; not included in realised P&L tracking. Prices are 2026-12-17 closes for all holdings, via the `yfinance` Python library.*
 
 | Ticker | Entry | Curr | P&L% | Open P&L $ | Notes |
 |---|---|---|---|---|---|
-| MRNA | $59.75 | $220.83 | +269.59% | +$899 | T1+T2 hit |
-| CRWD | $165.87 | $235.13 | +41.76% | +$139 | T1+T2 hit; NDX-put overlap, WATCH |
-| TNET | $45.40 | $59.34 | +30.70% | +$102 | T1+T2 hit |
-| AUTO | 452.80p | 564.60p | +24.69% | +$165 | T1 hit; 114.60p from T2 |
-| AMGN | $390.02 | $466.91 | +19.71% | +$197 | $20.62 from T1 |
-| TMO | $603.18 | $698.45 | +15.79% | +$158 | +5.4% on 12-16 |
-| CCL | $25.76 | $28.68 | +11.34% | +$113 | $3.52 from T1 |
-| CVX | $174.01 | $192.81 | +10.80% | +$72 | T1 hit |
-| V | $378.40 | $418.96 | +10.72% | +$107 |  |
-| MTD | $1,533.48 | $1,662.90 | +8.44% | +$84 |  |
-| VRTX | $477.08 | $516.94 | +8.35% | +$84 |  |
-| COP | $115.04 | $123.54 | +7.39% | +$49 | T1 hit |
-| ABBV | $265.21 | $284.50 | +7.27% | +$73 |  |
-| MO | $70.04 | $74.72 | +6.68% | +$67 |  |
-| PG | $165.59 | $172.78 | +4.34% | +$43 |  |
-| UHS | $177.08 | $182.75 | +3.20% | +$32 |  |
-| MDT | $92.04 | $94.45 | +2.62% | +$26 |  |
-| SHW | $327.27 | $334.95 | +2.35% | +$23 |  |
-| WMG | $32.43 | $33.13 | +2.16% | +$22 | Entered 2026-12-01 (B — Momentum) |
-| CMCL | $17.33 | $17.52 | +1.10% | +$4 | T1+T2 hit |
-| TJX | $139.25 | $139.82 | +0.41% | +$4 |  |
-| IDXX | $699.07 | $699.07 | +0.00% | $0 | Entered 2026-12-16 (B — Momentum) |
-| SPGI | $449.33 | $448.22 | −0.25% | −$2 |  |
-| ALLE | $180.55 | $179.61 | −0.52% | −$5 |  |
-| ULVR | 5,098.00p | 5,066.00p | −0.63% | −$6 | Entered 2026-12-11 (E — Sector Rotation) |
-| REGN | $1,034.47 | $1,022.52 | −1.16% | −$12 | Entered 2026-12-14 (B — Momentum) |
-| UPS | $109.17 | $107.69 | −1.36% | −$14 |  |
-| NESN | CHF 87.56 | CHF 86.34 | −1.39% | −$14 | Entered 2026-12-03 (E — Sector Rotation) |
-| OR | €461.15 | €454.35 | −1.47% | −$15 | Entered 2026-12-15 (E — Sector Rotation) |
-| NTAP | $180.82 | $177.62 | −1.77% | −$18 | Entered 2026-12-10 (D — Earnings Catalyst); +4.7% on 12-16 |
-| BDX | $211.88 | $207.59 | −2.02% | −$20 |  |
-| BATS | 4,556.00p | 4,440.00p | −2.55% | −$25 |  |
-| JNJ | $263.81 | $253.50 | −3.91% | −$39 |  |
-| DUK | $130.59 | $123.92 | −5.11% | −$51 |  |
-| GILD | $171.72 | $155.24 | −9.60% | −$96 | Entered 2026-12-09 (B — Momentum); back above −10%, anito-cel PDUFA 12-23 |
-| **Open book total** | | | | **+$2,146** | |
+| MRNA | $59.75 | $242.05 | +305.10% | +$1,017 | T1+T2 hit; +9.6% on 12-17 |
+| CRWD | $165.87 | $241.10 | +45.35% | +$151 | T1+T2 hit; NDX-put overlap, WATCH |
+| TNET | $45.40 | $62.41 | +37.47% | +$125 | T1+T2 hit; +5.2% on 12-17 |
+| AUTO | 452.80p | 567.40p | +25.31% | +$169 | T1 hit; 111.80p from T2 |
+| AMGN | $390.02 | $471.95 | +21.01% | +$210 | $15.57 from T1 |
+| TMO | $603.18 | $712.05 | +18.05% | +$180 | $41.92 from T1 |
+| CCL | $25.76 | $29.34 | +13.90% | +$139 | $2.86 from T1 |
+| CVX | $174.01 | $196.74 | +13.06% | +$87 | T1 hit |
+| V | $378.40 | $423.64 | +11.96% | +$120 |  |
+| VRTX | $477.08 | $528.35 | +10.75% | +$107 |  |
+| COP | $115.04 | $127.07 | +10.46% | +$70 | T1 hit |
+| MTD | $1,533.48 | $1,660.55 | +8.29% | +$83 |  |
+| MO | $70.04 | $75.76 | +8.17% | +$82 |  |
+| ABBV | $265.21 | $284.88 | +7.42% | +$74 |  |
+| CMCL | $17.33 | $18.29 | +5.54% | +$18 | T1+T2 hit |
+| NTAP | $180.82 | $190.74 | +5.49% | +$55 | Entered 2026-12-10 (D — Earnings Catalyst); +7.4% on 12-17 |
+| PG | $165.59 | $171.90 | +3.81% | +$38 |  |
+| UHS | $177.08 | $182.51 | +3.07% | +$31 |  |
+| SHW | $327.27 | $336.50 | +2.82% | +$28 |  |
+| MDT | $92.04 | $93.39 | +1.47% | +$15 |  |
+| IDXX | $699.07 | $706.90 | +1.12% | +$11 | Entered 2026-12-16 (B — Momentum) |
+| SPGI | $449.33 | $453.98 | +1.03% | +$10 |  |
+| WMG | $32.43 | $32.53 | +0.32% | +$3 | Entered 2026-12-01 (B — Momentum) |
+| UPS | $109.17 | $109.16 | −0.01% | $0 |  |
+| ALLE | $180.55 | $180.08 | −0.26% | −$3 |  |
+| TJX | $139.25 | $138.80 | −0.32% | −$3 |  |
+| REGN | $1,034.47 | $1,023.72 | −1.04% | −$10 | Entered 2026-12-14 (B — Momentum) |
+| ULVR | 5,098.00p | 5,000.00p | −1.92% | −$19 | Entered 2026-12-11 (E — Sector Rotation) |
+| BDX | $211.88 | $207.30 | −2.16% | −$22 |  |
+| BATS | 4,556.00p | 4,442.00p | −2.50% | −$25 |  |
+| OR | €461.15 | €447.20 | −3.03% | −$30 | Entered 2026-12-15 (E — Sector Rotation) |
+| NESN | CHF 87.56 | CHF 84.50 | −3.49% | −$35 | Entered 2026-12-03 (E — Sector Rotation) |
+| DUK | $130.59 | $125.28 | −4.07% | −$41 |  |
+| JNJ | $263.81 | $252.92 | −4.13% | −$41 |  |
+| GILD | $171.72 | $154.56 | −9.99% | −$100 | Entered 2026-12-09 (B — Momentum); −9.99%, a hair above the −10% WATCH line; anito-cel PDUFA 12-23 |
+| **Open book total** | | | | **+$2,494** | |
+
+*2026-12-17: Run at ~23:30 CET after the US close, so 12-17 closes are the previous close for every holding. The S&P 500 rose 3.2% (6,974 → 7,197), led by tech (XLK +5.7%), and VIX fell from 23.8 to 20.4. No stop, T1 or T2 was crossed. GILD (−9.99%) sits less than a cent above the −10% WATCH line ahead of its 12-23 PDUFA. **No new trade:** B was excluded, A's screen was used up (the new miners HOC and PAF were under the $10M/day bar), E offered only staples already held or poor fits, and C and D returned nothing. Without a conviction pick, no capacity trim was made, so there were no realised events, no equity-curve row and no strategy increment. Open cost basis $31,333.33 = €29,196.17 @ 1.0732, €803.83 headroom. Open book +$2,494; net P&L +$353 (+0.33%).*
 
 *2026-12-16: Run at ~23:30 CET after the US close, so 12-16 closes are the previous close for every holding. The S&P 500 rose 1.2%, led by tech (XLK +3.0%), and VIX fell from 25.4 to 23.8. No stop, T1 or T2 was crossed, and GILD recovered above −10% (−9.60%). ZTS (−4.59%, −$45.85) was trimmed for IDXX (B — Momentum, IDEXX) under the >35-position rule. Net P&L +$5 (+0.00%).*
 

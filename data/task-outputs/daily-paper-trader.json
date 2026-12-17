@@ -1,38 +1,31 @@
-{
-  "taskId": "daily-paper-trader",
-  "label": "Paper Trader",
-  "schedule": "Weekdays 8:06 PM",
-  "icon": "📈",
-  "runs": [
-    {
-      "runAt": "2026-12-16T23:40:04.173567+01:00",
-      "summary": "IDXX (B)",
-      "picks": {
-        "p1": {
-          "ticker": "IDXX",
-          "strategy": "B — Momentum",
-          "entry": 699.07,
-          "stop": 594.21,
-          "t1": 873.84,
-          "t2": 1048.61
-        }
-      },
-      "content": "IDEXX is up 38% in three months on a third FY26 guidance raise and sits 3.5% below its 52-week high above rising averages, a Burry-aligned healthcare leader; ZTS (−4.59%) was trimmed to make room."
-    },
-    {
-      "runAt": "2026-12-15T23:39:12.598015+01:00",
-      "summary": "OR.PA (E)",
-      "picks": {
-        "p1": {
-          "ticker": "OR.PA",
-          "strategy": "E — Sector Rotation",
-          "entry": 461.15,
-          "stop": 391.98,
-          "t1": 576.44,
-          "t2": 691.73
-        }
-      },
-      "content": "L'Oréal leads the leading sector (staples +9% QTD) and held within 1% of its record high through a two-day rate- and AI-led sell-off; RIGL's remaining 2/3 was trimmed (blended +2.60%) to keep the book at 35."
-    }
-  ]
+﻿{
+    "taskId":  "daily-paper-trader",
+    "label":  "Paper Trader",
+    "schedule":  "Weekdays 8:06 PM",
+    "icon":  "ðŸ“ˆ",
+    "runs":  [
+                 {
+                     "runAt":  "2026-12-17T23:37:50.3360092+01:00",
+                     "summary":  "No trade (no conviction candidate)",
+                     "picks":  {
+
+                               },
+                     "content":  "No trade: B was excluded, A\u0027s screen was used up, E offered only staples already held, and C/D were empty, so no capacity trim was forced; no stop/T1/T2 triggers, GILD -9.99% on WATCH before its 12-23 PDUFA, Net P\u0026L +$353 (+0.33%), EUR 804 cap headroom."
+                 },
+                 {
+                     "runAt":  "2026-12-16T23:40:04.173567+01:00",
+                     "summary":  "IDXX (B)",
+                     "picks":  {
+                                   "p1":  {
+                                              "ticker":  "IDXX",
+                                              "strategy":  "B â€” Momentum",
+                                              "entry":  699.07,
+                                              "stop":  594.21,
+                                              "t1":  873.84,
+                                              "t2":  1048.61
+                                          }
+                               },
+                     "content":  "IDEXX is up 38% in three months on a third FY26 guidance raise and sits 3.5% below its 52-week high above rising averages, a Burry-aligned healthcare leader; ZTS (âˆ’4.59%) was trimmed to make room."
+                 }
+             ]
 }
