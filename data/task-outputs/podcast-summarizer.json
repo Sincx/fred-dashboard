@@ -5,6 +5,11 @@
     "icon":  "🎙",
     "runs":  [
                  {
+                     "runAt":  "2026-12-19T10:08:31.2664928+01:00",
+                     "summary":  "No new podcasts to summarise",
+                     "content":  "Nothing to summarise this run."
+                 },
+                 {
                      "runAt":  "2026-12-12T10:10:41.3657784+01:00",
                      "summary":  "3 podcast pages created",
                      "content":  [
@@ -12,11 +17,6 @@
                                      "Table Top Babble — Episode 171: Making a TTRPG from the Ground Up",
                                      "Kill List — Berlin"
                                  ]
-                 },
-                 {
-                     "runAt":  "2026-12-09T20:07:06.3019942+01:00",
-                     "summary":  "1 podcast page created",
-                     "content":  "RPGBOT.Podcast — 2024 D\u0026D PHB Character Creation Remastered: Three-ish Types of Feats (S6E133)"
                  }
              ]
 }
