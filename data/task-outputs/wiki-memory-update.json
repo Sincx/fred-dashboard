@@ -1,14 +1,14 @@
 {
-    "runs":  [
-                 {
-                     "runAt":  "2026-12-20T23:54:16.7892024+01:00",
-                     "summary":  "Memory index updated — 0 new pages, 2 threads added, 1 resolved, 1 superseded",
-                     "content":  "- Last updated set to 2026-12-20\n- Meta row: wiki-thinker run count 125 → 126 (through 12-20)\n- Finance row: added 12-20 mf-update (34 stocks; top 3 MU, MGNS, DNLM)\n- New thread: 12-20 strategy-feedback — 3 pending proposals; MU was called a Burry long in the 12-17 briefing but the stored signal is a short\n- New thread: 12-20 wiki-thinker Crypto — cryptography warning and BTC custody check; MSTR buying its own preferred stock\n- Briefing thread now 12-20 (supersedes 12-17): 20 positions, ORCL put expired worthless, exits and ORCL cover await Fred\n- Removed resolved thread: 11-15 MSTR beta idea\n- No new wiki pages"
-                 },
-                 {
-                     "runAt":  "2026-12-19T23:54:21+01:00",
-                     "summary":  "Memory index updated â€” 0 new pages, 1 thread added, 1 removed",
-                     "content":  "- Last updated set to 2026-12-19\n- Meta row: wiki-thinker run count 124 â†’ 125\n- Crypto row: added 12-19 portfolio refresh (LINK +10.70%, ETH +6.64%; EV all-time low 12-15)\n- Podcasts row: 3 episodes added to podcast-list on 12-19 still need summary pages\n- New thread: the autobattler needs a minimum spec and memory budget (Micron PC forecast)\n- Removed thread: 11-03 ORCL put (overtaken by expiry)\n- Updated threads: ORCL $120 put finished out of the money on 12-18 (Fred to confirm whether it was sold); NTAP Micron test came in; GILD binary-event rule extended to open holdings after CCL; EV price\n- No new wiki pages; no 12-18 or 12-19 briefing logged at run time"
-                 }
-             ]
+  "runs": [
+    {
+      "runAt": "2026-12-21T23:53:32+01:00",
+      "summary": "Memory index updated — 1 new page, 1 thread added, 1 resolved",
+      "content": "- Last updated set to 2026-12-21\n- Meta row: wiki-thinker run count 126 → 127 (through 12-21)\n- Podcasts row: new page podcast-designer-notes-josh-sawyer-parts-1-2 (transcribed locally, written in-session); removed from the summary-pending list\n- Key decision added: game design podcasts are transcribed in full and written in-session, not left to the summarizer\n- Briefing thread now 12-21 (supersedes 12-20): ORCL put expired 12-18 but still open in Turso; ADBE/LULU/BIRK Exit\n- Paper trading thread now 12-21: no trade 3rd day, 35 open, net +$796\n- Puts thread: 12-21 thinker resolved the whipsaw idea; profit-rule step moves to the NBIS put\n- New thread: sector tracker needs a 2027 base-year rule (2025 ranking ran backwards)\n- Removed stale 10-04 briefing thread (NBIS put row fixed 12-19)"
+    },
+    {
+      "runAt": "2026-12-20T23:54:16.7892024+01:00",
+      "summary": "Memory index updated — 0 new pages, 2 threads added, 1 resolved, 1 superseded",
+      "content": "- Last updated set to 2026-12-20\n- Meta row: wiki-thinker run count 125 → 126 (through 12-20)\n- Finance row: added 12-20 mf-update (34 stocks; top 3 MU, MGNS, DNLM)\n- New thread: 12-20 strategy-feedback — 3 pending proposals; MU was called a Burry long in the 12-17 briefing but the stored signal is a short\n- New thread: 12-20 wiki-thinker Crypto — cryptography warning and BTC custody check; MSTR buying its own preferred stock\n- Briefing thread now 12-20 (supersedes 12-17): 20 positions, ORCL put expired worthless, exits and ORCL cover await Fred\n- Removed resolved thread: 11-15 MSTR beta idea\n- No new wiki pages"
+    }
+  ]
 }
