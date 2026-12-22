@@ -5,16 +5,16 @@
     "icon": "ðŸ“ˆ",
     "runs": [
         {
+            "runAt": "2026-12-22T23:36:56.0057764+01:00",
+            "summary": "No trade (no conviction candidate)",
+            "picks": {},
+            "content": "No trade for the fourth day: A's screen was used up apart from MGNS (under the volume bar) and WSE (unidentified, inconsistent fundamentals), D's search failed to parse, C/E were empty and F/G had no researched thesis; no stop/T1/T2 triggers, CCL is $1.66 from T1, GILD recovered to -5.95% before its 12-23 PDUFA, Net P&L +$976 (+0.90%), EUR 727 cap headroom."
+        },
+        {
             "runAt": "2026-12-21T23:36:49.991419+01:00",
             "summary": "No trade (no conviction candidate)",
             "picks": {},
             "content": "No trade: D returned only CTAS and MU (both Burry direct shorts), A's screen was used up, F/G had no researched thesis and C/E were empty; no stop/T1/T2 triggers, CCL is $1.11 from T1, GILD -9.35% before its 12-23 PDUFA, Net P&L +$796 (+0.74%), EUR 738 cap headroom."
-        },
-        {
-            "runAt": "2026-12-18T23:39:13.739425+01:00",
-            "summary": "No trade (no conviction candidate)",
-            "picks": {},
-            "content": "No trade: CTAS is a direct Burry short, DRI missed on EPS, SAIC was a day outside the earnings window with weak bookings, and the other screens had nothing with a clear thesis; no stop/T1/T2 triggers, CCL is $0.95 from T1, GILD -8.83% before its 12-23 PDUFA, Net P&L +$678 (+0.63%), EUR 637 cap headroom."
         }
     ]
 }
