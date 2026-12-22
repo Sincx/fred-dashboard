@@ -1,14 +1,14 @@
 {
   "runs": [
     {
+      "runAt": "2026-12-22T23:53:58.309+01:00",
+      "summary": "Memory index updated — 0 new pages, 1 new thread, 2 threads refreshed",
+      "content": "- Last updated → 2026-12-22\n- Meta: wiki-thinker run count 127 → 128 (through 12-22)\n- New open thread: Optimised Jungle server bank should be locatable/thirsty (12-22 thinker connection, AI & Tech data-centre pages + Sawyer rule)\n- Finance briefing thread → 12-22 (net ~€21,046, ADBE to Watch*, PRX/ZOE back to Hold, WKL/REL free rides, new candidates REP/CON; ORCL put still open in Turso)\n- Paper trading thread → 12-22 (fourth no-trade day, 35 open, €727.45 headroom, net +$976; GILD −5.95% before 12-23 PDUFA)\n- No new wiki pages; no threads resolved"
+    },
+    {
       "runAt": "2026-12-21T23:53:32+01:00",
       "summary": "Memory index updated — 1 new page, 1 thread added, 1 resolved",
       "content": "- Last updated set to 2026-12-21\n- Meta row: wiki-thinker run count 126 → 127 (through 12-21)\n- Podcasts row: new page podcast-designer-notes-josh-sawyer-parts-1-2 (transcribed locally, written in-session); removed from the summary-pending list\n- Key decision added: game design podcasts are transcribed in full and written in-session, not left to the summarizer\n- Briefing thread now 12-21 (supersedes 12-20): ORCL put expired 12-18 but still open in Turso; ADBE/LULU/BIRK Exit\n- Paper trading thread now 12-21: no trade 3rd day, 35 open, net +$796\n- Puts thread: 12-21 thinker resolved the whipsaw idea; profit-rule step moves to the NBIS put\n- New thread: sector tracker needs a 2027 base-year rule (2025 ranking ran backwards)\n- Removed stale 10-04 briefing thread (NBIS put row fixed 12-19)"
-    },
-    {
-      "runAt": "2026-12-20T23:54:16.7892024+01:00",
-      "summary": "Memory index updated — 0 new pages, 2 threads added, 1 resolved, 1 superseded",
-      "content": "- Last updated set to 2026-12-20\n- Meta row: wiki-thinker run count 125 → 126 (through 12-20)\n- Finance row: added 12-20 mf-update (34 stocks; top 3 MU, MGNS, DNLM)\n- New thread: 12-20 strategy-feedback — 3 pending proposals; MU was called a Burry long in the 12-17 briefing but the stored signal is a short\n- New thread: 12-20 wiki-thinker Crypto — cryptography warning and BTC custody check; MSTR buying its own preferred stock\n- Briefing thread now 12-20 (supersedes 12-17): 20 positions, ORCL put expired worthless, exits and ORCL cover await Fred\n- Removed resolved thread: 11-15 MSTR beta idea\n- No new wiki pages"
     }
   ]
 }
