@@ -5,16 +5,16 @@
     "icon": "ðŸ“ˆ",
     "runs": [
         {
+            "runAt": "2026-12-23T23:34:45.585374+01:00",
+            "summary": "No trade (Turso reads blocked)",
+            "picks": {},
+            "content": "No trade for the fifth day: Turso is blocking every read (row-read cap), so select-strategy, candidates.py and capital-check failed and a trade could not be synced; no stop/T1/T2 triggers, CCL is $1.80 from T1, GILD -5.68% on its 12-23 PDUFA day (no decision found yet), Net P&L +$1,214 (+1.12%), EUR 656 cap headroom."
+        },
+        {
             "runAt": "2026-12-22T23:36:56.0057764+01:00",
             "summary": "No trade (no conviction candidate)",
             "picks": {},
             "content": "No trade for the fourth day: A's screen was used up apart from MGNS (under the volume bar) and WSE (unidentified, inconsistent fundamentals), D's search failed to parse, C/E were empty and F/G had no researched thesis; no stop/T1/T2 triggers, CCL is $1.66 from T1, GILD recovered to -5.95% before its 12-23 PDUFA, Net P&L +$976 (+0.90%), EUR 727 cap headroom."
-        },
-        {
-            "runAt": "2026-12-21T23:36:49.991419+01:00",
-            "summary": "No trade (no conviction candidate)",
-            "picks": {},
-            "content": "No trade: D returned only CTAS and MU (both Burry direct shorts), A's screen was used up, F/G had no researched thesis and C/E were empty; no stop/T1/T2 triggers, CCL is $1.11 from T1, GILD -9.35% before its 12-23 PDUFA, Net P&L +$796 (+0.74%), EUR 738 cap headroom."
         }
     ]
 }

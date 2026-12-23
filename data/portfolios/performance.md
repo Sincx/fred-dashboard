@@ -3,7 +3,7 @@ title: Paper Trading — Performance Analytics
 domain: finance
 type: live
 tags: [paper-trading, performance, analytics, simulation]
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 
@@ -164,52 +164,54 @@ updated: 2026-12-22
 
 ---
 
-## Open Book Snapshot (unrealised, updated 2026-12-22)
+## Open Book Snapshot (unrealised, updated 2026-12-23)
 
-*For reference only; not included in realised P&L tracking. Prices are 2026-12-22 closes for all holdings, via the `yfinance` Python library.*
+*For reference only; not included in realised P&L tracking. Prices are 2026-12-23 closes for all holdings, via the `yfinance` Python library.*
 
 | Ticker | Entry | Curr | P&L% | Open P&L $ | Notes |
 |---|---|---|---|---|---|
-| MRNA | $59.75 | $249.31 | +317.26% | +$1,058 | T1+T2 hit |
-| CRWD | $165.87 | $253.46 | +52.81% | +$176 | T1+T2 hit; planned Burry short, WATCH |
-| TNET | $45.40 | $60.54 | +33.35% | +$111 | T1+T2 hit |
-| AUTO | 452.80p | 582.60p | +28.67% | +$191 | T1 hit; 96.60p from T2 |
-| AMGN | $390.02 | $466.96 | +19.73% | +$197 | $20.57 from T1 |
-| CVX | $174.01 | $208.29 | +19.70% | +$131 | T1 hit |
-| TMO | $603.18 | $718.05 | +19.04% | +$190 | $35.93 from T1 |
-| CCL | $25.76 | $30.54 | +18.56% | +$186 | $1.66 from T1 |
-| COP | $115.04 | $135.24 | +17.56% | +$117 | T1 hit |
-| V | $378.40 | $438.72 | +15.94% | +$159 |  |
-| NTAP | $180.82 | $200.26 | +10.75% | +$108 | Entered 2026-12-10 (D — Earnings Catalyst) |
-| MO | $70.04 | $76.40 | +9.08% | +$91 |  |
-| MTD | $1,533.48 | $1,671.84 | +9.02% | +$90 |  |
-| UHS | $177.08 | $192.80 | +8.88% | +$89 |  |
-| ABBV | $265.21 | $288.17 | +8.66% | +$87 |  |
-| VRTX | $477.08 | $517.44 | +8.46% | +$85 |  |
-| PG | $165.59 | $173.94 | +5.04% | +$50 |  |
-| CMCL | $17.33 | $18.14 | +4.67% | +$16 | T1+T2 hit |
-| SHW | $327.27 | $341.12 | +4.23% | +$42 |  |
-| SPGI | $449.33 | $466.73 | +3.87% | +$39 |  |
-| WMG | $32.43 | $33.67 | +3.82% | +$38 | Entered 2026-12-01 (B — Momentum) |
-| IDXX | $699.07 | $724.95 | +3.70% | +$37 | Entered 2026-12-16 (B — Momentum) |
-| UPS | $109.17 | $113.19 | +3.68% | +$37 |  |
-| MDT | $92.04 | $93.10 | +1.15% | +$12 |  |
-| ALLE | $180.55 | $180.62 | +0.04% | +$0 |  |
-| REGN | $1,034.47 | $1,032.19 | −0.22% | −$2 | Entered 2026-12-14 (B — Momentum) |
-| ULVR | 5,098.00p | 5,067.00p | −0.61% | −$6 | Entered 2026-12-11 (E — Sector Rotation) |
-| TJX | $139.25 | $137.51 | −1.25% | −$12 |  |
-| BATS | 4,556.00p | 4,485.00p | −1.56% | −$16 |  |
-| BDX | $211.88 | $208.52 | −1.59% | −$16 |  |
-| NESN | CHF 87.56 | CHF 85.91 | −1.88% | −$19 | Entered 2026-12-03 (E — Sector Rotation) |
-| OR | €461.15 | €450.15 | −2.39% | −$24 | Entered 2026-12-15 (E — Sector Rotation) |
-| DUK | $130.59 | $126.88 | −2.84% | −$28 |  |
-| JNJ | $263.81 | $254.42 | −3.56% | −$36 |  |
-| GILD | $171.72 | $161.51 | −5.95% | −$59 | Entered 2026-12-09 (B — Momentum); close watch, anito-cel PDUFA 12-23, $15.55 above stop |
-| **Open book total** | | | | **+$3,118** | |
+| MRNA | $59.75 | $252.12 | +321.96% | +$1,073 | T1+T2 hit |
+| CRWD | $165.87 | $257.07 | +54.98% | +$183 | T1+T2 hit; planned Burry short, WATCH |
+| TNET | $45.40 | $60.43 | +33.11% | +$110 | T1+T2 hit |
+| AUTO | 452.80p | 582.00p | +28.53% | +$190 | T1 hit; 97.20p from T2 |
+| AMGN | $390.02 | $473.88 | +21.50% | +$215 | $13.65 from T1 |
+| CVX | $174.01 | $208.50 | +19.82% | +$132 | T1 hit |
+| TMO | $603.18 | $719.78 | +19.33% | +$193 | $34.20 from T1 |
+| CCL | $25.76 | $30.40 | +18.01% | +$180 | $1.80 from T1 |
+| COP | $115.04 | $135.37 | +17.67% | +$118 | T1 hit |
+| V | $378.40 | $440.76 | +16.48% | +$165 |  |
+| NTAP | $180.82 | $202.83 | +12.17% | +$122 | Entered 2026-12-10 (D — Earnings Catalyst) |
+| UHS | $177.08 | $195.48 | +10.39% | +$104 |  |
+| MO | $70.04 | $76.83 | +9.69% | +$97 |  |
+| ABBV | $265.21 | $290.74 | +9.63% | +$96 |  |
+| VRTX | $477.08 | $522.31 | +9.48% | +$95 |  |
+| MTD | $1,533.48 | $1,670.86 | +8.96% | +$90 |  |
+| CMCL | $17.33 | $18.48 | +6.64% | +$22 | T1+T2 hit |
+| PG | $165.59 | $175.13 | +5.76% | +$58 |  |
+| SHW | $327.27 | $344.29 | +5.20% | +$52 |  |
+| WMG | $32.43 | $33.93 | +4.63% | +$46 | Entered 2026-12-01 (B — Momentum) |
+| UPS | $109.17 | $113.98 | +4.41% | +$44 |  |
+| SPGI | $449.33 | $468.76 | +4.32% | +$43 |  |
+| IDXX | $699.07 | $724.43 | +3.63% | +$36 | Entered 2026-12-16 (B — Momentum) |
+| MDT | $92.04 | $93.34 | +1.41% | +$14 |  |
+| REGN | $1,034.47 | $1,043.34 | +0.86% | +$9 | Entered 2026-12-14 (B — Momentum) |
+| ULVR | 5,098.00p | 5,126.00p | +0.55% | +$5 | Entered 2026-12-11 (E — Sector Rotation) |
+| ALLE | $180.55 | $180.92 | +0.20% | +$2 |  |
+| BATS | 4,556.00p | 4,565.00p | +0.20% | +$2 |  |
+| TJX | $139.25 | $138.94 | −0.22% | −$2 |  |
+| BDX | $211.88 | $210.63 | −0.59% | −$6 |  |
+| NESN | CHF 87.56 | CHF 86.81 | −0.86% | −$9 | Entered 2026-12-03 (E — Sector Rotation) |
+| OR | €461.15 | €453.75 | −1.60% | −$16 | Entered 2026-12-15 (E — Sector Rotation) |
+| DUK | $130.59 | $127.59 | −2.30% | −$23 |  |
+| JNJ | $263.81 | $256.17 | −2.90% | −$29 |  |
+| GILD | $171.72 | $161.97 | −5.68% | −$57 | Entered 2026-12-09 (B — Momentum); anito-cel PDUFA was 12-23, no decision found at run time; $16.01 above stop |
+| **Open book total** | | | | **+$3,356** | |
 
 *2026-12-21: Run at ~23:35 CET after the US close, so 12-21 closes are the previous close for every holding. The S&P 500 rose 0.7% (7,301 → 7,349), a fourth straight gain, and VIX eased to 17.0; staples (XLP −2.1%) lagged. No stop, T1 or T2 was crossed. GILD −9.35% ahead of its 12-23 PDUFA. **No new trade** (third day running): D returned only CTAS and MU, both Burry direct shorts. A's screen was used up, F/G had no researched thesis, and C/E were empty. No realised events, no Strategy Breakdown change. Net P&L +$796 (+0.74%). Cap €29,262.21, €737.79 headroom.*
 
 *2026-12-22: Run at ~23:35 CET after the US close, so 12-22 closes are the previous close for every holding. The S&P 500 fell 0.4% (7,349 → 7,318), ending a four-day streak, as tech dropped (XLK −2.3%) and VIX rose to 17.4. No stop, T1 or T2 was crossed. GILD recovered to −5.95% (+3.8% on the day) ahead of its 12-23 PDUFA. **No new trade** (fourth day running): A's screen was used up apart from MGNS (under the volume bar) and WSE (unidentified, with inconsistent fundamentals). D's search returned an unparseable answer, C/E were empty, and F/G had no researched thesis. No realised events, no Strategy Breakdown change. Net P&L +$976 (+0.90%). Cap €29,272.55, €727.45 headroom.*
+
+*2026-12-23: Run at ~23:35 CET after the US close, so 12-23 closes are the previous close for every holding (Yahoo has no 12-22 bar for US tickers). The S&P 500 rose 0.8% (7,318 → 7,378) and VIX fell to 15.7. No stop, T1 or T2 was crossed. GILD −5.68% on its 12-23 PDUFA day; no decision found at run time. **No new trade** (fifth day running): Turso is blocking every read (row-read cap), so `select-strategy`, `candidates.py` and `capital-check` all failed and `record-trade` could not have synced. A trade would also have needed a capacity trim. No realised events, no Strategy Breakdown change. Net P&L +$1,214 (+1.12%). Cap €29,343.65, €656.35 headroom (hand-computed).*
 
 *2026-12-18: Run at ~23:35 CET after the US close, so 12-18 closes are the previous close for every holding. The S&P 500 rose 1.5% (7,197 → 7,301), a third straight gain, and VIX fell from 20.4 to 17.4. No stop, T1 or T2 was crossed. GILD recovered to −8.83% ahead of its 12-23 PDUFA. **No new trade:** CTAS is a direct Burry short, DRI missed on EPS, SAIC reported a day outside the 14-day window with weak bookings, and the other lists had nothing with a clear thesis. No realised events. Net P&L +$678 (+0.63%). Cap €29,363.07, €636.93 headroom.*
 
