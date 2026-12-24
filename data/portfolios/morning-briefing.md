@@ -1,181 +1,178 @@
 ⚠ PIPELINE HEALTH WARNING ⚠
-ERROR: check_pipeline_health.py failed on its first Turso query (libsql KeyError 'result'). Turso is blocking all reads after the 500M row-read cap was hit on 12-22, so task freshness, data_quality, MF ranks, the candidate screen and the trades/cash_ledger check could not be read tonight.
+ERROR: check_pipeline_health.py failed on its first Turso query (libsql KeyError 'result'). Turso has blocked all reads since the 500M row-read cap was hit on 12-22 (third night running). Task freshness, data_quality, MF ranks, the candidate screen and the trades/cash_ledger check could not be read tonight.
 Figures below may be based on stale data — verify before acting on any recommendation.
 
 ════════════════════════════════════════════════════════
-  PORTFOLIO MANAGEMENT BRIEFING — 2026-12-23
+  PORTFOLIO MANAGEMENT BRIEFING — 2026-12-24
 ════════════════════════════════════════════════════════
 Portfolio management exercise — not financial advice. Confirm independently before trading.
 
-Run context: Wednesday 12-23, 23:40 CET (the Wednesday 23:30 slot). The last briefing was Tuesday night's 12-22 run.
-**Turso is unreadable tonight**, because the monthly row-read cap was exceeded. Every Turso-backed step failed: the pipeline
-health check, data quality, the portfolio view, the MF lookup, the candidate screen and the Pending Trade Idea recorder.
-**Positions are assumed unchanged from 12-22.** I could not check Turso for new trades or cash entries. If you traded on
-12-23, this briefing does not know about it.
-**Prices: Wed 12-23 closes from a direct Yahoo fetch** for every holding, with RSI/MACD/SMA50/ATR recomputed. Yahoo is
-missing the US 12-22 daily bar, so US TA runs on a series without that one day (a small effect). The US day moves below
-compare with Tuesday's 12-22 Yahoo closes from last night's briefing.
-FX: EUR/USD 1.0678 (was 1.0705) | GBP/EUR 1.1944 (was 1.1952).
-A quiet up day: the long book rose ~€175 (LULU +4.1%, ACN +1.8%, PRX +1.7%, QXO-PB +1.4%, SAP +1.2%, GSK +1.1%; ZOE −0.7%,
-ADBE −0.4%). NBIS rose +2.5% to $95.31. ORCL was −0.2% at $117.82.
+Run context: Thursday 12-24, 23:40 CET (the Thursday 23:30 slot). The last briefing was Wednesday night's 12-23 run.
+**Turso is still unreadable**, because the monthly row-read cap was exceeded. The pipeline health check, data quality,
+portfolio view, MF lookup, candidate screen and Pending Trade Idea recorder all failed again.
+**Positions are assumed unchanged from 12-22.** I could not check Turso for new trades or cash entries.
+**Prices: Thu 12-24 half-day closes from a direct Yahoo fetch**, with RSI/MACD/SMA50/ATR recomputed. Xetra and Oslo were
+closed on Christmas Eve, so **SAP, ACN, ZOE (and CON, EQNR) are carried from Wed 12-23**. Markets are closed 12-25 and
+most are closed 12-26, so the next fresh prices are Mon 12-28 (LSE reopens 12-29).
+FX: EUR/USD 1.0700 (was 1.0678) | GBP/EUR 1.1943 (was 1.1944).
+A quiet half-day: the long book rose ~€80 (BIRK +2.9%, ADBE +2.1%, IQV +1.6%, SFM +1.5%, FLUT +1.4%, QXO-PB +1.1%;
+ERO −0.8%, REL −0.3%), but the NBIS put's last print fell to $20.50 (from $22.20), so net value is down ~€100.
 
 PORTFOLIO SNAPSHOT
   Positions:        20 open (17 long equity, 1 short, 2 options). The ORCL put expired 12-18 but Turso still lists it as open.
-  Total Value:      ~€21,219 (estimated: long equity €16,959 + options ~€2,193 + ORCL short unrealized +€172 + cash €1,895)
-                    **+€173 vs Tuesday night's €21,046.** Long equity +€175. NBIS put +€13 (last trade $22.20).
-                    PLTR put −€16. ORCL short +€2.
+  Total Value:      ~€21,119 (estimated: long equity €17,039 + options ~€2,023 + ORCL short unrealized +€161 + cash €1,895)
+                    **−€100 vs Wednesday night's €21,219.** Long equity +€80. NBIS put −€163 (last trade $20.50).
+                    PLTR put −€7. ORCL short −€11.
   Available Cap:    €1,895.31 cash (last confirmed 12-22; Turso not readable tonight)
-  Best Performer:   IQV +66.1% (ACN +50.6%, SAP +38.8%, WKL +37.3%, REL +29.3%)
-  Worst Performer:  ERO −42.1% (SFM −39.1%, FLUT −21.2%, ADBE −17.9%, PRX −16.3%)
-  Largest Position: GSK and LULU (9.5% of long book each; REL 9.4%, WKL 8.6%, SAP 7.8%, ACN 7.5%)
-  FX:               EUR/USD 1.0678 | GBP/EUR 1.1944
+  Best Performer:   IQV +68.7% (ACN +50.6%, SAP +38.8%, WKL +37.7%, REL +28.9%)
+  Worst Performer:  ERO −42.6% (SFM −38.2%, FLUT −20.1%, ADBE −16.2%, PRX −15.9%)
+  Largest Position: GSK and LULU (9.5% of long book each; REL 9.3%, WKL 8.6%, SAP 7.8%, ACN 7.5%)
+  FX:               EUR/USD 1.0700 | GBP/EUR 1.1943
 
 POSITION SIGNALS
   ┌──────────┬────────────┬─────────┬───────┬──────────┬───────────────────┬─────┐
   │ Ticker   │ P&L%       │ RSI(14) │ vs50d │ Signal   │ Catalyst          │ MF# │
   ├──────────┼────────────┼─────────┼───────┼──────────┼───────────────────┼─────┤
-  │ IQV      │ +66.1%     │ 61.6    │ ↑     │ Hold     │ free-ridden       │ 719 │
-  │ ACN      │ +50.6%     │ 47.9    │ ↓     │ Watch    │ FR qualifies      │ —   │
-  │ SAP      │ +38.8%     │ 49.2    │ ↓     │ Watch    │ +1.2% Wed         │ 371 │
-  │ WKL      │ +37.3%     │ 70.8    │ ↑     │ Hold     │ FR, RSI > 70      │ 201 │
-  │ REL      │ +29.3%     │ 68.6    │ ↑     │ Hold     │ FR, MACD bullish  │ 354 │
-  │ ZOE      │ +22.0%     │ 56.8    │ ↑     │ Hold     │ —                 │ —   │
-  │ KLR      │ +19.6%     │ 49.6    │ ↓     │ Watch    │ 8p < 2,900p line  │ 61  │
-  │ GSK      │ −1.0%      │ 50.6    │ ↑     │ Watch    │ MACD bearish      │ 46  │
-  │ EDEN     │ −4.3%      │ 54.8    │ ↑     │ Hold*    │ < €25.77 floor    │ —   │
-  │ QXO-PB   │ −12.8%     │ 44.6    │ ↓     │ Watch    │ +1.4% Wed         │ —   │
-  │ BIRK     │ −14.2%     │ 39.6    │ ↓     │ EXIT     │ RSI 39.6          │ 237 │
-  │ LULU     │ −15.4%     │ 45.9    │ ↓     │ Watch*   │ < $96 trigger     │ 49  │
-  │ PRX      │ −16.3%     │ 62.4    │ ↑     │ Hold     │ > €33.03 line     │ —   │
-  │ ADBE     │ −17.9%     │ 38.8    │ ↓     │ Watch*   │ < $230.20 stop    │ 14  │
-  │ FLUT     │ −21.2%     │ 51.8    │ ↓     │ Watch    │ 1 share           │ —   │
-  │ SFM      │ −39.1%     │ 43.4    │ ↓     │ Watch*   │ < $60.85 stop     │ 130 │
-  │ ERO      │ −42.1%     │ 36.7    │ ↓     │ Watch*   │ < $31.50 stop     │ 31  │
-  │ ORCL (S) │ +23.8%     │ 56.1    │ ↑     │ Hold     │ trend up (bad)    │ 594 │
+  │ IQV      │ +68.7%     │ 65.5    │ ↑     │ Hold     │ free-ridden       │ 719 │
+  │ ACN      │ +50.6%     │ 47.9    │ ↓     │ Watch    │ FR qualifies (c/f)│ —   │
+  │ SAP      │ +38.8%     │ 49.2    │ ↓     │ Watch    │ Xetra shut, c/f   │ 371 │
+  │ WKL      │ +37.7%     │ 71.3    │ ↑     │ Hold     │ FR, RSI > 70      │ 201 │
+  │ REL      │ +28.9%     │ 67.1    │ ↑     │ Hold     │ FR, RSI > 65      │ 354 │
+  │ ZOE      │ +22.0%     │ 56.8    │ ↑     │ Hold     │ Xetra shut, c/f   │ —   │
+  │ KLR      │ +19.9%     │ 50.6    │ ↓     │ Watch    │ at 2,900p line    │ 61  │
+  │ GSK      │ −0.6%      │ 52.0    │ ↑     │ Watch    │ MACD bearish      │ 46  │
+  │ EDEN     │ −3.8%      │ 56.2    │ ↑     │ Hold*    │ < €25.77 floor    │ —   │
+  │ BIRK     │ −11.7%     │ 43.5    │ ↓     │ Watch    │ MACD now bullish  │ 237 │
+  │ QXO-PB   │ −11.8%     │ 46.1    │ ↓     │ Watch    │ —                 │ —   │
+  │ LULU     │ −14.8%     │ 47.6    │ ↓     │ Watch    │ > $96 trigger     │ 49  │
+  │ PRX      │ −15.9%     │ 63.4    │ ↑     │ Hold     │ > €33.03 line     │ —   │
+  │ ADBE     │ −16.2%     │ 43.9    │ ↓     │ Watch*   │ < $230.20 stop    │ 14  │
+  │ FLUT     │ −20.1%     │ 54.1    │ ↓     │ Watch    │ 1 share           │ —   │
+  │ SFM      │ −38.2%     │ 46.7    │ ↓     │ Watch*   │ < $60.85 stop     │ 130 │
+  │ ERO      │ −42.6%     │ 36.1    │ ↓     │ Watch*   │ < $31.50 stop     │ 31  │
+  │ ORCL (S) │ +22.3%     │ 58.1    │ ↑     │ Hold     │ trend up (bad)    │ 594 │
   └──────────┴────────────┴─────────┴───────┴──────────┴───────────────────┴─────┘
   * The mechanical signal is not Exit, but a standing stop, floor or trigger is broken, so the sale is still recommended.
-  All rows use Wed 12-23 closes (direct Yahoo). **MF ranks are carried from 12-22**, because Turso could not be read tonight.
-  Changes vs Tuesday night: **LULU Exit → Watch*** (+4.1% to $95.47, RSI 45.9, but still $0.53 under the $96 trigger).
-  **REL Watch → Hold** (MACD crossed bullish). **EDEN Watch* → Hold*** (back above its SMA50, still under the floor).
-  **GSK** closed back above its SMA50 (still Watch, MACD bearish). **ACN's free ride qualifies again** (sell 4 of 6).
+  c/f = price carried from Wed 12-23 (Xetra closed 12-24). **MF ranks are carried from 12-22** (Turso unreadable).
+  Changes vs Wednesday night: **LULU Watch* → Watch**. It closed at $96.18, above the $96 trigger, and its MACD turned
+  bullish, so the exit is withdrawn. **BIRK Exit → Watch** (MACD turned bullish, RSI 43.5), so its exit is withdrawn too.
+  **KLR** closed exactly on the 2,900p line (no longer under it). WKL RSI 71.3 (overbought). REL's free ride needs
+  32 shares again.
 
 PORTFOLIO SHAPE
   Concentration:   OK — no position ≥25% (largest GSK/LULU 9.5%)
   Sector spread:   Tech/Software (SAP, ACN, ADBE) 21.0% | Healthcare (GSK, ZOE, IQV) 20.8% | Info services (REL, WKL) 18.0% |
-                   Consumer (LULU, SFM, BIRK) 16.0% | Industrials (QXO-PB, KLR) 7.6% | Fintech EDEN 6.7% | Internet/SOTP PRX 6.1% |
+                   Consumer (LULU, SFM, BIRK) 16.1% | Industrials (QXO-PB, KLR) 7.6% | Fintech EDEN 6.7% | Internet/SOTP PRX 6.1% |
                    Materials ERO 3.3% | iGaming FLUT 0.4%
-  Currency split:  EUR 43.6% | USD 35.4% | GBp 20.9% (long book)
+  Currency split:  EUR 43.5% | USD 35.6% | GBp 20.8% (long book)
 
 TODAY'S TRADE IDEAS
   ── SELLS / TRIMS ──────────────────────────────────────
-  These are recommendations only, and nothing has been executed. Proceeds use Wed 12-23 closes and tonight's FX
-  (commission $5 ≈ €4.68). There are no Trim signals, because no position is ≥20% weight.
+  These are recommendations only, and nothing has been executed. Proceeds use Thu 12-24 closes and tonight's FX
+  (commission $5 ≈ €4.67). There are no Trim signals, because no position is ≥20% weight. Markets are shut until
+  Mon 12-28, so all of these are for next week.
 
-  ORCL short (5 sh): **Cover.** $117.82, still just above its $117.57 SMA50 with a bullish MACD (RSI 56.1). The short is
-    +$184 (+€172, +23.8%). Covering nets ≈ +€131 after CGT (€36) and commission. If you keep it, the stop is ~$128.0
-    (close + 1.5×ATR $6.79).
-  LULU: **Full Exit, sell all 18, but it is now marginal.** The mechanical Exit cleared after a +4.1% day (RSI 45.9), but
-    $95.47 is still under the $96 trigger. Expected proceeds: ~$1,718 (~€1,609). Realized ≈ −€298. No CGT. If it closes
-    above $96, drop the exit and hold it as Watch with a stop near $88.9 (close − 1.5×ATR).
-  BIRK: **Full Exit**, sell all 25 (RSI 39.6, below SMA50, MACD bearish). Expected proceeds: ~$688 (~€645).
-    Realized ≈ −€111. No CGT.
-  ADBE: **Full Exit on the broken $230.20 stop**, sell all 5 ($205.06). Expected proceeds: ~$1,025 (~€960).
-    Realized ≈ −€214. No CGT.
-  SFM: **Full Exit** on the broken $60.85 stop ($48.84). Expected proceeds: ~$488 (~€457). Realized ≈ −€298. No CGT.
-  ERO: **Full Exit**, $20.16 is under the $31.50 stop. Expected proceeds: ~$605 (~€566). Realized ≈ −€416. No CGT.
-  EDEN: **Full Exit on the €25.77 floor** (€25.40). It is mechanically Hold now (just above its SMA50), so a close back
-    above €25.77 would withdraw this. Expected proceeds: ~€1,143. Realized ≈ −€56.
-  The six full exits total ~€5,380 gross (32% of the long book), for about −€1,393 realized. With the ORCL put's −€982,
-    the carry-forward loss covers the gains from the free rides, the NBIS put or the ORCL cover.
-  PRX: Hold. €34.44, above the €33.03 line and its SMA50.
-  SAP: Hold all 7 with a stop at ~€182.5 (close − 1.5×ATR €4.82).
+  ORCL short (5 sh): **Cover.** $120.04 (+1.9%), now $3 above its $116.85 SMA50 with a bullish MACD (RSI 58.1). The short
+    is +$173 (+€161, +22.3%), down ~€11 on the day as the trend keeps working against it. Covering nets ≈ +€123 after
+    CGT (€34) and commission. If you keep it, the stop is ~$129.4 (close + 1.5×ATR $6.23).
+  ADBE: **Full Exit on the broken $230.20 stop**, sell all 5 ($209.30, +2.1%). Expected proceeds: ~$1,047 (~€978).
+    Realized ≈ −€194. No CGT.
+  SFM: **Full Exit** on the broken $60.85 stop ($49.56). Expected proceeds: ~$496 (~€463). Realized ≈ −€291. No CGT.
+  ERO: **Full Exit**, $19.99 is under the $31.50 stop. Expected proceeds: ~$600 (~€561). Realized ≈ −€420. No CGT.
+  EDEN: **Full Exit on the €25.77 floor** (€25.51). It is mechanically Hold (above its SMA50, MACD bullish), so a close
+    above €25.77 would withdraw this. Expected proceeds: ~€1,148. Realized ≈ −€51.
+  The four remaining exits total ~€3,150 gross (18% of the long book), for about −€956 realized.
+  **Withdrawn tonight:** LULU (closed above $96; now Watch with a stop ~$90.3) and BIRK (MACD bullish; Watch, stop ~$26.0).
+  PRX: Hold. €34.63, above the €33.03 line and its SMA50.
+  SAP: Hold all 7 with a stop at ~€182.5 (price carried from 12-23).
   ACN: Hold. See Free Ride below.
-  FLUT: Watch, no action. One share is worth ~€68, so a $5 commission would be ~7%.
-  KLR: **Optional.** 2,892p is 8p under the 2,900p sell-all-10 line. All 10 shares are free-ridden, and at ~€345 the
-    commission is ~1.4%, above the 1% minimum-trade rule. Sell only if it breaks lower (stop ~2,764p).
+  FLUT: Watch, no action. One share is worth ~€69, so a $5 commission would be ~7%.
+  KLR: No action. 2,900p is back at the line, all 10 shares are free-ridden, and a sale (~€346) would break the 1%
+    commission rule. Stop ~2,768p.
 
-  NBIS put: NBIS bounced +2.5% to $95.31, $5.31 out of the money on the $90 strike. The contract last traded at $22.20
-    (only 2 contracts; ~€2,079, 4.3× the €479 cost). Closing at ~$22 nets ≈ +€1,259 after CGT (~€336) and commission.
-    One contract, all or nothing. **Lean close** with a limit near the last trade, and check the real bid first, because
-    tonight's print is thin.
-  PLTR put: **Write-off, hold.** Last trade $1.22 (~€114, 16% of the €715 cost), 86 days left, PLTR $207.83 (RSI 69.2).
+  NBIS put: NBIS $95.17 (−0.1%), $5.17 out of the money on the $90 strike. The contract last traded at $20.50
+    (7 contracts; ~€1,916, 4.0× the €479 cost), down from $22.20 though NBIS barely moved, so the prints are noisy.
+    Closing at ~$20.50 nets ≈ +€1,130 after CGT (~€302) and commission. One contract, all or nothing. **Lean close**
+    next week with a limit near the mid, after checking the real bid.
+  PLTR put: **Write-off, hold.** Last trade $1.15 (~€107, 15% of the €715 cost), 85 days left, PLTR $208.16 (RSI 68.7).
     Selling recovers almost nothing after commission.
 
   ── ADDS TO EXISTING ───────────────────────────────────
-  No Add signals. No holding is above its SMA50 with RSI 35–50 and a bullish MACD. EDEN is closest (above SMA50, MACD
-  bullish) but its RSI is 54.8, and it sits under its own exit floor.
+  No Add signals. No holding is above its SMA50 with RSI 35–50 and a bullish MACD. EDEN is above its SMA50 with a bullish
+  MACD, but its RSI is 56.2 and it sits under its own exit floor.
 
   ── NEW POSITIONS ──────────────────────────────────────
-  The Turso screen could not run tonight, so these are **carried from the 12-22 screen and re-priced live from Yahoo**.
+  The Turso screen could not run tonight, so these are **carried from the 12-22 screen and re-priced from Yahoo**.
   Nothing new was screened.
-  HPQ:  Enter at ~$32.02, 33 shares ≈ €990 — Turso 5/5 on 12-22, MF#37
-        Stop: $29.99 | Size: €1,000
-  REP:  Enter at ~€28.08, 35 shares ≈ €983 — Turso 5/5 on 12-22, MF#50
-        Stop: €26.85 | Size: €1,000
-  CON:  Enter on a pullback to ~€75.00 (RSI 69.6 is extended, last €78.72) — Turso 5/5 on 12-22, MF#117
+  HPQ:  Enter at ~$32.94, 32 shares ≈ €985 — Turso 5/5 on 12-22, MF#37
+        Stop: $30.94 | Size: €1,000
+  REP:  Enter at ~€27.95, 35 shares ≈ €978 — Turso 5/5 on 12-22, MF#50
+        Stop: €26.79 | Size: €1,000
+  CON:  Enter on a pullback to ~€75.00 (RSI 69.6 is extended, last €78.72, carried from 12-23) — Turso 5/5 on 12-22, MF#117
         Stop: €72.68 | Size: €750
-  Cash of €1,895 covers two of the three, and the recommended exits would add ~€5,380. **The Pending Trade Idea recorder
+  Cash of €1,895 covers two of the three, and the recommended exits would add ~€3,150. **The Pending Trade Idea recorder
   failed (Turso)**, but all three already have live cards from 12-22 or earlier, so it would have skipped them anyway.
 
 INVESTMENT OPPORTUNITIES
   5/5 · HPQ (S&P 500, Technology — HP Inc) — Magic Formula pass, P/E 11.9, EY 10.6%, ROIC 32.6% | MF#37
-  Entry: ~$32.02 | Stop: $29.99 (1.5×ATR $1.36) | Size: €1,000 (33 sh) | RSI: 60.4 | MACD: Bullish
+  Entry: ~$32.94 | Stop: $30.94 (1.5×ATR $1.34) | Size: €1,000 (32 sh) | RSI: 64.0 | MACD: Bullish
   Conviction: MF#37; Magic Formula pass; corroborated by briefing-recommendation; bullish MACD (fundamentals as of 12-22).
-  Portfolio fit: Tech is 21.0% and would fall to ~16% if the ADBE exit goes through. +3.0% to $32.02, 6.3% above its $30.11
-  SMA50. A low-multiple cash-return name, not an AI bet. Adds USD.
+  Portfolio fit: Tech is 21.0% and would fall to ~16% if the ADBE exit goes through. +2.9% to $32.94, 9.1% above its
+  $30.18 SMA50, so it is getting extended (RSI 64). Better on a dip toward ~$31.5. Adds USD.
 
   5/5 · REP (STOXX 600, Energy — Repsol) — Magic Formula pass, P/E 5.3, EY 27.0%, ROIC 18.5% | MF#50
-  Entry: ~€28.08 | Stop: €26.85 (1.5×ATR €0.82) | Size: €1,000 (35 sh) | RSI: 51.3 | MACD: Bullish
-  Conviction: MF#50; Magic Formula pass; bullish MACD; RSI healthy at 51 (fundamentals as of 12-22).
-  Portfolio fit: The book has no energy exposure, so this diversifies, and it is in EUR (no FX). Flat Wednesday, above its
-  €27.75 SMA20 but under its €28.71 SMA50. For confirmation, wait for a close above €28.71. Oil-price risk.
+  Entry: ~€27.95 | Stop: €26.79 (1.5×ATR €0.77) | Size: €1,000 (35 sh) | RSI: 50.1 | MACD: Bullish
+  Conviction: MF#50; Magic Formula pass; bullish MACD; RSI healthy at 50 (fundamentals as of 12-22).
+  Portfolio fit: The book has no energy exposure, so this diversifies, and it is in EUR (no FX). −0.5% Thursday, above
+  its €27.77 SMA20 but under its €28.67 SMA50. For confirmation, wait for a close above €28.67. Oil-price risk.
 
   5/5 · CON (STOXX 600, Consumer Discretionary — Continental) — Magic Formula pass, P/E 18.2, EY 12.0%, ROIC 15.1% | MF#117
-  Entry: ~€75.00 pullback (last €78.72) | Stop: €72.68 (1.5×ATR €1.54) | Size: €750 | RSI: 69.6 | MACD: Bullish
+  Entry: ~€75.00 pullback (last €78.72, 12-23) | Stop: €72.68 (1.5×ATR €1.54) | Size: €750 | RSI: 69.6 | MACD: Bullish
   Conviction: MF#117; Magic Formula pass; bullish MACD (fundamentals as of 12-22).
-  Portfolio fit: Auto parts/tyres in EUR. +1.5% to €78.72, 9.9% above its €71.62 SMA50 with RSI 69.6, so it is more
-  extended than last night. Watch only; enter near the €74.32 SMA20 / ~€75.
+  Portfolio fit: Auto parts/tyres in EUR. No trade on 12-24 (Xetra closed). 9.9% above its SMA50 with RSI 69.6.
+  Watch only; enter near the €74.32 SMA20 / ~€75.
 
-  Not re-checked tonight: MU and IAG (dropped off the 12-22 screen), and MONY (4/5, RSI now 71.2). EQNR is still below its
-  SMA50.
+  Not re-checked as candidates: MU ($760.19, RSI 49.9, below SMA50), IAG (MACD bearish), MONY (RSI 68.4, MACD bearish),
+  EQNR (below SMA50, Oslo closed).
 
 FREE RIDE OPPORTUNITIES
-  WKL: Sell 11 of 15 shares at €97.62 → ~€1,074 proceeds covers cost basis (€1,066)
-  Free position: 4 shares at zero effective cost | Current value: ~€390
-  Status: **Execute now.** RSI 70.8 is overbought (no formal Trim signal, because the weight is 8.6%). Nets ~€1,008 after
-    CGT (~€61) and commission.
+  WKL: Sell 11 of 15 shares at €97.88 → ~€1,077 proceeds covers cost basis (€1,066)
+  Free position: 4 shares at zero effective cost | Current value: ~€392
+  Status: **Execute now.** RSI 71.3 is overbought (no formal Trim signal, because the weight is 8.6%). Nets ~€1,010 after
+    CGT (~€62) and commission.
 
-  REL: Sell 31 of 40 shares at 3,342p → ~£1,036 (~€1,237) proceeds covers cost basis (~£1,034 / €1,235)
-  Free position: 9 shares at zero effective cost | Current value: ~€359
-  Status: **Lean execute.** RSI 68.6 is above 65 (+29.3%), and the MACD has now crossed bullish. The rise to 3,342p means
-    31 shares now cover the cost instead of 32. Nets ~€1,174 after CGT (~€59) and commission.
+  REL: Sell 32 of 40 shares at 3,332p → ~£1,066 (~€1,273) proceeds covers cost basis (~£1,034 / €1,235)
+  Free position: 8 shares at zero effective cost | Current value: ~€318
+  Status: **Lean execute.** RSI 67.1 is above 65 (+28.9%) with a bullish MACD. The −0.3% day means 32 shares are needed
+    again instead of 31. Nets ~€1,209 after CGT (~€60) and commission.
 
   ACN: Sell 4 of 6 shares at €212.50 → ~€850 proceeds covers cost basis (€847)
   Free position: 2 shares at zero effective cost | Current value: ~€425
-  Status: **Monitor.** This qualifies again (+50.6%, 2 free shares), but RSI 47.9 is below its SMA50 with a bearish MACD.
-    Hold the thesis and execute at the next RSI extension. It lapses again below ~€211.7, where 5 shares would be needed.
+  Status: **Monitor.** It qualifies (+50.6%, 2 free shares; price carried from 12-23), but RSI 47.9 is below its SMA50
+    with a bearish MACD. Execute at the next RSI extension. It lapses below ~€211.7, where 5 shares would be needed.
 
-  IQV: ✅ Already free-ridden (3 shares, ~€765).
-  KLR: ✅ Already free-ridden (10 shares, ~€345).
+  IQV: ✅ Already free-ridden (3 shares, ~€776).
+  KLR: ✅ Already free-ridden (10 shares, ~€346).
   SAP (sell 6 of 7) leaves only 1 free share. ZOE is +22.0% (under the 25% line). GSK is under 25% P&L.
 
 PORTFOLIO RISKS TO WATCH
-  - **Turso is fully unreadable** until the plan is upgraded or the monthly read counter resets. Until then, every
-    Turso-backed check in this briefing is blind: new trades, cash, data quality, MF ranks and fresh candidate screens.
-  - The bearish overlay (2 puts + ORCL short) is ~€2,365, 11% of net value, and most of it is the NBIS put. The NBIS put's
-    last print was only 2 contracts, so the real bid may be well below $22.
-  - Six standing full-exit signals (~€5,380, 32% of the long book) remain unexecuted, and no stop orders are in place on
-    any position. LULU and EDEN are both close to clearing their triggers.
+  - **Turso has been fully unreadable for three nights** and will stay so until the plan is upgraded or the monthly read
+    counter resets (likely 01-01). Until then, every Turso-backed check here is blind: new trades, cash, data quality,
+    MF ranks and fresh candidate screens.
+  - The bearish overlay (2 puts + ORCL short) is ~€2,184, 10% of net value, and most of it is the NBIS put. Its prints
+    are thin (7 contracts today) and swing ±€150 a day with no move in NBIS, so the real bid may differ a lot.
+  - The ORCL short keeps moving against you: ORCL is above its SMA50 with a bullish MACD and up 1.9% today.
+  - Four standing full-exit signals (~€3,150, 18% of the long book) remain unexecuted, and no stop orders are in place.
   - Turso still shows the expired ORCL put as open (a dead €982 row at zero value).
-  - Holiday trading: 12-24 sessions are short and 12-25/26 are closed in most markets, so liquidity is thin for any exits.
+  - Holiday trading: markets are closed 12-25 (and most 12-26); liquidity stays thin into year end.
 
 NEXT ACTIONS
-  1. NBIS put: check the real bid; lean close with a limit near $22 (≈ +€1,259 net).
-  2. WKL: take the free ride, sell 11 of 15 (≈ €1,008 net). REL: lean take it too, sell 31 of 40 (≈ €1,174 net).
-  3. ORCL short: cover all 5 (≈ +€131 net), or set a stop at ~$128.0.
-  4. BIRK: sell all. LULU: sell all unless it closes above $96.
-  5. ADBE, SFM, ERO, EDEN: execute the standing stop/floor exits (~€3,126 together, ≈ −€984).
-  6. New ideas (carried from 12-22): HPQ €1,000 at ~$32.02; REP €1,000 at ~€28.08 (better after a close above €28.71);
-     CON €750 only on a dip to ~€75.
+  1. NBIS put: on Mon 12-28, check the real bid; lean close with a limit near the mid (≈ +€1,130 net at $20.50).
+  2. WKL: take the free ride, sell 11 of 15 (≈ €1,010 net). REL: lean take it too, sell 32 of 40 (≈ €1,209 net).
+  3. ORCL short: cover all 5 (≈ +€123 net), or set a stop at ~$129.4.
+  4. ADBE, SFM, ERO, EDEN: execute the standing stop/floor exits (~€3,150 together, ≈ −€956).
+  5. LULU and BIRK: exits withdrawn. Hold as Watch with stops at ~$90.3 (LULU) and ~$26.0 (BIRK).
+  6. New ideas (carried from 12-22): REP €1,000 at ~€27.95 (better after a close above €28.67); HPQ €1,000 on a dip to
+     ~$31.5; CON €750 only on a dip to ~€75.
   7. Restore Turso reads (plan upgrade or monthly reset), then close the expired ORCL $120 put from the IBKR statement.
 ════════════════════════════════════════════════════════
