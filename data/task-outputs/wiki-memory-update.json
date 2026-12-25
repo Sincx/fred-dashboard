@@ -1,14 +1,14 @@
-{
-  "runs": [
-    {
-      "runAt": "2026-12-24T23:53:53.1304804+01:00",
-      "summary": "Memory index updated — 0 new pages, 1 new thread, 1 thread resolved, 3 refreshed",
-      "content": "- Last updated → 2026-12-24\n- Meta: wiki-thinker run count 129 → 130 (through 12-24)\n- New open thread: 12-24 thinker — add R&D-capitalised earnings yield/ROIC to backtest_factors.py and rerun (needs Turso)\n- Resolved: GILD PDUFA risk — anito-cel FDA approval 12-22, GILD back to HOLD (event-rule proposal still pending)\n- Finance briefing thread → 12-24 (net ~€21,119, LULU/BIRK Exit→Watch, WKL/REL free rides, ORCL cover)\n- Paper trading thread → 12-24 (sixth no-trade day, Turso blocked; net +$1,453)\n- Turso infra thread: still blocked 12-24\n- No new wiki pages"
-    },
-    {
-      "runAt": "2026-12-23T23:54:02.004+01:00",
-      "summary": "Memory index updated — 0 new pages, 3 new threads, 2 threads refreshed",
-      "content": "- Last updated → 2026-12-23\n- Meta: wiki-thinker run count 128 → 129 (through 12-23)\n- New open thread: Turso blocks all reads after the 500M row-read cap — Turso tasks degraded until plan upgrade or monthly reset (decision for Fred)\n- New open thread: wiki-company-scanner 12-23 crashed on Turso read; 9 candidates in carryover file for the next run\n- New open thread: 12-23 thinker — rebuild paper-trader Strategy D (1 win in 19) from earnings-surprise/guidance data\n- Finance briefing thread → 12-23 (net ~€21,219, BIRK Exit, LULU/ADBE/SFM/ERO Watch*, ACN free ride qualifies; prices via direct Yahoo)\n- Paper trading thread → 12-23 (fifth no-trade day, Turso blocked; GILD −5.68% on PDUFA day, outcome unknown; net +$1,214)\n- No new wiki pages; no threads resolved"
-    }
-  ]
+﻿{
+    "runs":  [
+                 {
+                     "runAt":  "2026-12-25T23:53:48.1680230+01:00",
+                     "summary":  "Memory index updated — 0 new pages, 5 entries refreshed, 0 threads resolved (quiet holiday day)",
+                     "content":  "- Last updated -\u003e 2026-12-25\n- Meta row: wiki-thinker run count 130 -\u003e 131 (through 12-25)\n- Technology row: Fred Bot Slack page now covers 6 emails (12-25 stray pending invite, no action needed)\n- Cooking row: added recipe-recommender run 12-25 (week of 12-28: Chang, Bourdain, Slater)\n- Paper-trading thread: 12-25 Christmas holiday, no trade; Turso still blocking reads\n- Turso infra thread: still blocked as of 12-25"
+                 },
+                 {
+                     "runAt":  "2026-12-24T23:53:53.1304804+01:00",
+                     "summary":  "Memory index updated â€” 0 new pages, 1 new thread, 1 thread resolved, 3 refreshed",
+                     "content":  "- Last updated â†’ 2026-12-24\n- Meta: wiki-thinker run count 129 â†’ 130 (through 12-24)\n- New open thread: 12-24 thinker â€” add R\u0026D-capitalised earnings yield/ROIC to backtest_factors.py and rerun (needs Turso)\n- Resolved: GILD PDUFA risk â€” anito-cel FDA approval 12-22, GILD back to HOLD (event-rule proposal still pending)\n- Finance briefing thread â†’ 12-24 (net ~â‚¬21,119, LULU/BIRK Exitâ†’Watch, WKL/REL free rides, ORCL cover)\n- Paper trading thread â†’ 12-24 (sixth no-trade day, Turso blocked; net +$1,453)\n- Turso infra thread: still blocked 12-24\n- No new wiki pages"
+                 }
+             ]
 }
