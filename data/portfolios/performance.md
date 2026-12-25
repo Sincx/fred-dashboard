@@ -3,7 +3,7 @@ title: Paper Trading — Performance Analytics
 domain: finance
 type: live
 tags: [paper-trading, performance, analytics, simulation]
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 
 
@@ -214,6 +214,8 @@ updated: 2026-12-24
 *2026-12-23: Run at ~23:35 CET after the US close, so 12-23 closes are the previous close for every holding (Yahoo has no 12-22 bar for US tickers). The S&P 500 rose 0.8% (7,318 → 7,378) and VIX fell to 15.7. No stop, T1 or T2 was crossed. GILD −5.68% on its 12-23 PDUFA day; no decision found at run time. **No new trade** (fifth day running): Turso is blocking every read (row-read cap), so `select-strategy`, `candidates.py` and `capital-check` all failed and `record-trade` could not have synced. A trade would also have needed a capacity trim. No realised events, no Strategy Breakdown change. Net P&L +$1,214 (+1.12%). Cap €29,343.65, €656.35 headroom (hand-computed).*
 
 *2026-12-24: Run at ~23:35 CET after the half-day US close, so 12-24 closes are the previous close for every holding (SIX closed; NESN at its 12-23 close). The S&P 500 rose 0.7% (7,378 → 7,431) and VIX fell to 14.8. No stop, T1 or T2 was crossed. GILD −4.89%: anito-cel won FDA accelerated approval on 12-22, so its PDUFA risk is resolved (back to HOLD). **No new trade** (sixth day running): Turso still blocks every read, so `select-strategy`, `candidates.py` and `capital-check` failed and `record-trade` could not sync; a trade would also have needed a capacity trim. No realised events, no Strategy Breakdown change. Net P&L +$1,453 (+1.35%). Cap €29,284.15, €715.85 headroom.*
+
+*2026-12-25: Christmas Day market holiday (all exchanges in the universe closed). No new closes, so the book stays at 12-24 closes; no stop/T1/T2/signal events and no trade (holiday rule). Turso reads still blocked. No realised events, no Strategy Breakdown change. Net P&L +$1,453 (+1.35%). Cap €29,284.15, €715.85 headroom.*
 
 *2026-12-18: Run at ~23:35 CET after the US close, so 12-18 closes are the previous close for every holding. The S&P 500 rose 1.5% (7,197 → 7,301), a third straight gain, and VIX fell from 20.4 to 17.4. No stop, T1 or T2 was crossed. GILD recovered to −8.83% ahead of its 12-23 PDUFA. **No new trade:** CTAS is a direct Burry short, DRI missed on EPS, SAIC reported a day outside the 14-day window with weak bookings, and the other lists had nothing with a clear thesis. No realised events. Net P&L +$678 (+0.63%). Cap €29,363.07, €636.93 headroom.*
 

@@ -5,16 +5,16 @@
     "icon": "ðŸ“ˆ",
     "runs": [
         {
+            "runAt": "2026-12-25T23:33:05.770848+01:00",
+            "summary": "No trade (Christmas market holiday)",
+            "picks": {},
+            "content": "No trade: Christmas Day market holiday (all exchanges closed), so the book stays at 12-24 closes; no stop/T1/T2 triggers, CCL $1.69 from T1, Turso reads still blocked, Net P&L +$1,453 (+1.35%), EUR 716 cap headroom."
+        },
+        {
             "runAt": "2026-12-24T23:34:19.376674+01:00",
             "summary": "No trade (Turso reads blocked)",
             "picks": {},
             "content": "No trade for the sixth day: Turso still blocks every read (row-read cap), so select-strategy, candidates.py and capital-check failed and a trade could not be synced; no stop/T1/T2 triggers, CCL is $1.69 from T1, GILD -4.89% with anito-cel's FDA approval (12-22) removing its PDUFA risk, Net P&L +$1,453 (+1.35%), EUR 716 cap headroom."
-        },
-        {
-            "runAt": "2026-12-23T23:34:45.585374+01:00",
-            "summary": "No trade (Turso reads blocked)",
-            "picks": {},
-            "content": "No trade for the fifth day: Turso is blocking every read (row-read cap), so select-strategy, candidates.py and capital-check failed and a trade could not be synced; no stop/T1/T2 triggers, CCL is $1.80 from T1, GILD -5.68% on its 12-23 PDUFA day (no decision found yet), Net P&L +$1,214 (+1.12%), EUR 656 cap headroom."
         }
     ]
 }
