@@ -5,14 +5,14 @@
     "icon":  "🍽",
     "runs":  [
                  {
+                     "runAt":  "2026-12-25T09:07:36.8555389+01:00",
+                     "summary":  "3 new recipes: Turkey Jook, Les Halles Cassoulet, Smoked Mackerel and Blood Orange Salad",
+                     "content":  "1. Turkey Jook with Ginger, Spring Onion and Chilli Crisp, inspired by David Chang. A 50-minute rice porridge made from the turkey carcass and leftover meat, topped with a soft egg and chilli crisp, for the days after Christmas.\n2. Les Halles Cassoulet, inspired by Anthony Bourdain. The weekend project: beans, duck confit, Toulouse sausage and pork baked slowly for hours with the crust broken in again and again, for a New Year\u0027s Day table.\n3. Smoked Mackerel, Beetroot and Blood Orange Salad with Horseradish Cream, inspired by Nigel Slater. The wild card: a 20-minute no-cook winter plate, sharp and smoky, to cut through the week\u0027s rich food."
+                 },
+                 {
                      "runAt":  "2026-12-18T09:07:44.9494724+01:00",
                      "summary":  "3 new recipes: Pasta e Fagioli, Korean Fried Chicken Wings, Bubble and Squeak",
                      "content":  "1. Mad Hungry Pasta e Fagioli, inspired by Lucinda Scala Quinn. A 35-minute one-pot store-cupboard supper of beans, pancetta and small pasta for the busy days before Christmas.\n2. Korean Double-Fried Chicken Wings with Soy-Garlic Glaze, inspired by David Chang. The technique dish: wings fried twice at 160°C then 190°C for a glassy crust, glazed in soy, garlic and ginger; party food for a pre-Christmas evening.\n3. Bubble and Squeak with Fried Eggs and Brown Sauce, inspired by Nigel Slater. The wild card: a Boxing Day leftovers dish of crushed roast potato and veg, pressed and crusted in goose fat."
-                 },
-                 {
-                     "runAt":  "2026-12-11T13:21:22.0224165+01:00",
-                     "summary":  "3 new recipes: Cumin Lamb Stir-Fry, Cataplana, Clementine and Almond Cake",
-                     "content":  "1. Cumin Lamb Stir-Fry with Wide Noodles, inspired by David Chang. A 30-minute weeknight wok dish: lamb seared hard with cumin, chilli and Sichuan pepper, tossed with noodles and black vinegar.\n2. Cataplana (Portuguese Clam, Pork and Chorizo Stew), inspired by Anthony Bourdain. Marinated pork and chorizo simmered with peppers and tomato, finished with clams steamed open in the pot.\n3. Clementine and Almond Cake with Spiced Clementine Syrup, inspired by Nigel Slater. The wild card: a whole-boiled-fruit, gluten-free cake that keeps all week into Christmas."
                  }
              ]
 }
