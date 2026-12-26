@@ -1,22 +1,21 @@
 {
-    "taskId":  "podcast-summarizer",
-    "label":  "Podcast Summarizer",
-    "schedule":  "Sat 10:02 AM",
-    "icon":  "🎙",
-    "runs":  [
-                 {
-                     "runAt":  "2026-12-19T10:08:31.2664928+01:00",
-                     "summary":  "No new podcasts to summarise",
-                     "content":  "Nothing to summarise this run."
-                 },
-                 {
-                     "runAt":  "2026-12-12T10:10:41.3657784+01:00",
-                     "summary":  "3 podcast pages created",
-                     "content":  [
-                                     "What Now? with Trevor Noah — Johnny Harris: Are We Heading Toward the Next Global Rupture? (Part 1)",
-                                     "Table Top Babble — Episode 171: Making a TTRPG from the Ground Up",
-                                     "Kill List — Berlin"
-                                 ]
-                 }
-             ]
+    "taskId": "podcast-summarizer",
+    "label": "Podcast Summarizer",
+    "schedule": "Sat 10:02 AM",
+    "icon": "🎙",
+    "runs": [
+        {
+            "runAt": "2026-12-26T10:09:36.595244+01:00",
+            "summary": "2 podcast pages created",
+            "content": [
+                "What Now? with Trevor Noah — Johnny Harris: Are We Heading Toward the Next Global Rupture? (Part 2)",
+                "Dividend Talk — Episode 316: Stock Market Correction: Are We Buying the Dip?"
+            ]
+        },
+        {
+            "runAt": "2026-12-19T10:08:31.2664928+01:00",
+            "summary": "No new podcasts to summarise",
+            "content": "Nothing to summarise this run."
+        }
+    ]
 }
