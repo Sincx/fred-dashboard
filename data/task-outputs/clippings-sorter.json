@@ -1,18 +1,18 @@
 {
-    "taskId": "clippings-sorter",
-    "label": "Clippings Sorter",
-    "schedule": "Daily 11:18 PM",
-    "icon": "ðŸ“Ž",
-    "runs": [
-        {
-            "runAt": "2026-12-25T23:19:51.927763+01:00",
-            "summary": "1 clipping processed",
-            "content": "- 2026-12-24 fred-bot-you-have-a-pending-invitation-in-slack.md → technology (raw/technology/slack-fred-bot-pending-invitation-2026-12-24.md); added to existing page wiki/technology/source-fred-bot-slack-workspace-setup-2026-12.md (no new page). Not Morningstar/Burry."
-        },
-        {
-            "runAt": "2026-12-24T23:19:05.0243171+01:00",
-            "summary": "No new clippings",
-            "content": "Clippings folder empty."
-        }
-    ]
+    "taskId":  "clippings-sorter",
+    "label":  "Clippings Sorter",
+    "schedule":  "Daily 11:18 PM",
+    "icon":  "ðŸ“Ž",
+    "runs":  [
+                 {
+                     "runAt":  "2026-12-26T23:19:27.0770737+01:00",
+                     "summary":  "No new clippings",
+                     "content":  "Clippings folder empty."
+                 },
+                 {
+                     "runAt":  "2026-12-25T23:19:51.927763+01:00",
+                     "summary":  "1 clipping processed",
+                     "content":  "- 2026-12-24 fred-bot-you-have-a-pending-invitation-in-slack.md → technology (raw/technology/slack-fred-bot-pending-invitation-2026-12-24.md); added to existing page wiki/technology/source-fred-bot-slack-workspace-setup-2026-12.md (no new page). Not Morningstar/Burry."
+                 }
+             ]
 }
