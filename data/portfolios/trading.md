@@ -3,7 +3,7 @@ title: Trading Portfolio
 domain: finance
 type: live
 tags: [portfolio, trading, positions]
-updated: 2026-12-24
+updated: 2026-12-27
 ---
 
 # Trading Portfolio
@@ -59,7 +59,7 @@ Only the **ORCL short (5sh) remains open** from the five shorts opened 2026-09-2
 
 ## Portfolio Net Value
 
-**Total Net Value: ≈ €21,119** (2026-12-24 run; Thu 12-24 half-day closes from a direct Yahoo fetch, SAP/ACN/ZOE carried from 12-23; EUR/USD 1.0700, GBP/EUR 1.1943)
+**Total Net Value: ≈ €21,119** (2026-12-27 run: unchanged, no trading since 12-24; FX now EUR/USD 1.0696, GBP/EUR 1.1949. 2026-12-24 run: Thu 12-24 half-day closes from a direct Yahoo fetch, SAP/ACN/ZOE carried from 12-23; EUR/USD 1.0700, GBP/EUR 1.1943)
 
 | Component | Value (€) | Basis |
 | --- | --- | --- |
@@ -187,6 +187,7 @@ Only the **ORCL short (5sh) remains open** from the five shorts opened 2026-09-2
 > Prices in native currency. LSE positions in pence (GBp); cost basis and Mkt Value in GBP. EUR positions (SAP, EDEN, ACN, PRX, WKL, ZOE) in EUR. APH closed out entirely 2026-09-22, META closed out entirely 2026-09-28 — see [[#Closed Positions|Closed Positions]].
 > Prices last fetched: **2026-10-07** (revised 18:30 CEST after check_data_quality.py auto-recovered the missing UK/EU bars: US on Tue 10-06 closes, EU on Wed 10-07 closes, KLR/REL 10-05, GSK 10-06; QXO-PB at Tue's verified $38.575 close — Turso's 10-07 $35.30 is an unverified mid-session print. Notes-column RSI text below may still cite 10-05; the Signal column is current; `trading_portfolio_wiki_sync.py` still doesn't match this table's header since the Entry Date column was added — updated by hand. Some SMA50 figures in Notes are carried from 10-01).
 > **23:40 CEST run (2026-10-07):** prices unchanged from the 18:30 revision. Wednesday's US closes aren't in Turso until the 07:17 refresh, and massive still serves Tuesday. QXO-PB's $35.30 10-07 row is still unverified (Turso has no 10-06 row for it). KLR/REL still on 10-05.
+> **2026-12-27 run:** Prices last fetched: **2026-12-27** — no market has traded since the 12-24 run (Fri 12-25 Christmas, then the weekend); a fresh Yahoo fetch returned the same Thu 12-24 bars (SAP/ACN/ZOE 12-23), so Last Price/Mkt Value/P&L%, Notes, Signals and options marks are unchanged. FX EUR/USD 1.0696, GBP/EUR 1.1949 (net-value effect < €5). Turso still blocks all reads (row-read cap): pipeline health, data quality, `trading_portfolio_turso_view.py` and `trading_portfolio_wiki_sync.py` could not run; Turso trades/cash not re-checked.
 > **2026-12-24 run:** Prices last fetched: **2026-12-24** (Turso still blocks all reads — row-read cap — so `trading_portfolio_wiki_sync.py` could not run; Last Price/Mkt Value/P&L% cells, Notes, Signal, options marks and Net Value were updated by hand from a direct Yahoo fetch: Thu 12-24 half-day closes, with SAP/ACN/ZOE carried from 12-23 because Xetra was closed). Pipeline health check errored (Turso). Turso trades/cash could not be checked. LULU closed above $96 and BIRK's MACD turned bullish, so both exits are withdrawn (→ Watch); KLR back at the 2,900p line.
 > **2026-12-23 run:** Prices last fetched: **2026-12-23** (Turso blocks all reads tonight — row-read cap — so `trading_portfolio_wiki_sync.py` could not run; Last Price/Mkt Value/P&L% cells, Notes, Signal, options marks and Net Value were all updated by hand from Wed 12-23 closes in a direct Yahoo fetch). Pipeline health check errored (Turso). Turso trades/cash could not be checked. LULU → mechanical Watch (still under the $96 trigger, exit stands); REL → Hold; ACN free ride qualifies again.
 > **2026-12-22 run:** Prices last fetched: **2026-12-22** (`trading_portfolio_wiki_sync.py` moved UK/EU holdings to Tue 12-22 and US to Mon 12-21 closes from Turso; Notes text, Signal column, options marks and Net Value use Tue 12-22 closes from a direct Yahoo fetch). Pipeline health OK. No new trades or cash entries since 10-01. ADBE → mechanical Watch (stop broken, exit stands); PRX and ZOE → Hold; WKL free ride execute (RSI 70.4).

@@ -1,33 +1,29 @@
 ⚠ PIPELINE HEALTH WARNING ⚠
-ERROR: check_pipeline_health.py failed on its first Turso query (libsql KeyError 'result'). Turso has blocked all reads since the 500M row-read cap was hit on 12-22 (third night running). Task freshness, data_quality, MF ranks, the candidate screen and the trades/cash_ledger check could not be read tonight.
+ERROR: check_pipeline_health.py failed on its first Turso query (libsql KeyError 'result'). Turso has blocked all reads since the 500M row-read cap was hit on 12-22 (fourth briefing night running: 12-23, 12-24, 12-27). check_data_quality.py and trading_portfolio_turso_view.py failed the same way, so task freshness, data_quality, MF ranks, the candidate screen and the trades/cash_ledger check could not be read tonight.
 Figures below may be based on stale data — verify before acting on any recommendation.
 
 ════════════════════════════════════════════════════════
-  PORTFOLIO MANAGEMENT BRIEFING — 2026-12-24
+  PORTFOLIO MANAGEMENT BRIEFING — 2026-12-27
 ════════════════════════════════════════════════════════
 Portfolio management exercise — not financial advice. Confirm independently before trading.
 
-Run context: Thursday 12-24, 23:40 CET (the Thursday 23:30 slot). The last briefing was Wednesday night's 12-23 run.
-**Turso is still unreadable**, because the monthly row-read cap was exceeded. The pipeline health check, data quality,
-portfolio view, MF lookup, candidate screen and Pending Trade Idea recorder all failed again.
-**Positions are assumed unchanged from 12-22.** I could not check Turso for new trades or cash entries.
-**Prices: Thu 12-24 half-day closes from a direct Yahoo fetch**, with RSI/MACD/SMA50/ATR recomputed. Xetra and Oslo were
-closed on Christmas Eve, so **SAP, ACN, ZOE (and CON, EQNR) are carried from Wed 12-23**. Markets are closed 12-25 and
-most are closed 12-26, so the next fresh prices are Mon 12-28 (LSE reopens 12-29).
-FX: EUR/USD 1.0700 (was 1.0678) | GBP/EUR 1.1943 (was 1.1944).
-A quiet half-day: the long book rose ~€80 (BIRK +2.9%, ADBE +2.1%, IQV +1.6%, SFM +1.5%, FLUT +1.4%, QXO-PB +1.1%;
-ERO −0.8%, REL −0.3%), but the NBIS put's last print fell to $20.50 (from $22.20), so net value is down ~€100.
+Run context: Sunday 12-27, ~23:40 CET (the Sunday 23:30 slot). The last briefing was Thursday night's 12-24 run.
+**No market has traded since that run**: Fri 12-25 was Christmas Day (all closed) and 12-26/12-27 are the weekend.
+A fresh Yahoo fetch tonight confirms every holding's last bar is still Thu 12-24 (SAP, ACN, ZOE, CON: Wed 12-23),
+so **all prices, RSI/MACD/SMA50/ATR and signals below are unchanged from Thursday**. Only FX moved, and the net effect
+on value is under €5. **Turso is still unreadable**, so I could not check for new trades or cash entries; positions are
+assumed unchanged from 12-22. Next fresh prices: Mon 12-28 (US, Xetra, Euronext; LSE reopens Mon 12-28 too).
+FX: EUR/USD 1.0696 (was 1.0700) | GBP/EUR 1.1949 (was 1.1943).
 
 PORTFOLIO SNAPSHOT
   Positions:        20 open (17 long equity, 1 short, 2 options). The ORCL put expired 12-18 but Turso still lists it as open.
   Total Value:      ~€21,119 (estimated: long equity €17,039 + options ~€2,023 + ORCL short unrealized +€161 + cash €1,895)
-                    **−€100 vs Wednesday night's €21,219.** Long equity +€80. NBIS put −€163 (last trade $20.50).
-                    PLTR put −€7. ORCL short −€11.
+                    **Unchanged vs Thursday night** (no trading since; FX effect < €5).
   Available Cap:    €1,895.31 cash (last confirmed 12-22; Turso not readable tonight)
   Best Performer:   IQV +68.7% (ACN +50.6%, SAP +38.8%, WKL +37.7%, REL +28.9%)
   Worst Performer:  ERO −42.6% (SFM −38.2%, FLUT −20.1%, ADBE −16.2%, PRX −15.9%)
   Largest Position: GSK and LULU (9.5% of long book each; REL 9.3%, WKL 8.6%, SAP 7.8%, ACN 7.5%)
-  FX:               EUR/USD 1.0700 | GBP/EUR 1.1943
+  FX:               EUR/USD 1.0696 | GBP/EUR 1.1949
 
 POSITION SIGNALS
   ┌──────────┬────────────┬─────────┬───────┬──────────┬───────────────────┬─────┐
@@ -54,10 +50,8 @@ POSITION SIGNALS
   └──────────┴────────────┴─────────┴───────┴──────────┴───────────────────┴─────┘
   * The mechanical signal is not Exit, but a standing stop, floor or trigger is broken, so the sale is still recommended.
   c/f = price carried from Wed 12-23 (Xetra closed 12-24). **MF ranks are carried from 12-22** (Turso unreadable).
-  Changes vs Wednesday night: **LULU Watch* → Watch**. It closed at $96.18, above the $96 trigger, and its MACD turned
-  bullish, so the exit is withdrawn. **BIRK Exit → Watch** (MACD turned bullish, RSI 43.5), so its exit is withdrawn too.
-  **KLR** closed exactly on the 2,900p line (no longer under it). WKL RSI 71.3 (overbought). REL's free ride needs
-  32 shares again.
+  Changes vs Thursday night: **none** (no session since 12-24). Standing items carried: LULU and BIRK exits withdrawn
+  (Watch), KLR on the 2,900p line, WKL RSI 71.3 (overbought), REL free ride needs 32 shares.
 
 PORTFOLIO SHAPE
   Concentration:   OK — no position ≥25% (largest GSK/LULU 9.5%)
@@ -68,7 +62,7 @@ PORTFOLIO SHAPE
 
 TODAY'S TRADE IDEAS
   ── SELLS / TRIMS ──────────────────────────────────────
-  These are recommendations only, and nothing has been executed. Proceeds use Thu 12-24 closes and tonight's FX
+  These are recommendations only, and nothing has been executed. Proceeds use Thu 12-24 closes (still the latest) and tonight's FX
   (commission $5 ≈ €4.67). There are no Trim signals, because no position is ≥20% weight. Markets are shut until
   Mon 12-28, so all of these are for next week.
 
@@ -156,7 +150,7 @@ FREE RIDE OPPORTUNITIES
   SAP (sell 6 of 7) leaves only 1 free share. ZOE is +22.0% (under the 25% line). GSK is under 25% P&L.
 
 PORTFOLIO RISKS TO WATCH
-  - **Turso has been fully unreadable for three nights** and will stay so until the plan is upgraded or the monthly read
+  - **Turso has been fully unreadable since 12-22 (four briefing nights)** and will stay so until the plan is upgraded or the monthly read
     counter resets (likely 01-01). Until then, every Turso-backed check here is blind: new trades, cash, data quality,
     MF ranks and fresh candidate screens.
   - The bearish overlay (2 puts + ORCL short) is ~€2,184, 10% of net value, and most of it is the NBIS put. Its prints
@@ -164,7 +158,7 @@ PORTFOLIO RISKS TO WATCH
   - The ORCL short keeps moving against you: ORCL is above its SMA50 with a bullish MACD and up 1.9% today.
   - Four standing full-exit signals (~€3,150, 18% of the long book) remain unexecuted, and no stop orders are in place.
   - Turso still shows the expired ORCL put as open (a dead €982 row at zero value).
-  - Holiday trading: markets are closed 12-25 (and most 12-26); liquidity stays thin into year end.
+  - Holiday trading: thin liquidity into year end; Thu 12-31 is a half day on LSE/Euronext and markets close 01-01.
 
 NEXT ACTIONS
   1. NBIS put: on Mon 12-28, check the real bid; lean close with a limit near the mid (≈ +€1,130 net at $20.50).
