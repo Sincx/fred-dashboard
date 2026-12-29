@@ -1,14 +1,14 @@
 {
   "runs": [
     {
+      "runAt": "2026-12-29T23:53:19.426057+01:00",
+      "summary": "Memory index updated — 0 new pages, 1 new thread, 0 resolved",
+      "content": "- Last updated set to 2026-12-29\n- Meta row: wiki-thinker run count 134 → 135 (through 12-29)\n- New open thread: score Epoch's Q3 2026 hyperscaler capex > operating cash flow call (re-run carry-trade cashflow collector)\n- Turso row-read cap thread: still blocked 12-29 (8th trading day without a paper trade, 6th briefing night on direct Yahoo prices)"
+    },
+    {
       "runAt": "2026-12-28T23:53:32.9592922+01:00",
       "summary": "Memory index updated — 0 new pages, 1 new thread, 3 entries refreshed, 0 resolved",
       "content": "- Last updated -> 2026-12-28\n- Meta row: wiki-thinker run count 133 -> 134 (through 12-28)\n- New open thread: 12-28 thinker — extend the 12-21 factor backtest into 2026 (value leads growth by 2,679 bps) before the forward test discounts the value sleeve; needs Turso reads\n- Briefing thread: 12-28 briefing supersedes 12-27 (ZOE free ride newly qualifies; UK prices carried from 12-24)\n- Turso infra thread: still blocked 12-28 (trade, briefing, growth-value and sector trackers all affected)"
-    },
-    {
-      "runAt": "2026-12-27T23:54:11.2784798+01:00",
-      "summary": "Memory index updated — 0 new pages, 1 new thread, 2 threads refreshed, 0 resolved",
-      "content": "- Last updated -> 2026-12-27\n- Finance row: mf-update 12-27 (33 stocks; top 3 MU/MGNS/DNLM, all closed positions)\n- Meta row: wiki-thinker run count 132 -> 133 (through 12-27)\n- New open thread: 12-27 thinker — mf_update.py ranks closed positions (reads every Ticker table); restrict to open positions\n- Briefing thread: 12-27 briefing supersedes 12-24 (signals unchanged, Turso still blocked)\n- Turso infra thread: still blocked 12-27 (strategy-feedback review also failed, 0 strategies judged)"
     }
   ]
 }
