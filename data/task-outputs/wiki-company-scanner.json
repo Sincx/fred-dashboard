@@ -5,14 +5,14 @@
   "icon": "🔎",
   "runs": [
     {
+      "runAt": "2026-12-30T09:11:01.116835+01:00",
+      "summary": "18 candidates, 0 added: resolver still blocked by Turso",
+      "content": "Scanned 15 wiki pages changed since 2026-12-23; the only new names came from the Dividend Talk Ep 316 page (Agree Realty, Motorola Solutions, McCormick, Merck, BHP, Nike, Coca-Cola, Nedap, Anthropic). With last week's 9 carried over, 18 candidates went to resolve_ticker.py, which crashed again on its first Turso read (KeyError 'result', row-read cap), so nothing was added or queued. All 18 are saved as carryover-candidates-2026-12-30.json in the task folder for the next run."
+    },
+    {
       "runAt": "2026-12-23T09:11:47.990490+01:00",
       "summary": "9 candidates, 0 added: resolver blocked by Turso",
       "content": "Scanned 16 wiki pages changed since 2026-12-16 (IDXX/ZTS paper trades, paper book 12-17 to 12-22 runs, trading portfolio, cross-domain themes, Pardo and Sawyer game-design podcasts). Found 9 candidates (SAIC, Unity Software, IDEXX, Palo Alto, Disney, CDW, Cintas, Darden, Morgan Sindall), but resolve_ticker.py failed on its first Turso read (KeyError 'result', the 500M row-read cap), so nothing was added or queued. The list is saved in the task folder as carryover-candidates-2026-12-23.json for the next run."
-    },
-    {
-      "runAt": "2026-12-16T09:11:36.9561363+01:00",
-      "summary": "7 auto-added, 0 pending review",
-      "content": "Scanned 97 wiki pages changed since 2026-12-09. The names came from Morningstar's 12-07 dividend raisers and 12-09 2027 picks, the NTAP/ULVR/REGN/OR paper trades and Burry's Generals shorts; most other pages were D&D, podcast, health and lint touches. Auto-added Bath & Body Works (BBWI), BioMarin (BMRN), Capri (CPRI), Entegris (ENTG), Prestige Consumer Healthcare (PBH), StandardAero (SARO) and AeroVironment (AVAV), all exact SEC matches. 20 others were already tracked, and AMAT, USB and EL (sent to pending by the resolver) are already active S&P 500 rows in Turso, so the review page is unchanged."
     }
   ]
 }
