@@ -5,16 +5,16 @@
     "icon": "ðŸ“ˆ",
     "runs": [
         {
+            "runAt": "2026-12-30T23:34:21.928938+01:00",
+            "summary": "No trade (Turso reads blocked)",
+            "picks": {},
+            "content": "No trade for the ninth trading day: Turso still blocks every read (row-read cap), so select-strategy, candidates.py and capital-check failed and a trade could not be synced; no stop/T1/T2 triggers, MRNA +3.5% (+335%), CCL $1.97 from T1, Net P&L +$1,347 (+1.25%), EUR 449 cap headroom."
+        },
+        {
             "runAt": "2026-12-29T23:34:23.300218+01:00",
             "summary": "No trade (Turso reads blocked)",
             "picks": {},
             "content": "No trade for the eighth trading day: Turso still blocks every read (row-read cap), so select-strategy, candidates.py and capital-check failed and a trade could not be synced; no stop/T1/T2 triggers, MRNA rebounded 6.9% (+320%), AMGN $10.94 from T1, Net P&L +$1,442 (+1.34%), EUR 524 cap headroom."
-        },
-        {
-            "runAt": "2026-12-28T23:34:07.217162+01:00",
-            "summary": "No trade (Turso reads blocked)",
-            "picks": {},
-            "content": "No trade for the seventh trading day: Turso still blocks every read (row-read cap), so select-strategy, candidates.py and capital-check failed and a trade could not be synced; no stop/T1/T2 triggers, MRNA -6.4% with no news (still +293%), AMGN $12.70 from T1, Net P&L +$1,310 (+1.21%), EUR 647 cap headroom."
         }
     ]
 }
