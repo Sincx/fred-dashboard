@@ -31,12 +31,6 @@ export async function GET() {
     // daily rows instead (returns NULL until 2+ days of history exist for
     // a ticker; technicals.py only started running 2026-09-10).
     const rs = await client.execute(`
-      WITH ranked AS (
-        SELECT ticker, exchange, date, close, ma20, ma50, ma200, rsi14,
-               macd_signal, technical_rating, currency,
-               ROW_NUMBER() OVER (PARTITION BY ticker, exchange ORDER BY date DESC) AS rn
-        FROM prices
-      )
       SELECT u.ticker, u.exchange, u.sector, u.index_membership, u.asset_class, u.notes,
              r.close, r.ma20, r.ma50, r.ma200, r.rsi14,
              r.macd_signal, r.technical_rating, r.currency, r.date,
@@ -45,8 +39,10 @@ export async function GET() {
              sig.flagged_date AS signal_flagged_date,
              vip.investor_labels AS investor_labels
       FROM universe u
-      LEFT JOIN ranked r ON r.ticker = u.ticker AND r.exchange = u.exchange AND r.rn = 1
-      LEFT JOIN ranked prev ON prev.ticker = u.ticker AND prev.exchange = u.exchange AND prev.rn = 2
+      LEFT JOIN prices r ON r.ticker = u.ticker AND r.exchange = u.exchange
+        AND r.date = (SELECT MAX(x.date) FROM prices x WHERE x.ticker = u.ticker AND x.exchange = u.exchange)
+      LEFT JOIN prices prev ON prev.ticker = u.ticker AND prev.exchange = u.exchange
+        AND prev.date = (SELECT MAX(x.date) FROM prices x WHERE x.ticker = u.ticker AND x.exchange = u.exchange AND x.date < r.date)
       LEFT JOIN v_latest_signal sig ON sig.ticker = u.ticker AND sig.exchange = u.exchange
       LEFT JOIN v_ticker_investor_labels vip ON vip.ticker = u.ticker AND vip.exchange = u.exchange
       WHERE u.active = 1

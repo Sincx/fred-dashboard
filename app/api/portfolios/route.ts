@@ -60,14 +60,6 @@ interface PortfolioPayload {
   };
 }
 
-const LATEST_PRICE_CTE = `
-  WITH ranked AS (
-    SELECT ticker, exchange, close,
-           ROW_NUMBER() OVER (PARTITION BY ticker, exchange ORDER BY date DESC) AS rn
-    FROM prices
-  )
-`;
-
 // Recommended Trades spec (2026-09-19) §1a — a trade's P&L needs converting
 // to EUR at ITS OWN entry/exit date's rate, not today's: Trading Portfolio
 // positions span months and FX moves meaningfully over that window. Sorted
@@ -126,8 +118,7 @@ function toBaseCurrency(amount: number, currency: string | null, date: string | 
 
 async function fetchPortfolio(client: Client, portfolioId: string, name: string, fx: FxTable, baseCurrency: string): Promise<PortfolioPayload> {
   const rs = await client.execute({
-    sql: `${LATEST_PRICE_CTE},
-      latest_mark AS (
+    sql: `WITH latest_mark AS (
         SELECT trade_id, mkt_value, unrealized_pnl, premium_estimate, date,
                ROW_NUMBER() OVER (PARTITION BY trade_id ORDER BY date DESC) AS rn
         FROM option_marks
@@ -140,7 +131,8 @@ async function fetchPortfolio(client: Client, portfolioId: string, name: string,
              m.mkt_value AS option_mkt_value, m.unrealized_pnl AS option_unrealized_pnl,
              m.premium_estimate AS option_premium_estimate, m.date AS option_mark_date
       FROM trades t
-      LEFT JOIN ranked p ON p.ticker = t.ticker AND p.exchange = t.exchange AND p.rn = 1
+      LEFT JOIN prices p ON p.ticker = t.ticker AND p.exchange = t.exchange
+        AND p.date = (SELECT MAX(x.date) FROM prices x WHERE x.ticker = t.ticker AND x.exchange = t.exchange)
       LEFT JOIN latest_mark m ON m.trade_id = t.trade_id AND m.rn = 1
       WHERE t.portfolio_id = ?
       ORDER BY t.entry_date DESC`,

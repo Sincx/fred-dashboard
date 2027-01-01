@@ -74,10 +74,8 @@ async function checkSectorConcentration(client: Client, ticker: string, exchange
   const openRs = await client.execute({
     sql: `SELECT t.ticker, t.exchange, t.shares, t.currency, p.close
           FROM trades t
-          LEFT JOIN (
-            SELECT ticker, exchange, close, ROW_NUMBER() OVER (PARTITION BY ticker, exchange ORDER BY date DESC) rn
-            FROM prices
-          ) p ON p.ticker = t.ticker AND p.exchange = t.exchange AND p.rn = 1
+          LEFT JOIN prices p ON p.ticker = t.ticker AND p.exchange = t.exchange
+            AND p.date = (SELECT MAX(x.date) FROM prices x WHERE x.ticker = t.ticker AND x.exchange = t.exchange)
           WHERE t.portfolio_id = 'trading-portfolio' AND t.status = 'open'
             AND t.instrument_type = 'equity' AND t.direction = 'long'`,
   });
