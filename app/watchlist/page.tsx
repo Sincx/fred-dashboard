@@ -3,8 +3,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { Loader2, ArrowUpDown, Search } from "lucide-react";
 import { SourceSignalBadge } from "@/components/SignalBadge";
-import { DashboardPassword } from "@/components/DashboardPassword";
-import { protectedJsonHeaders } from "@/lib/dashboard-password";
 
 interface UniverseRow {
   ticker: string;
@@ -402,7 +400,7 @@ function NotesCell({
     try {
       const res = await fetch(`/api/finance/universe/${encodeURIComponent(ticker)}`, {
         method: "PATCH",
-        headers: protectedJsonHeaders(),
+        headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ exchange, notes: draft }),
       });
       const data = await res.json();
@@ -601,7 +599,6 @@ export default function WatchlistPage() {
       <p className="text-sm mb-6" style={{ color: "var(--text-muted)" }}>
         {universe.length} tickers tracked · queried live from Turso
       </p>
-      <DashboardPassword hint="Needed only to edit notes." />
 
       <div className="flex items-center gap-2 mb-4">
         <button

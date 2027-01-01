@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getTursoClient } from "@/lib/turso";
-import { requirePassword } from "@/lib/require-password";
+import { requireLogin } from "@/lib/require-login";
 import type { Client } from "@libsql/client";
 
 // Phase 3 spec (2026-09-19) §3.1 — the three actions a Pending Trade Idea
@@ -126,7 +126,7 @@ async function getSignal(client: Client, id: string): Promise<SignalRow | null> 
 }
 
 export async function POST(req: NextRequest, { params }: { params: Promise<{ id: string }> }) {
-  const denied = requirePassword(req);
+  const denied = await requireLogin(req);
   if (denied) return denied;
 
   try {

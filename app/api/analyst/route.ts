@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import Anthropic from "@anthropic-ai/sdk";
-import { requirePassword } from "@/lib/require-password";
+import { requireLogin } from "@/lib/require-login";
 
 const EQUITY_TICKERS = [
   "GOOGL","AMZN","MSFT","WDAY","MSTR","BRK.B","TER","NGLOY","GLNCY",
@@ -110,7 +110,7 @@ Note: Analysis based on training data — verify financials and current price wi
 }
 
 export async function POST(req: NextRequest) {
-  const denied = requirePassword(req);
+  const denied = await requireLogin(req);
   if (denied) return denied;
 
   const apiKey = process.env.ANTHROPIC_API_KEY;

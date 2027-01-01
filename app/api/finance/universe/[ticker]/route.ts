@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getTursoClient } from "@/lib/turso";
-import { requirePassword } from "@/lib/require-password";
+import { requireLogin } from "@/lib/require-login";
 
 // Master spec Phase 15 — backs the Magic Formula Screener's research
 // popover. Deliberately read-only and DB-only (no live WebSearch/LLM call
@@ -83,7 +83,7 @@ export async function PATCH(
   req: NextRequest,
   { params }: { params: Promise<{ ticker: string }> }
 ) {
-  const denied = requirePassword(req);
+  const denied = await requireLogin(req);
   if (denied) return denied;
 
   try {

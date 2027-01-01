@@ -3,8 +3,6 @@
 import { useEffect, useState } from "react";
 import { Loader2, TrendingUp, TrendingDown, AlertTriangle, CheckCircle2, Clock } from "lucide-react";
 import { SignalBadge } from "@/components/SignalBadge";
-import { DashboardPassword } from "@/components/DashboardPassword";
-import { protectedJsonHeaders } from "@/lib/dashboard-password";
 
 interface SpyBenchmark {
   sinceDate: string;
@@ -465,7 +463,7 @@ function PendingIdeaCard({ idea, onActed }: { idea: PendingIdea; onActed: (warni
     try {
       const r = await fetch(`/api/finance/pending-ideas/${idea.signal_id}`, {
         method: "POST",
-        headers: protectedJsonHeaders(),
+        headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ action, ...extra }),
       });
       const body = await r.json();
@@ -609,7 +607,6 @@ function PendingIdeasPanel() {
           <p className="text-xs font-semibold uppercase tracking-wide mb-2" style={{ color: "var(--accent)", opacity: 0.9 }}>
             Pending Trade Ideas · {active.length}
           </p>
-          <DashboardPassword hint="Needed to approve, reject or snooze an idea." />
           <div className="space-y-2">
             {active.map((idea) => (
               <PendingIdeaCard key={idea.signal_id} idea={idea} onActed={load} />
