@@ -5,6 +5,87 @@
   "icon": "🔍",
   "runs": [
     {
+      "runAt": "2027-01-01T17:25:20.717788+01:00",
+      "summary": "3 new candidates found (Amrize, Siemens Energy, Melrose), 8 status changes (Baker Hughes: selling $3.5B subsea unit to Expro, no full OFSE spin; H.B. Fuller: proxy fight)",
+      "content": {
+        "newCandidates": [
+          {
+            "company": "Amrize",
+            "ticker": "AMRZ",
+            "priority": "medium",
+            "score": "~3/7",
+            "note": "Elliott disclosed 3.26% on Dec 22 2026 (mostly swaps). No breakup demand yet; a Building Envelope divestment is analyst speculation."
+          },
+          {
+            "company": "Siemens Energy",
+            "ticker": "ENR.DE",
+            "priority": "medium",
+            "score": "~4/7",
+            "note": "Backfill. Ananym wants wind separated; company rebuffed it. Separately carving out Transformation of Industry, with investor talks for a whole-unit sale due early 2027."
+          },
+          {
+            "company": "Melrose Industries",
+            "ticker": "MRO.L",
+            "priority": "watch",
+            "score": "~3/7",
+            "note": "Irenic 5.6%. Already a takeover situation: Advent/Bain proposal up to 705.4p (~£8.8B), MTU assessing a rival offer. Merger arbitrage, not a spin."
+          }
+        ],
+        "statusChanges": [
+          {
+            "company": "Baker Hughes (BKR)",
+            "change": "Agreed Dec 13 2026 to sell Subsea & Surface Pressure Systems to Expro for $3.5B, keeping ~47% of Expro; close expected H2 2027. Keeps the rest of OFSE. $47.83 on Dec 31, 31% below its high."
+          },
+          {
+            "company": "H.B. Fuller (FUL)",
+            "change": "Ancora will nominate three directors at the 2027 annual meeting (Dec 29) after settlement talks failed. Stock at a 52-week closing low."
+          },
+          {
+            "company": "Cooper Companies (COO)",
+            "change": "CEO Al White stepped down Oct 27 2026 (missed by earlier runs); Rosebrough interim Executive Chair, CEO search under way. No separation announced."
+          },
+          {
+            "company": "Bayer (BAYN.DE / BAYRY)",
+            "change": "Two groups appealed the approved $7.25B Roundup settlement in late December. No separation announced."
+          },
+          {
+            "company": "Tripadvisor (TRIP)",
+            "change": "Alex Dichter interim CEO from Jan 4 2027; Pale Fire ~8.7%; TheFork sale closed Nov 1."
+          },
+          {
+            "company": "Chemring (CHG.L)",
+            "change": "FY26 (Dec 8): Roke operating profit down 34% to £19.2M. No formal board answer to Palliser found."
+          },
+          {
+            "company": "Voya Financial (VOYA)",
+            "change": "Modest bylaw change; TCIM (Dec 11) called it incomplete and urged outreach to acquirers."
+          },
+          {
+            "company": "BP",
+            "change": "Backfill: Semafor reported Oct 28 that some directors favour a breakup; BP and its CEO denied it."
+          }
+        ],
+        "pipelineAdds": [
+          "Due Jan 4 2027: Axiom (AXM, from FLEX) and Trinzic (TZIC, from KBR)",
+          "CVS Health: CVS Pharmacy spin, target H1 2028 (announced Nov 4)",
+          "Abbott Nutrition, Silgan Metal Containers, National Fuel Gas/Seneca, HF Sinclair Lubricants, UGI Global LPG, Alibaba T-Head"
+        ],
+        "minorUpdates": [
+          "SPGI: Cognizant in talks over parts of Capital IQ operations",
+          "LKQ: new CEO Abbate due to start Dec 15; review still paused"
+        ],
+        "noChange": [
+          "SOLV",
+          "Valmet",
+          "DT",
+          "DIS"
+        ],
+        "recommendations": [
+          "/market-analyst BKR (partial OFSE breakup; earlier SOTP figure needs re-modelling)"
+        ]
+      }
+    },
+    {
       "runAt": "2026-12-01T10:10:00.345842+01:00",
       "summary": "2 new candidates found (Chemring, LKQ), 6 status changes (Bayer: Roundup settlement final approval — litigation blocker cleared; Voya: no-confidence vote failed)",
       "content": {
@@ -66,48 +147,6 @@
           "/market-analyst SOLV (spin-vs-sale decision now live)",
           "/market-analyst BAYRY (Roundup blocker cleared)"
         ]
-      }
-    },
-    {
-      "runAt": "2026-11-01T10:10:00.569914+01:00",
-      "summary": "2 new candidates found (Cooper Companies, S&P Global), 4 status changes (Intertek: separation review → resolved via EQT take-private)",
-      "content": {
-        "newCandidates": [
-          {
-            "company": "Cooper Companies",
-            "ticker": "COO",
-            "priority": "high",
-            "score": "~5/7",
-            "note": "Two activists: Browning West wants CooperSurgical spun/sold; board reviewed a CooperSurgical sale and voted unanimously to keep it. Jana (~1.8%) went public Sep 18 2026 demanding a new CEO and chair plus a sale/merger of CooperVision (Bausch + Lomb CEO open to a combination). Management resisting; SOTP unquantified."
-          },
-          {
-            "company": "S&P Global",
-            "ticker": "SPGI",
-            "priority": "watch",
-            "score": "~2/7",
-            "note": "Oct 27 2026 with Q3 results: board-initiated strategic review of Capital IQ and associated data businesses, including a potential separation; keeps RatingsDirect/RatingsXpress/Enterprise Solutions. No timeframe given. Follows the Mobility spinoff in Jul 2026."
-          }
-        ],
-        "statusChanges": [
-          {
-            "company": "Intertek (ITRK.L)",
-            "change": "RESOLVED VIA TAKEOVER — agreed a recommended EQT (Isotope Bidco) take-private on Jun 18 2026 at £60/share + 107.7p dividend; ~98.7% shareholder approval; completion Q4 2026/Q1 2027. Missed by the Oct run. Removed from active watch."
-          },
-          {
-            "company": "H.B. Fuller (FUL)",
-            "change": "Board rejected Ancora's raised $1.2-1.4B BAS bid on Oct 19 2026; Ancora says it will escalate if no progress by year-end."
-          },
-          {
-            "company": "Valmet (VALMT.HE)",
-            "change": "Q3 interim (Oct 28): strategic review on plan, no decision yet; Q4 2026 work starting to make both segments ready to operate independently (~EUR10M cost). Update by FY2026 results."
-          },
-          {
-            "company": "Baker Hughes (BKR)",
-            "change": "Q3 results Oct 27: Chart Industries acquisition completed, Surface Pressure Control disposed; OFSE EBITDA $659M (-2% YoY). Still no OFSE spinoff announcement."
-          }
-        ],
-        "noChange": "BAYN (Roundup ruling pending), VOYA (no-confidence vote Nov 24), SOLV (Q3 results Nov 5), TRIP (TheFork close pending), BP (India CCI pending)",
-        "recommendation": "No pre-announcement → announced escalation this month, so no mandatory /market-analyst run. Optional: /market-analyst COO (new ~5/7 activist breakup name) and /market-analyst SPGI (Capital IQ separation review)."
       }
     }
   ]
