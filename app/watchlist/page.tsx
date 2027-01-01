@@ -3,6 +3,8 @@
 import { useEffect, useMemo, useState } from "react";
 import { Loader2, ArrowUpDown, Search } from "lucide-react";
 import { SourceSignalBadge } from "@/components/SignalBadge";
+import { DashboardPassword } from "@/components/DashboardPassword";
+import { protectedJsonHeaders } from "@/lib/dashboard-password";
 
 interface UniverseRow {
   ticker: string;
@@ -388,24 +390,27 @@ function NotesCell({
   const [editing, setEditing] = useState(false);
   const [draft, setDraft] = useState(value ?? "");
   const [saving, setSaving] = useState(false);
+  const [saveError, setSaveError] = useState<string | null>(null);
 
   useEffect(() => { setDraft(value ?? ""); }, [value]);
 
   async function save() {
     setEditing(false);
+    setSaveError(null);
     if (draft === (value ?? "")) return;
     setSaving(true);
     try {
       const res = await fetch(`/api/finance/universe/${encodeURIComponent(ticker)}`, {
         method: "PATCH",
-        headers: { "Content-Type": "application/json" },
+        headers: protectedJsonHeaders(),
         body: JSON.stringify({ exchange, notes: draft }),
       });
       const data = await res.json();
       if (data.error) throw new Error(data.error);
       onSaved(draft);
-    } catch {
-      setDraft(value ?? "");
+    } catch (e) {
+      // The draft is kept, so clicking the cell again offers it for another try.
+      setSaveError(e instanceof Error ? e.message : String(e));
     } finally {
       setSaving(false);
     }
@@ -423,7 +428,7 @@ function NotesCell({
         onBlur={save}
         onKeyDown={(e) => {
           if (e.key === "Enter") e.currentTarget.blur();
-          if (e.key === "Escape") { setDraft(value ?? ""); setEditing(false); }
+          if (e.key === "Escape") { setDraft(value ?? ""); setSaveError(null); setEditing(false); }
         }}
       />
     );
@@ -436,6 +441,7 @@ function NotesCell({
       title="Click to edit"
     >
       {value || "add note…"}
+      {saveError && <span className="block" style={{ color: "var(--accent-red)" }}>Not saved: {saveError}</span>}
     </span>
   );
 }
@@ -595,6 +601,7 @@ export default function WatchlistPage() {
       <p className="text-sm mb-6" style={{ color: "var(--text-muted)" }}>
         {universe.length} tickers tracked · queried live from Turso
       </p>
+      <DashboardPassword hint="Needed only to edit notes." />
 
       <div className="flex items-center gap-2 mb-4">
         <button

@@ -3,6 +3,8 @@
 import { useState } from "react";
 import { Play, Copy, Check, Loader2, TrendingUp, BarChart2 } from "lucide-react";
 import { saveOutput } from "@/lib/outputs";
+import { protectedJsonHeaders, useDashboardPassword } from "@/lib/dashboard-password";
+import { DashboardPassword } from "@/components/DashboardPassword";
 
 const EQUITY_TICKERS = [
   "GOOGL","AMZN","MSFT","WDAY","MSTR","BRK.B","TER","NGLOY","GLNCY",
@@ -35,6 +37,7 @@ export default function AnalystPage() {
   const [output, setOutput] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [runningPortfolio, setRunningPortfolio] = useState(false);
+  const password = useDashboardPassword();
 
   async function runAnalysis(opts: { ticker?: string; portfolio?: boolean }) {
     const isPortfolio = !!opts.portfolio;
@@ -45,7 +48,7 @@ export default function AnalystPage() {
     try {
       const res = await fetch("/api/analyst", {
         method: "POST",
-        headers: { "content-type": "application/json" },
+        headers: protectedJsonHeaders(),
         body: JSON.stringify({ ticker: opts.ticker, mode, portfolio: opts.portfolio }),
       });
       const data = await res.json();
@@ -63,7 +66,7 @@ export default function AnalystPage() {
     }
   }
 
-  const canRun = ticker.trim().length > 0;
+  const canRun = ticker.trim().length > 0 && password.length > 0;
   const modeLabel = mode === "ta" ? "Technical" : "Fundamental";
 
   return (
@@ -72,6 +75,8 @@ export default function AnalystPage() {
       <p className="text-sm mb-6" style={{ color: "var(--text-muted)" }}>
         Run technical or fundamental analysis via Claude API · results saved to Outputs
       </p>
+
+      <DashboardPassword hint="Needed to run an analysis, because each run uses paid API credit." />
 
       {/* ── Controls ── */}
       <div className="card mb-4">
@@ -134,7 +139,7 @@ export default function AnalystPage() {
           <button
             className="btn-primary flex items-center gap-1.5"
             onClick={() => runAnalysis({ portfolio: true })}
-            disabled={running || runningPortfolio}
+            disabled={!password || running || runningPortfolio}
           >
             {runningPortfolio
               ? <><Loader2 size={13} className="animate-spin" /> Analysing {EQUITY_TICKERS.length} stocks…</>
